@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 497,
+  "count": 507,
   "categories": [
     {
       "id": "zwierzeta",
@@ -51,7 +51,7 @@
         "ja": "どうぶつ",
         "zh": "动物"
       },
-      "count": 63
+      "count": 64
     },
     {
       "id": "maluchy",
@@ -74,7 +74,7 @@
         "ja": "どうぶつの赤ちゃん",
         "zh": "动物宝宝"
       },
-      "count": 28
+      "count": 29
     },
     {
       "id": "buzki",
@@ -97,7 +97,7 @@
         "ja": "どうぶつのかお",
         "zh": "动物脸蛋"
       },
-      "count": 24
+      "count": 25
     },
     {
       "id": "jedzenie",
@@ -166,7 +166,7 @@
         "ja": "おうち・まち",
         "zh": "房屋与场所"
       },
-      "count": 24
+      "count": 25
     },
     {
       "id": "pojazdy",
@@ -189,7 +189,7 @@
         "ja": "のりもの",
         "zh": "交通工具"
       },
-      "count": 23
+      "count": 24
     },
     {
       "id": "ubrania",
@@ -212,7 +212,7 @@
         "ja": "ようふく",
         "zh": "衣服"
       },
-      "count": 28
+      "count": 29
     },
     {
       "id": "dom",
@@ -235,7 +235,7 @@
         "ja": "おうちのなか",
         "zh": "家里"
       },
-      "count": 32
+      "count": 33
     },
     {
       "id": "zabawki",
@@ -258,7 +258,7 @@
         "ja": "おもちゃ",
         "zh": "玩具"
       },
-      "count": 26
+      "count": 27
     },
     {
       "id": "morze",
@@ -281,7 +281,7 @@
         "ja": "うみのいきもの",
         "zh": "海洋动物"
       },
-      "count": 20
+      "count": 21
     },
     {
       "id": "owady",
@@ -373,7 +373,7 @@
         "ja": "おんがく",
         "zh": "音乐"
       },
-      "count": 25
+      "count": 26
     },
     {
       "id": "emocje",
@@ -492,6 +492,49 @@
     }
   ],
   "items": [
+    {
+      "slug": "buzka-jeza",
+      "title": {
+        "pl": "buźka jeża",
+        "en": "hedgehog face",
+        "de": "Igelgesicht",
+        "fr": "museau de hérisson",
+        "es": "carita de erizo",
+        "it": "faccia di riccio",
+        "pt": "carinha de ouriço",
+        "nl": "egelgezichtje",
+        "uk": "мордочка їжачка",
+        "cs": "ježčí obličej",
+        "sk": "ježkova tvárička",
+        "sv": "igelkottsansikte",
+        "ro": "fețișoară de arici",
+        "hu": "sün arca",
+        "tr": "kirpi yüzü",
+        "ja": "ハリネズミの顔",
+        "zh": "刺猬脸"
+      },
+      "category": "buzki",
+      "tags_pl": [
+        "jeż",
+        "buźka",
+        "kolce",
+        "zwierzę",
+        "las",
+        "nosek"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-11-28T04:52:52.627581",
+      "license": "MIT",
+      "file": "svg/buzki/buzka-jeza.svg",
+      "bytes": 1342,
+      "sha256": "9665b062eac10735e19e1a403555e84e8ae740c70bd15d413f16ebf15a12734c",
+      "page_url": "https://pastelki.club/en/image/buzka-jeza",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-jeza.svg",
+      "site_svg_url": "https://pastelki.club/files/buzka-jeza/buzka-jeza-v1.svg",
+      "site_png_url": "https://pastelki.club/files/buzka-jeza/buzka-jeza-v1.png"
+    },
     {
       "slug": "buzka-kota",
       "title": {
@@ -3097,6 +3140,48 @@
       "site_png_url": "https://pastelki.club/files/szklanka/szklanka-v1.png"
     },
     {
+      "slug": "talerz",
+      "title": {
+        "pl": "talerz",
+        "en": "plate",
+        "de": "Teller",
+        "fr": "assiette",
+        "es": "plato",
+        "it": "piatto",
+        "pt": "prato",
+        "nl": "bord",
+        "uk": "тарілка",
+        "cs": "talíř",
+        "sk": "tanier",
+        "sv": "tallrik",
+        "ro": "farfurie",
+        "hu": "tányér",
+        "tr": "tabak",
+        "ja": "おさら",
+        "zh": "盘子"
+      },
+      "category": "dom",
+      "tags_pl": [
+        "talerz",
+        "naczynia",
+        "kuchnia",
+        "jedzenie",
+        "stół"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2026-11-28T04:52:57.564551",
+      "license": "MIT",
+      "file": "svg/dom/talerz.svg",
+      "bytes": 604,
+      "sha256": "19b3398872996a874364497d7f18c4d5701c4e79a3f44e67c6a3c5e3e2b1c718",
+      "page_url": "https://pastelki.club/en/image/talerz",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/talerz.svg",
+      "site_svg_url": "https://pastelki.club/files/talerz/talerz-v1.svg",
+      "site_png_url": "https://pastelki.club/files/talerz/talerz-v1.png"
+    },
+    {
       "slug": "toothbrush",
       "title": {
         "pl": "szczoteczka do zębów",
@@ -3456,6 +3541,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/domek-na-drzewie.svg",
       "site_svg_url": "https://pastelki.club/files/domek-na-drzewie/domek-na-drzewie-v1.svg",
       "site_png_url": "https://pastelki.club/files/domek-na-drzewie/domek-na-drzewie-v1.png"
+    },
+    {
+      "slug": "domek-z-kominem",
+      "title": {
+        "pl": "domek z kominem",
+        "en": "cottage with a chimney",
+        "de": "Häuschen mit Schornstein",
+        "fr": "maisonnette avec cheminée",
+        "es": "casita con chimenea",
+        "it": "casetta con il camino",
+        "pt": "casinha com chaminé",
+        "nl": "huisje met schoorsteen",
+        "uk": "будиночок з димарем",
+        "cs": "domeček s komínem",
+        "sk": "domček s komínom",
+        "sv": "stuga med skorsten",
+        "ro": "căsuță cu horn",
+        "hu": "házikó kéménnyel",
+        "tr": "bacalı ev",
+        "ja": "えんとつのあるおうち",
+        "zh": "带烟囱的小房子"
+      },
+      "category": "domki",
+      "tags_pl": [
+        "domek",
+        "komin",
+        "dach",
+        "drzwi",
+        "okno"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-11-28T04:52:54.224573",
+      "license": "MIT",
+      "file": "svg/domki/domek-z-kominem.svg",
+      "bytes": 1037,
+      "sha256": "e674e9a5c1beb4d9aeb397cd4649b968e6656b3a07662034f9dfc4cf73aa4a7f",
+      "page_url": "https://pastelki.club/en/image/domek-z-kominem",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/domek-z-kominem.svg",
+      "site_svg_url": "https://pastelki.club/files/domek-z-kominem/domek-z-kominem-v1.svg",
+      "site_png_url": "https://pastelki.club/files/domek-z-kominem/domek-z-kominem-v1.png"
     },
     {
       "slug": "house",
@@ -8096,6 +8223,48 @@
       "site_png_url": "https://pastelki.club/files/krokodylek-maluch/krokodylek-maluch-v1.png"
     },
     {
+      "slug": "kurczatko-w-skorupce",
+      "title": {
+        "pl": "kurczątko w skorupce",
+        "en": "chick in eggshell",
+        "de": "Küken im Ei",
+        "fr": "poussin dans sa coquille",
+        "es": "pollito en el cascarón",
+        "it": "pulcino nel guscio",
+        "pt": "pintinho na casca",
+        "nl": "kuikentje in het eitje",
+        "uk": "курчатко в шкаралупці",
+        "cs": "kuřátko ve skořápce",
+        "sk": "kuriatko v škrupinke",
+        "sv": "kyckling i äggskal",
+        "ro": "puișor în coajă de ou",
+        "hu": "csibe a tojáshéjban",
+        "tr": "yumurtadan çıkan civciv",
+        "ja": "たまごのひよこ",
+        "zh": "蛋壳里的小鸡"
+      },
+      "category": "maluchy",
+      "tags_pl": [
+        "kurczątko",
+        "jajko",
+        "skorupka",
+        "Wielkanoc",
+        "pisklę"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-11-28T04:52:55.625827",
+      "license": "MIT",
+      "file": "svg/maluchy/kurczatko-w-skorupce.svg",
+      "bytes": 1405,
+      "sha256": "30ae3b680bb806fced82fc668fbebbe752decba369b3120098dc7517fa9c6dee",
+      "page_url": "https://pastelki.club/en/image/kurczatko-w-skorupce",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/maluchy/kurczatko-w-skorupce.svg",
+      "site_svg_url": "https://pastelki.club/files/kurczatko-w-skorupce/kurczatko-w-skorupce-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kurczatko-w-skorupce/kurczatko-w-skorupce-v1.png"
+    },
+    {
       "slug": "lamb",
       "title": {
         "pl": "owieczka",
@@ -8759,6 +8928,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/morze/krewetka.svg",
       "site_svg_url": "https://pastelki.club/files/krewetka/krewetka-v4.svg",
       "site_png_url": "https://pastelki.club/files/krewetka/krewetka-v4.png"
+    },
+    {
+      "slug": "lew-morski",
+      "title": {
+        "pl": "lew morski",
+        "en": "sea lion with a ball",
+        "de": "Seelöwe mit Ball",
+        "fr": "otarie avec un ballon",
+        "es": "león marino con una pelota",
+        "it": "leone marino con la palla",
+        "pt": "leão-marinho com bola",
+        "nl": "zeeleeuw met een bal",
+        "uk": "морський лев з м'ячем",
+        "cs": "lachtan s míčem",
+        "sk": "lachtan s loptou",
+        "sv": "sjölejon med boll",
+        "ro": "leu de mare cu minge",
+        "hu": "oroszlánfóka labdával",
+        "tr": "top tutan deniz aslanı",
+        "ja": "ボールをのせたアシカ",
+        "zh": "顶球的海狮"
+      },
+      "category": "morze",
+      "tags_pl": [
+        "lew morski",
+        "morze",
+        "piłka",
+        "płetwy",
+        "cyrk",
+        "zwierzę"
+      ],
+      "color": "grey",
+      "color_hex": "#A3A7AE",
+      "version": 1,
+      "updated_at": "2026-11-28T04:52:50.947292",
+      "license": "MIT",
+      "file": "svg/morze/lew-morski.svg",
+      "bytes": 1807,
+      "sha256": "783a8146aaaa0887bf1ae2d7a0c40917efb8801185c70d237b01a334974188fc",
+      "page_url": "https://pastelki.club/en/image/lew-morski",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/morze/lew-morski.svg",
+      "site_svg_url": "https://pastelki.club/files/lew-morski/lew-morski-v1.svg",
+      "site_png_url": "https://pastelki.club/files/lew-morski/lew-morski-v1.png"
     },
     {
       "slug": "lodz-podwodna",
@@ -9649,6 +9861,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/cymbalki.svg",
       "site_svg_url": "https://pastelki.club/files/cymbalki/cymbalki-v3.svg",
       "site_png_url": "https://pastelki.club/files/cymbalki/cymbalki-v3.png"
+    },
+    {
+      "slug": "dzieciecy-beben-na-stojaku",
+      "title": {
+        "pl": "dziecięcy bęben na stojaku",
+        "en": "Toy drum on a stand",
+        "de": "Kindertrommel auf Ständer",
+        "fr": "Tambour jouet sur pied",
+        "es": "Tambor de juguete con soporte",
+        "it": "Tamburo giocattolo sul supporto",
+        "pt": "Tambor de brinquedo no suporte",
+        "nl": "Speelgoedtrommel op standaard",
+        "uk": "Дитячий барабан на підставці",
+        "cs": "Dětský bubínek na stojanu",
+        "sk": "Detský bubienok na stojane",
+        "sv": "Leksakstrumma på stativ",
+        "ro": "Tobă de jucărie pe suport",
+        "hu": "Játékdob állványon",
+        "tr": "Standlı oyuncak davul",
+        "ja": "スタンドのおもちゃのたいこ",
+        "zh": "支架上的玩具鼓"
+      },
+      "category": "muzyka",
+      "tags_pl": [
+        "bęben",
+        "muzyka",
+        "pałeczki",
+        "instrument",
+        "zabawka"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-11-28T04:53:01.270156",
+      "license": "MIT",
+      "file": "svg/muzyka/dzieciecy-beben-na-stojaku.svg",
+      "bytes": 1162,
+      "sha256": "9d974b07e57d620e51b4021c016d6832fe8613ad5cebf3cc1da95bac33b9aa03",
+      "page_url": "https://pastelki.club/en/image/dzieciecy-beben-na-stojaku",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/dzieciecy-beben-na-stojaku.svg",
+      "site_svg_url": "https://pastelki.club/files/dzieciecy-beben-na-stojaku/dzieciecy-beben-na-stojaku-v1.svg",
+      "site_png_url": "https://pastelki.club/files/dzieciecy-beben-na-stojaku/dzieciecy-beben-na-stojaku-v1.png"
     },
     {
       "slug": "flet",
@@ -14139,6 +14393,49 @@
       "site_png_url": "https://pastelki.club/files/woz-strazacki/woz-strazacki-v1.png"
     },
     {
+      "slug": "woz-z-lodami",
+      "title": {
+        "pl": "wóz z lodami",
+        "en": "ice cream truck",
+        "de": "Eiswagen",
+        "fr": "camion de glaces",
+        "es": "camión de helados",
+        "it": "furgone dei gelati",
+        "pt": "caminhão de sorvete",
+        "nl": "ijscowagen",
+        "uk": "фургон з морозивом",
+        "cs": "zmrzlinářský vůz",
+        "sk": "zmrzlinársky vozík",
+        "sv": "glassbil",
+        "ro": "maşină de îngheţată",
+        "hu": "fagylaltos kocsi",
+        "tr": "dondurma arabası",
+        "ja": "アイスクリームカー",
+        "zh": "冰淇淋车"
+      },
+      "category": "pojazdy",
+      "tags_pl": [
+        "wóz z lodami",
+        "lody",
+        "pojazd",
+        "rożek",
+        "lato",
+        "food truck"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-11-28T04:52:43.626551",
+      "license": "MIT",
+      "file": "svg/pojazdy/woz-z-lodami.svg",
+      "bytes": 1076,
+      "sha256": "a008421cb3dec6125affcc7368e72ab42133e119d0877fd009ba36e33a72d87c",
+      "page_url": "https://pastelki.club/en/image/woz-z-lodami",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/woz-z-lodami.svg",
+      "site_svg_url": "https://pastelki.club/files/woz-z-lodami/woz-z-lodami-v1.svg",
+      "site_png_url": "https://pastelki.club/files/woz-z-lodami/woz-z-lodami-v1.png"
+    },
+    {
       "slug": "woz-z-sianem",
       "title": {
         "pl": "wóz z sianem",
@@ -16710,6 +17007,48 @@
       "site_png_url": "https://pastelki.club/files/koszulka-z-kieszonka/koszulka-z-kieszonka-v1.png"
     },
     {
+      "slug": "koszulka-z-kotkiem",
+      "title": {
+        "pl": "koszulka z kotkiem",
+        "en": "cat t-shirt",
+        "de": "T-Shirt mit Kätzchen",
+        "fr": "t-shirt avec un chaton",
+        "es": "camiseta con gatito",
+        "it": "maglietta con gattino",
+        "pt": "camiseta com gatinho",
+        "nl": "t-shirt met kitten",
+        "uk": "футболка з кошеням",
+        "cs": "tričko s koťátkem",
+        "sk": "tričko s mačiatkom",
+        "sv": "t-shirt med kattunge",
+        "ro": "tricou cu pisicuță",
+        "hu": "póló cicával",
+        "tr": "kedili tişört",
+        "ja": "ねこのTシャツ",
+        "zh": "小猫T恤"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "koszulka",
+        "ubranko",
+        "kotek",
+        "miętowa",
+        "bluzka"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 3,
+      "updated_at": "2026-11-28T20:39:14.490472",
+      "license": "MIT",
+      "file": "svg/ubrania/koszulka-z-kotkiem.svg",
+      "bytes": 1253,
+      "sha256": "bb7e023e1f3b622128a7ccc801884425709ad96cfbcfeec4f3dcee1e11d21706",
+      "page_url": "https://pastelki.club/en/image/koszulka-z-kotkiem",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/koszulka-z-kotkiem.svg",
+      "site_svg_url": "https://pastelki.club/files/koszulka-z-kotkiem/koszulka-z-kotkiem-v3.svg",
+      "site_png_url": "https://pastelki.club/files/koszulka-z-kotkiem/koszulka-z-kotkiem-v3.png"
+    },
+    {
       "slug": "koszulka-z-sercem",
       "title": {
         "pl": "koszulka z sercem",
@@ -17813,6 +18152,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/koparka-zabawka-z-wiaderkiem.svg",
       "site_svg_url": "https://pastelki.club/files/koparka-zabawka-z-wiaderkiem/koparka-zabawka-z-wiaderkiem-v1.svg",
       "site_png_url": "https://pastelki.club/files/koparka-zabawka-z-wiaderkiem/koparka-zabawka-z-wiaderkiem-v1.png"
+    },
+    {
+      "slug": "misio-w-czapce",
+      "title": {
+        "pl": "misio w czapce",
+        "en": "teddy bear in a hat",
+        "de": "Teddybär mit Mütze",
+        "fr": "ours en peluche avec un bonnet",
+        "es": "osito de peluche con gorro",
+        "it": "orsacchiotto con il cappellino",
+        "pt": "ursinho de pelúcia com gorro",
+        "nl": "teddybeer met muts",
+        "uk": "ведмедик у шапочці",
+        "cs": "medvídek v čepici",
+        "sk": "macko v čiapke",
+        "sv": "nalle med mössa",
+        "ro": "ursuleț cu căciulă",
+        "hu": "plüssmaci sapkában",
+        "tr": "şapkalı oyuncak ayı",
+        "ja": "ぼうしをかぶったくまのぬいぐるみ",
+        "zh": "戴帽子的玩具熊"
+      },
+      "category": "zabawki",
+      "tags_pl": [
+        "miś",
+        "pluszak",
+        "czapka",
+        "pompon",
+        "zabawka",
+        "siedzący"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-11-28T04:52:59.150202",
+      "license": "MIT",
+      "file": "svg/zabawki/misio-w-czapce.svg",
+      "bytes": 1666,
+      "sha256": "2661bb0b058f2709fc9fac689ce55b935badc0a47b9a229dd2ee69d62dfef472",
+      "page_url": "https://pastelki.club/en/image/misio-w-czapce",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/misio-w-czapce.svg",
+      "site_svg_url": "https://pastelki.club/files/misio-w-czapce/misio-w-czapce-v1.svg",
+      "site_png_url": "https://pastelki.club/files/misio-w-czapce/misio-w-czapce-v1.png"
     },
     {
       "slug": "party-hat",
@@ -20717,6 +21099,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/zolna.svg",
       "site_svg_url": "https://pastelki.club/files/zolna/zolna-v1.svg",
       "site_png_url": "https://pastelki.club/files/zolna/zolna-v1.png"
+    },
+    {
+      "slug": "zolw-ladowy",
+      "title": {
+        "pl": "żółw lądowy",
+        "en": "tortoise",
+        "de": "Landschildkröte",
+        "fr": "tortue terrestre",
+        "es": "tortuga de tierra",
+        "it": "tartaruga di terra",
+        "pt": "tartaruga terrestre",
+        "nl": "landschildpad",
+        "uk": "сухопутна черепаха",
+        "cs": "suchozemská želva",
+        "sk": "suchozemská korytnačka",
+        "sv": "landsköldpadda",
+        "ro": "țestoasă de uscat",
+        "hu": "szárazföldi teknős",
+        "tr": "kara kaplumbağası",
+        "ja": "リクガメ",
+        "zh": "陆龟"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "żółw",
+        "żółw lądowy",
+        "pancerz",
+        "zwierzę",
+        "gad"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-11-28T04:52:49.631025",
+      "license": "MIT",
+      "file": "svg/zwierzeta/zolw-ladowy.svg",
+      "bytes": 1553,
+      "sha256": "7b2932f4975ed52a94d9aadac7f89bd863aeb6f7157ae4d1c977590bedaac740",
+      "page_url": "https://pastelki.club/en/image/zolw-ladowy",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/zolw-ladowy.svg",
+      "site_svg_url": "https://pastelki.club/files/zolw-ladowy/zolw-ladowy-v1.svg",
+      "site_png_url": "https://pastelki.club/files/zolw-ladowy/zolw-ladowy-v1.png"
     },
     {
       "slug": "zuraw",
