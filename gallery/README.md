@@ -4,21 +4,21 @@
 
 | Category | | Pictures |
 |---|---|--:|
-| [Animals](zwierzeta.md) | Zwierzęta | 64 |
-| [Baby animals](maluchy.md) | Zwierzęce maluchy | 29 |
+| [Animals](zwierzeta.md) | Zwierzęta | 65 |
+| [Baby animals](maluchy.md) | Zwierzęce maluchy | 30 |
 | [Animal faces](buzki.md) | Zwierzęce buźki | 25 |
-| [Food](jedzenie.md) | Jedzenie | 39 |
+| [Food](jedzenie.md) | Jedzenie | 40 |
 | [Nature & weather](natura.md) | Natura i pogoda | 39 |
 | [Houses & places](domki.md) | Domki i miejsca | 25 |
-| [Vehicles](pojazdy.md) | Pojazdy | 24 |
+| [Vehicles](pojazdy.md) | Pojazdy | 26 |
 | [Clothes](ubrania.md) | Ubranka | 29 |
 | [At home](dom.md) | W domu | 33 |
 | [Toys](zabawki.md) | Zabawki | 27 |
-| [Sea creatures](morze.md) | Morskie stworzenia | 21 |
+| [Sea creatures](morze.md) | Morskie stworzenia | 22 |
 | [Bugs & insects](owady.md) | Owady i robaczki | 31 |
 | [Dinosaurs](dinozaury.md) | Dinozaury | 12 |
 | [Space](kosmos.md) | Kosmos | 24 |
 | [Music](muzyka.md) | Muzyka | 26 |
-| [Faces & feelings](emocje.md) | Buzie i emocje | 15 |
+| [Faces & feelings](emocje.md) | Buzie i emocje | 14 |
 | [Celebrations](swieta.md) | Święta i przyjęcia | 21 |
-| [Sports & play](sport.md) | Sport i ruch | 23 |
+| [Sports & play](sport.md) | Sport i ruch | 24 |
