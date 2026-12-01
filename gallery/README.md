@@ -7,18 +7,18 @@
 | [Animals](zwierzeta.md) | Zwierzęta | 65 |
 | [Baby animals](maluchy.md) | Zwierzęce maluchy | 30 |
 | [Animal faces](buzki.md) | Zwierzęce buźki | 25 |
-| [Food](jedzenie.md) | Jedzenie | 40 |
+| [Food](jedzenie.md) | Jedzenie | 41 |
 | [Nature & weather](natura.md) | Natura i pogoda | 39 |
 | [Houses & places](domki.md) | Domki i miejsca | 25 |
 | [Vehicles](pojazdy.md) | Pojazdy | 26 |
-| [Clothes](ubrania.md) | Ubranka | 29 |
-| [At home](dom.md) | W domu | 33 |
+| [Clothes](ubrania.md) | Ubranka | 31 |
+| [At home](dom.md) | W domu | 34 |
 | [Toys](zabawki.md) | Zabawki | 27 |
 | [Sea creatures](morze.md) | Morskie stworzenia | 22 |
-| [Bugs & insects](owady.md) | Owady i robaczki | 31 |
+| [Bugs & insects](owady.md) | Owady i robaczki | 32 |
 | [Dinosaurs](dinozaury.md) | Dinozaury | 12 |
 | [Space](kosmos.md) | Kosmos | 24 |
-| [Music](muzyka.md) | Muzyka | 26 |
+| [Music](muzyka.md) | Muzyka | 27 |
 | [Faces & feelings](emocje.md) | Buzie i emocje | 14 |
-| [Celebrations](swieta.md) | Święta i przyjęcia | 21 |
-| [Sports & play](sport.md) | Sport i ruch | 24 |
+| [Celebrations](swieta.md) | Święta i przyjęcia | 22 |
+| [Sports & play](sport.md) | Sport i ruch | 25 |

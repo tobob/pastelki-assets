@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 513,
+  "count": 521,
   "categories": [
     {
       "id": "zwierzeta",
@@ -120,7 +120,7 @@
         "ja": "たべもの",
         "zh": "食物"
       },
-      "count": 40
+      "count": 41
     },
     {
       "id": "natura",
@@ -212,7 +212,7 @@
         "ja": "ようふく",
         "zh": "衣服"
       },
-      "count": 29
+      "count": 31
     },
     {
       "id": "dom",
@@ -235,7 +235,7 @@
         "ja": "おうちのなか",
         "zh": "家里"
       },
-      "count": 33
+      "count": 34
     },
     {
       "id": "zabawki",
@@ -304,7 +304,7 @@
         "ja": "むし",
         "zh": "昆虫与小虫"
       },
-      "count": 31
+      "count": 32
     },
     {
       "id": "dinozaury",
@@ -373,7 +373,7 @@
         "ja": "おんがく",
         "zh": "音乐"
       },
-      "count": 26
+      "count": 27
     },
     {
       "id": "emocje",
@@ -419,7 +419,7 @@
         "ja": "おいわい",
         "zh": "节日与庆祝"
       },
-      "count": 21
+      "count": 22
     },
     {
       "id": "sport",
@@ -442,7 +442,7 @@
         "ja": "スポーツとあそび",
         "zh": "运动与游戏"
       },
-      "count": 24
+      "count": 25
     }
   ],
   "palette": [
@@ -3345,6 +3345,49 @@
       "site_png_url": "https://pastelki.club/files/walizka/walizka-v1.png"
     },
     {
+      "slug": "zolty-recznik",
+      "title": {
+        "pl": "żółty ręcznik",
+        "en": "yellow towel",
+        "de": "gelbes Handtuch",
+        "fr": "serviette jaune",
+        "es": "toalla amarilla",
+        "it": "asciugamano giallo",
+        "pt": "toalha amarela",
+        "nl": "gele handdoek",
+        "uk": "жовтий рушник",
+        "cs": "žlutý ručník",
+        "sk": "žltý uterák",
+        "sv": "gul handduk",
+        "ro": "prosop galben",
+        "hu": "sárga törölköző",
+        "tr": "sarı havlu",
+        "ja": "黄色いタオル",
+        "zh": "黄色的毛巾"
+      },
+      "category": "dom",
+      "tags_pl": [
+        "ręcznik",
+        "łazienka",
+        "kąpiel",
+        "żółty",
+        "paski",
+        "złożony"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-11-30T09:01:38.374565",
+      "license": "MIT",
+      "file": "svg/dom/zolty-recznik.svg",
+      "bytes": 794,
+      "sha256": "18c2e8f8242260df8db1c3073f456aa257d72564a42da88cca2c798e7c4536db",
+      "page_url": "https://pastelki.club/en/image/zolty-recznik",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/zolty-recznik.svg",
+      "site_svg_url": "https://pastelki.club/files/zolty-recznik/zolty-recznik-v1.svg",
+      "site_png_url": "https://pastelki.club/files/zolty-recznik/zolty-recznik-v1.png"
+    },
+    {
       "slug": "barn",
       "title": {
         "pl": "stodoła",
@@ -5718,6 +5761,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/jedzenie/honey.svg",
       "site_svg_url": "https://pastelki.club/files/honey/honey-v3.svg",
       "site_png_url": "https://pastelki.club/files/honey/honey-v3.png"
+    },
+    {
+      "slug": "jezyna",
+      "title": {
+        "pl": "jeżyna",
+        "en": "blackberry",
+        "de": "Brombeere",
+        "fr": "mûre",
+        "es": "mora",
+        "it": "mora",
+        "pt": "amora",
+        "nl": "braam",
+        "uk": "ожина",
+        "cs": "ostružina",
+        "sk": "černica",
+        "sv": "björnbär",
+        "ro": "mură",
+        "hu": "szeder",
+        "tr": "böğürtlen",
+        "ja": "ブラックベリー",
+        "zh": "黑莓"
+      },
+      "category": "jedzenie",
+      "tags_pl": [
+        "jeżyna",
+        "owoc",
+        "jagoda leśna",
+        "fioletowy",
+        "jedzenie"
+      ],
+      "color": "purple",
+      "color_hex": "#9B6BC9",
+      "version": 1,
+      "updated_at": "2026-11-30T09:01:36.840224",
+      "license": "MIT",
+      "file": "svg/jedzenie/jezyna.svg",
+      "bytes": 2677,
+      "sha256": "bcf3d4ccca4eb1ea6b5bc709e4a9dc250db807eddcafcef42c0ebd0ed1e8af87",
+      "page_url": "https://pastelki.club/en/image/jezyna",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/jedzenie/jezyna.svg",
+      "site_svg_url": "https://pastelki.club/files/jezyna/jezyna-v1.svg",
+      "site_png_url": "https://pastelki.club/files/jezyna/jezyna-v1.png"
     },
     {
       "slug": "kalafior",
@@ -8924,16 +9009,16 @@
       ],
       "color": "blue",
       "color_hex": "#4A90D9",
-      "version": 1,
-      "updated_at": "2026-11-26T08:08:11.626570",
+      "version": 2,
+      "updated_at": "2026-11-30T22:39:11.598595",
       "license": "MIT",
       "file": "svg/morze/kotwica.svg",
-      "bytes": 899,
-      "sha256": "4c083d8db7cb6dab4be4ccfbf2e4f853e83d7e6cd00ff7513a3c983fe4af8dd6",
+      "bytes": 941,
+      "sha256": "abb3a6c7981f2e08d9749c95bce8958a89a12a906c01de086667885ebad4ae20",
       "page_url": "https://pastelki.club/en/image/kotwica",
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/morze/kotwica.svg",
-      "site_svg_url": "https://pastelki.club/files/kotwica/kotwica-v1.svg",
-      "site_png_url": "https://pastelki.club/files/kotwica/kotwica-v1.png"
+      "site_svg_url": "https://pastelki.club/files/kotwica/kotwica-v2.svg",
+      "site_png_url": "https://pastelki.club/files/kotwica/kotwica-v2.png"
     },
     {
       "slug": "krewetka",
@@ -10119,6 +10204,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/gitara.svg",
       "site_svg_url": "https://pastelki.club/files/gitara/gitara-v3.svg",
       "site_png_url": "https://pastelki.club/files/gitara/gitara-v3.png"
+    },
+    {
+      "slug": "gitara-basowa",
+      "title": {
+        "pl": "gitara basowa",
+        "en": "bass guitar",
+        "de": "Bassgitarre",
+        "fr": "guitare basse",
+        "es": "bajo eléctrico",
+        "it": "basso elettrico",
+        "pt": "baixo elétrico",
+        "nl": "basgitaar",
+        "uk": "бас-гітара",
+        "cs": "basová kytara",
+        "sk": "basová gitara",
+        "sv": "elbas",
+        "ro": "chitară bas",
+        "hu": "basszusgitár",
+        "tr": "bas gitar",
+        "ja": "ベースギター",
+        "zh": "贝斯"
+      },
+      "category": "muzyka",
+      "tags_pl": [
+        "gitara",
+        "gitara basowa",
+        "instrument",
+        "muzyka",
+        "struny",
+        "bas"
+      ],
+      "color": "orange",
+      "color_hex": "#F28C38",
+      "version": 1,
+      "updated_at": "2026-11-30T09:01:51.418776",
+      "license": "MIT",
+      "file": "svg/muzyka/gitara-basowa.svg",
+      "bytes": 1300,
+      "sha256": "2598016008330a2ff1800634f9c5fe1f3f396ea11d8aef43cf053e24629b5f2a",
+      "page_url": "https://pastelki.club/en/image/gitara-basowa",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/gitara-basowa.svg",
+      "site_svg_url": "https://pastelki.club/files/gitara-basowa/gitara-basowa-v1.svg",
+      "site_png_url": "https://pastelki.club/files/gitara-basowa/gitara-basowa-v1.png"
     },
     {
       "slug": "marakasy",
@@ -12643,6 +12771,48 @@
       "site_png_url": "https://pastelki.club/files/gasienica-pawika/gasienica-pawika-v1.png"
     },
     {
+      "slug": "gasienica-z-lisciem",
+      "title": {
+        "pl": "gąsienica z liściem",
+        "en": "caterpillar with a leaf",
+        "de": "Raupe mit Blatt",
+        "fr": "chenille avec une feuille",
+        "es": "oruga con una hoja",
+        "it": "bruco con una foglia",
+        "pt": "lagarta com uma folha",
+        "nl": "rups met een blad",
+        "uk": "гусінь з листочком",
+        "cs": "housenka s listem",
+        "sk": "húsenica s listom",
+        "sv": "larv med ett löv",
+        "ro": "omidă cu o frunză",
+        "hu": "hernyó levéllel",
+        "tr": "yapraklı tırtıl",
+        "ja": "はっぱとあおむし",
+        "zh": "毛毛虫和叶子"
+      },
+      "category": "owady",
+      "tags_pl": [
+        "gąsienica",
+        "liść",
+        "owad",
+        "zielony",
+        "robaczek"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-11-30T09:01:46.754152",
+      "license": "MIT",
+      "file": "svg/owady/gasienica-z-lisciem.svg",
+      "bytes": 1820,
+      "sha256": "af3376fd842130812447270980f2d64d464514cbecc49d474f47996fcc725f85",
+      "page_url": "https://pastelki.club/en/image/gasienica-z-lisciem",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/owady/gasienica-z-lisciem.svg",
+      "site_svg_url": "https://pastelki.club/files/gasienica-z-lisciem/gasienica-z-lisciem-v1.svg",
+      "site_png_url": "https://pastelki.club/files/gasienica-z-lisciem/gasienica-z-lisciem-v1.png"
+    },
+    {
       "slug": "jajeczka-motyla-na-lisciu",
       "title": {
         "pl": "jajeczka motyla na liściu",
@@ -12674,16 +12844,16 @@
       ],
       "color": "green",
       "color_hex": "#5BB36A",
-      "version": 1,
-      "updated_at": "2026-11-27T09:01:03.348561",
+      "version": 2,
+      "updated_at": "2026-11-30T22:39:57.830786",
       "license": "MIT",
       "file": "svg/owady/jajeczka-motyla-na-lisciu.svg",
-      "bytes": 1318,
-      "sha256": "6c991a2f946cf61a34c25036adb75af51b238d9c43aad3e85a2ae2c0479cde51",
+      "bytes": 1338,
+      "sha256": "e0716489ecd7e887b42cdfdcbca3885ac2e51358761960cbb1aee585216ddf34",
       "page_url": "https://pastelki.club/en/image/jajeczka-motyla-na-lisciu",
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/owady/jajeczka-motyla-na-lisciu.svg",
-      "site_svg_url": "https://pastelki.club/files/jajeczka-motyla-na-lisciu/jajeczka-motyla-na-lisciu-v1.svg",
-      "site_png_url": "https://pastelki.club/files/jajeczka-motyla-na-lisciu/jajeczka-motyla-na-lisciu-v1.png"
+      "site_svg_url": "https://pastelki.club/files/jajeczka-motyla-na-lisciu/jajeczka-motyla-na-lisciu-v2.svg",
+      "site_png_url": "https://pastelki.club/files/jajeczka-motyla-na-lisciu/jajeczka-motyla-na-lisciu-v2.png"
     },
     {
       "slug": "komar",
@@ -13185,16 +13355,16 @@
       ],
       "color": "green",
       "color_hex": "#5BB36A",
-      "version": 1,
-      "updated_at": "2026-11-27T09:01:07.214724",
+      "version": 2,
+      "updated_at": "2026-11-30T22:40:45.246231",
       "license": "MIT",
       "file": "svg/owady/poczwarka-motyla.svg",
-      "bytes": 1197,
-      "sha256": "2004d56d7bb47968ba476da943823b36dc48a30581d85a1b3957ba98bb17bbf5",
+      "bytes": 1218,
+      "sha256": "c34b4321f057d606234f4c75a686aaaa884f4879eb084fe78268086a03049ed1",
       "page_url": "https://pastelki.club/en/image/poczwarka-motyla",
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/owady/poczwarka-motyla.svg",
-      "site_svg_url": "https://pastelki.club/files/poczwarka-motyla/poczwarka-motyla-v1.svg",
-      "site_png_url": "https://pastelki.club/files/poczwarka-motyla/poczwarka-motyla-v1.png"
+      "site_svg_url": "https://pastelki.club/files/poczwarka-motyla/poczwarka-motyla-v2.svg",
+      "site_png_url": "https://pastelki.club/files/poczwarka-motyla/poczwarka-motyla-v2.png"
     },
     {
       "slug": "pszczolka-na-kwiatku",
@@ -15676,6 +15846,49 @@
       "site_png_url": "https://pastelki.club/files/trampolina/trampolina-v1.png"
     },
     {
+      "slug": "wrotki",
+      "title": {
+        "pl": "wrotki",
+        "en": "roller skate",
+        "de": "Rollschuh",
+        "fr": "patin à roulettes",
+        "es": "patín de ruedas",
+        "it": "pattino a rotelle",
+        "pt": "patim de rodas",
+        "nl": "rolschaats",
+        "uk": "роликовий ковзан",
+        "cs": "kolečková brusle",
+        "sk": "kolieskové korčuľa",
+        "sv": "rullskridsko",
+        "ro": "patină cu rotile",
+        "hu": "görkorcsolya",
+        "tr": "tekerlekli paten",
+        "ja": "ローラースケート",
+        "zh": "轮滑鞋"
+      },
+      "category": "sport",
+      "tags_pl": [
+        "wrotki",
+        "but",
+        "kółka",
+        "kokardka",
+        "sport",
+        "jazda"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-11-30T09:01:49.717301",
+      "license": "MIT",
+      "file": "svg/sport/wrotki.svg",
+      "bytes": 1188,
+      "sha256": "b89984263b04ca3e476261347aa67c4658ac4d6a4f5aef28e058b57e2eb1eb5e",
+      "page_url": "https://pastelki.club/en/image/wrotki",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/wrotki.svg",
+      "site_svg_url": "https://pastelki.club/files/wrotki/wrotki-v1.svg",
+      "site_png_url": "https://pastelki.club/files/wrotki/wrotki-v1.png"
+    },
+    {
       "slug": "zjezdzalnia",
       "title": {
         "pl": "zjeżdżalnia",
@@ -15970,6 +16183,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/choinkowa-bombka.svg",
       "site_svg_url": "https://pastelki.club/files/choinkowa-bombka/choinkowa-bombka-v3.svg",
       "site_png_url": "https://pastelki.club/files/choinkowa-bombka/choinkowa-bombka-v3.png"
+    },
+    {
+      "slug": "ciastko-z-lukrem",
+      "title": {
+        "pl": "ciastko z lukrem",
+        "en": "iced cookie",
+        "de": "Keks mit Zuckerguss",
+        "fr": "biscuit glacé",
+        "es": "galleta con glaseado",
+        "it": "biscotto glassato",
+        "pt": "biscoito com glacê",
+        "nl": "koekje met glazuur",
+        "uk": "печиво з глазур'ю",
+        "cs": "sušenka s polevou",
+        "sk": "sušienka s polevou",
+        "sv": "kaka med glasyr",
+        "ro": "biscuite cu glazură",
+        "hu": "mázas keksz",
+        "tr": "şekerli kurabiye",
+        "ja": "アイシングクッキー",
+        "zh": "糖霜饼干"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "ciastko",
+        "lukier",
+        "słodycze",
+        "przyjęcie",
+        "pierniczek"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-11-30T09:01:48.554254",
+      "license": "MIT",
+      "file": "svg/swieta/ciastko-z-lukrem.svg",
+      "bytes": 898,
+      "sha256": "ea944ee7d7479f558cd111897db99b49fc46f181a8c9bab1bd70a176a5adddd9",
+      "page_url": "https://pastelki.club/en/image/ciastko-z-lukrem",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/ciastko-z-lukrem.svg",
+      "site_svg_url": "https://pastelki.club/files/ciastko-z-lukrem/ciastko-z-lukrem-v1.svg",
+      "site_png_url": "https://pastelki.club/files/ciastko-z-lukrem/ciastko-z-lukrem-v1.png"
     },
     {
       "slug": "czapka-mikolaja",
@@ -17056,6 +17311,49 @@
       "site_png_url": "https://pastelki.club/files/kapelusz-slomkowy/kapelusz-slomkowy-v3.png"
     },
     {
+      "slug": "kolorowy-kostium-klauna",
+      "title": {
+        "pl": "kolorowy kostium klauna",
+        "en": "clown costume",
+        "de": "Clownkostüm",
+        "fr": "costume de clown",
+        "es": "disfraz de payaso",
+        "it": "costume da clown",
+        "pt": "fantasia de palhaço",
+        "nl": "clownspak",
+        "uk": "костюм клоуна",
+        "cs": "klaunský kostým",
+        "sk": "klaunský kostým",
+        "sv": "clowndräkt",
+        "ro": "costum de clovn",
+        "hu": "bohócjelmez",
+        "tr": "palyaço kostümü",
+        "ja": "ピエロの衣装",
+        "zh": "小丑服"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "klaun",
+        "kostium",
+        "kombinezon",
+        "kropki",
+        "falbanka",
+        "cyrk"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-11-30T09:01:54.225620",
+      "license": "MIT",
+      "file": "svg/ubrania/kolorowy-kostium-klauna.svg",
+      "bytes": 1760,
+      "sha256": "4a39a11fc437705d8b89a3a9368703323543bc745dc4134c3967eb84f6c1abc3",
+      "page_url": "https://pastelki.club/en/image/kolorowy-kostium-klauna",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/kolorowy-kostium-klauna.svg",
+      "site_svg_url": "https://pastelki.club/files/kolorowy-kostium-klauna/kolorowy-kostium-klauna-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kolorowy-kostium-klauna/kolorowy-kostium-klauna-v1.png"
+    },
+    {
       "slug": "kombinezon",
       "title": {
         "pl": "kombinezon",
@@ -17471,6 +17769,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/plaszczyk-przeciwdeszczowy.svg",
       "site_svg_url": "https://pastelki.club/files/plaszczyk-przeciwdeszczowy/plaszczyk-przeciwdeszczowy-v1.svg",
       "site_png_url": "https://pastelki.club/files/plaszczyk-przeciwdeszczowy/plaszczyk-przeciwdeszczowy-v1.png"
+    },
+    {
+      "slug": "pomaranczowy-lis-zima-w-szaliku",
+      "title": {
+        "pl": "pomarańczowy lis zimą w szaliku",
+        "en": "fox in a scarf",
+        "de": "Fuchs mit Schal",
+        "fr": "renard avec une écharpe",
+        "es": "zorro con bufanda",
+        "it": "volpe con la sciarpa",
+        "pt": "raposa de cachecol",
+        "nl": "vos met een sjaal",
+        "uk": "лисичка в шарфику",
+        "cs": "liška se šálou",
+        "sk": "líška so šálom",
+        "sv": "räv med halsduk",
+        "ro": "vulpe cu fular",
+        "hu": "róka sállal",
+        "tr": "atkılı tilki",
+        "ja": "マフラーをしたきつね",
+        "zh": "戴围巾的小狐狸"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "lis",
+        "szalik",
+        "zima",
+        "puszysty ogon",
+        "zwierzę",
+        "ubranko"
+      ],
+      "color": "orange",
+      "color_hex": "#F28C38",
+      "version": 1,
+      "updated_at": "2026-11-30T09:01:44.867892",
+      "license": "MIT",
+      "file": "svg/ubrania/pomaranczowy-lis-zima-w-szaliku.svg",
+      "bytes": 2783,
+      "sha256": "e861f9e57aae0e68fab28fe626da1e8aee0e840be3f8061c7b0b2dc2e838f1e1",
+      "page_url": "https://pastelki.club/en/image/pomaranczowy-lis-zima-w-szaliku",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/pomaranczowy-lis-zima-w-szaliku.svg",
+      "site_svg_url": "https://pastelki.club/files/pomaranczowy-lis-zima-w-szaliku/pomaranczowy-lis-zima-w-szaliku-v1.svg",
+      "site_png_url": "https://pastelki.club/files/pomaranczowy-lis-zima-w-szaliku/pomaranczowy-lis-zima-w-szaliku-v1.png"
     },
     {
       "slug": "scarf",
