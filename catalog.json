@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 582,
+  "count": 590,
   "categories": [
     {
       "id": "zwierzeta",
@@ -74,7 +74,7 @@
         "ja": "どうぶつの赤ちゃん",
         "zh": "动物宝宝"
       },
-      "count": 30
+      "count": 31
     },
     {
       "id": "buzki",
@@ -212,7 +212,7 @@
         "ja": "ようふく",
         "zh": "衣服"
       },
-      "count": 31
+      "count": 32
     },
     {
       "id": "dom",
@@ -258,7 +258,7 @@
         "ja": "おもちゃ",
         "zh": "玩具"
       },
-      "count": 28
+      "count": 29
     },
     {
       "id": "morze",
@@ -281,7 +281,7 @@
         "ja": "うみのいきもの",
         "zh": "海洋动物"
       },
-      "count": 22
+      "count": 23
     },
     {
       "id": "owady",
@@ -350,7 +350,7 @@
         "ja": "うちゅう",
         "zh": "太空"
       },
-      "count": 26
+      "count": 27
     },
     {
       "id": "muzyka",
@@ -419,7 +419,7 @@
         "ja": "おいわい",
         "zh": "节日与庆祝"
       },
-      "count": 24
+      "count": 26
     },
     {
       "id": "sport",
@@ -442,7 +442,7 @@
         "ja": "スポーツとあそび",
         "zh": "运动与游戏"
       },
-      "count": 26
+      "count": 27
     }
   ],
   "palette": [
@@ -7669,6 +7669,49 @@
       "site_png_url": "https://pastelki.club/files/gwiazda-spadajaca/gwiazda-spadajaca-v3.png"
     },
     {
+      "slug": "gwiazda-w-koronie",
+      "title": {
+        "pl": "gwiazda w koronie",
+        "en": "Star with a crown",
+        "de": "Stern mit Krone",
+        "fr": "Étoile avec une couronne",
+        "es": "Estrella con corona",
+        "it": "Stella con la corona",
+        "pt": "Estrela com coroa",
+        "nl": "Ster met kroontje",
+        "uk": "Зірка в короні",
+        "cs": "Hvězda s korunkou",
+        "sk": "Hviezda s korunkou",
+        "sv": "Stjärna med krona",
+        "ro": "Stea cu coroană",
+        "hu": "Csillag koronával",
+        "tr": "Taçlı yıldız",
+        "ja": "おうかんをかぶったほし",
+        "zh": "戴皇冠的星星"
+      },
+      "category": "kosmos",
+      "tags_pl": [
+        "gwiazda",
+        "korona",
+        "kosmos",
+        "uśmiech",
+        "złoty",
+        "królewska"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-02T08:10:53.711635",
+      "license": "MIT",
+      "file": "svg/kosmos/gwiazda-w-koronie.svg",
+      "bytes": 1353,
+      "sha256": "b829d9d0828a2fe2239d6cb811e3b63c25a95540e4365280a68f08738303f911",
+      "page_url": "https://pastelki.club/en/image/gwiazda-w-koronie",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/kosmos/gwiazda-w-koronie.svg",
+      "site_svg_url": "https://pastelki.club/files/gwiazda-w-koronie/gwiazda-w-koronie-v1.svg",
+      "site_png_url": "https://pastelki.club/files/gwiazda-w-koronie/gwiazda-w-koronie-v1.png"
+    },
+    {
       "slug": "gwiazdozbior-wielkiego-wozu",
       "title": {
         "pl": "wielki wóz",
@@ -9850,6 +9893,90 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/maluchy/zrebaczek.svg",
       "site_svg_url": "https://pastelki.club/files/zrebaczek/zrebaczek-v5.svg",
       "site_png_url": "https://pastelki.club/files/zrebaczek/zrebaczek-v5.png"
+    },
+    {
+      "slug": "zyrafka-w-szaliku",
+      "title": {
+        "pl": "żyrafka w szaliku",
+        "en": "giraffe in a scarf",
+        "de": "Giraffe mit Schal",
+        "fr": "girafe avec une écharpe",
+        "es": "jirafa con bufanda",
+        "it": "giraffa con la sciarpa",
+        "pt": "girafa de cachecol",
+        "nl": "giraffe met sjaal",
+        "uk": "жирафа в шарфику",
+        "cs": "žirafa se šálou",
+        "sk": "žirafa so šálom",
+        "sv": "giraff med halsduk",
+        "ro": "girafă cu fular",
+        "hu": "zsiráf sállal",
+        "tr": "atkılı zürafa",
+        "ja": "マフラーをしたキリン",
+        "zh": "戴围巾的长颈鹿"
+      },
+      "category": "maluchy",
+      "tags_pl": [
+        "żyrafa",
+        "szalik",
+        "zima",
+        "zwierzę",
+        "maluch"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-02T08:10:52.373133",
+      "license": "MIT",
+      "file": "svg/maluchy/zyrafka-w-szaliku.svg",
+      "bytes": 2583,
+      "sha256": "9fa5736d95078ed7ebe4ce81f08ce533dbb0a431bec617391271f9d3f10e8e27",
+      "page_url": "https://pastelki.club/en/image/zyrafka-w-szaliku",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/maluchy/zyrafka-w-szaliku.svg",
+      "site_svg_url": "https://pastelki.club/files/zyrafka-w-szaliku/zyrafka-w-szaliku-v1.svg",
+      "site_png_url": "https://pastelki.club/files/zyrafka-w-szaliku/zyrafka-w-szaliku-v1.png"
+    },
+    {
+      "slug": "delfinek-skaczacy",
+      "title": {
+        "pl": "delfinek skaczący",
+        "en": "jumping dolphin",
+        "de": "springender Delfin",
+        "fr": "dauphin qui saute",
+        "es": "delfín saltarín",
+        "it": "delfino che salta",
+        "pt": "golfinho saltitante",
+        "nl": "springende dolfijn",
+        "uk": "дельфінчик стрибає",
+        "cs": "skákající delfín",
+        "sk": "skákajúci delfín",
+        "sv": "hoppande delfin",
+        "ro": "delfin care sare",
+        "hu": "ugró delfin",
+        "tr": "zıplayan yunus",
+        "ja": "ジャンプするイルカ",
+        "zh": "跳跃的小海豚"
+      },
+      "category": "morze",
+      "tags_pl": [
+        "delfin",
+        "skok",
+        "morze",
+        "ssak morski",
+        "niebieski"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-02T08:10:46.453717",
+      "license": "MIT",
+      "file": "svg/morze/delfinek-skaczacy.svg",
+      "bytes": 1634,
+      "sha256": "34b6ae3c982daff0f9ffd9d8303549dfaa32a43fe778958dac0ea7ef9b4eb0ca",
+      "page_url": "https://pastelki.club/en/image/delfinek-skaczacy",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/morze/delfinek-skaczacy.svg",
+      "site_svg_url": "https://pastelki.club/files/delfinek-skaczacy/delfinek-skaczacy-v1.svg",
+      "site_png_url": "https://pastelki.club/files/delfinek-skaczacy/delfinek-skaczacy-v1.png"
     },
     {
       "slug": "kalamarnica",
@@ -16714,6 +16841,48 @@
       "site_png_url": "https://pastelki.club/files/dmuchane-kolko-do-plywania/dmuchane-kolko-do-plywania-v2.png"
     },
     {
+      "slug": "duza-czerwona-pilka",
+      "title": {
+        "pl": "duża czerwona piłka",
+        "en": "big red ball",
+        "de": "großer roter Ball",
+        "fr": "grosse balle rouge",
+        "es": "pelota roja grande",
+        "it": "palla rossa grande",
+        "pt": "bola vermelha grande",
+        "nl": "grote rode bal",
+        "uk": "великий червоний м'яч",
+        "cs": "velký červený míč",
+        "sk": "veľká červená lopta",
+        "sv": "stor röd boll",
+        "ro": "minge roșie mare",
+        "hu": "nagy piros labda",
+        "tr": "büyük kırmızı top",
+        "ja": "大きな赤いボール",
+        "zh": "大红球"
+      },
+      "category": "sport",
+      "tags_pl": [
+        "piłka",
+        "czerwona",
+        "zabawka",
+        "sport",
+        "okrągła"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-02T08:10:50.482479",
+      "license": "MIT",
+      "file": "svg/sport/duza-czerwona-pilka.svg",
+      "bytes": 431,
+      "sha256": "3724cd918917bed7341b880a0c0cd081ab842a4bf18c321281f69bdb24bb1f47",
+      "page_url": "https://pastelki.club/en/image/duza-czerwona-pilka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/duza-czerwona-pilka.svg",
+      "site_svg_url": "https://pastelki.club/files/duza-czerwona-pilka/duza-czerwona-pilka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/duza-czerwona-pilka/duza-czerwona-pilka-v1.png"
+    },
+    {
       "slug": "dzwonek-rowerowy",
       "title": {
         "pl": "dzwonek rowerowy",
@@ -17986,6 +18155,49 @@
       "site_png_url": "https://pastelki.club/files/czapka-mikolaja/czapka-mikolaja-v1.png"
     },
     {
+      "slug": "duzy-czerwony-balon",
+      "title": {
+        "pl": "duży czerwony balon",
+        "en": "big red balloon",
+        "de": "großer roter Luftballon",
+        "fr": "gros ballon rouge",
+        "es": "globo rojo grande",
+        "it": "grande palloncino rosso",
+        "pt": "balão vermelho grande",
+        "nl": "grote rode ballon",
+        "uk": "велика червона кулька",
+        "cs": "velký červený balonek",
+        "sk": "veľký červený balón",
+        "sv": "stor röd ballong",
+        "ro": "balon roșu mare",
+        "hu": "nagy piros lufi",
+        "tr": "büyük kırmızı balon",
+        "ja": "大きな赤い風船",
+        "zh": "大红气球"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "balon",
+        "czerwony",
+        "sznurek",
+        "przyjęcie",
+        "urodziny",
+        "święto"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-02T08:10:54.757999",
+      "license": "MIT",
+      "file": "svg/swieta/duzy-czerwony-balon.svg",
+      "bytes": 709,
+      "sha256": "afa306692e0a719bbcd826f4da6f6d0d38bf94a88a00737ecfa768f940a02e9e",
+      "page_url": "https://pastelki.club/en/image/duzy-czerwony-balon",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/duzy-czerwony-balon.svg",
+      "site_svg_url": "https://pastelki.club/files/duzy-czerwony-balon/duzy-czerwony-balon-v1.svg",
+      "site_png_url": "https://pastelki.club/files/duzy-czerwony-balon/duzy-czerwony-balon-v1.png"
+    },
+    {
       "slug": "dyniowa-lampa",
       "title": {
         "pl": "dyniowa lampa",
@@ -18190,6 +18402,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/gwiazdka-zimowa.svg",
       "site_svg_url": "https://pastelki.club/files/gwiazdka-zimowa/gwiazdka-zimowa-v1.svg",
       "site_png_url": "https://pastelki.club/files/gwiazdka-zimowa/gwiazdka-zimowa-v1.png"
+    },
+    {
+      "slug": "kalendarz-adwentowy",
+      "title": {
+        "pl": "kalendarz adwentowy",
+        "en": "advent calendar",
+        "de": "Adventskalender",
+        "fr": "calendrier de l'Avent",
+        "es": "calendario de Adviento",
+        "it": "calendario dell'Avvento",
+        "pt": "calendário do Advento",
+        "nl": "adventskalender",
+        "uk": "адвент-календар",
+        "cs": "adventní kalendář",
+        "sk": "adventný kalendár",
+        "sv": "adventskalender",
+        "ro": "calendar de Advent",
+        "hu": "adventi naptár",
+        "tr": "Advent takvimi",
+        "ja": "アドベントカレンダー",
+        "zh": "降临节日历"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "kalendarz adwentowy",
+        "Boże Narodzenie",
+        "drzwiczki",
+        "gwiazdka",
+        "grudzień"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-02T08:11:02.321068",
+      "license": "MIT",
+      "file": "svg/swieta/kalendarz-adwentowy.svg",
+      "bytes": 1424,
+      "sha256": "460e3595c615fee65762933063e0a071fd23df6d0814d2bac9e93d500621f61c",
+      "page_url": "https://pastelki.club/en/image/kalendarz-adwentowy",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/kalendarz-adwentowy.svg",
+      "site_svg_url": "https://pastelki.club/files/kalendarz-adwentowy/kalendarz-adwentowy-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kalendarz-adwentowy/kalendarz-adwentowy-v1.png"
     },
     {
       "slug": "kapelusz-czarodzieja",
@@ -18779,6 +19033,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/boot.svg",
       "site_svg_url": "https://pastelki.club/files/boot/boot-v1.svg",
       "site_png_url": "https://pastelki.club/files/boot/boot-v1.png"
+    },
+    {
+      "slug": "cieply-szalik-w-paski",
+      "title": {
+        "pl": "ciepły szalik w paski",
+        "en": "striped scarf",
+        "de": "gestreifter Schal",
+        "fr": "écharpe rayée",
+        "es": "bufanda de rayas",
+        "it": "sciarpa a righe",
+        "pt": "cachecol listrado",
+        "nl": "gestreepte sjaal",
+        "uk": "смугастий шарф",
+        "cs": "pruhovaný šátek",
+        "sk": "pruhovaný šál",
+        "sv": "randig halsduk",
+        "ro": "fular în dungi",
+        "hu": "csíkos sál",
+        "tr": "çizgili atkı",
+        "ja": "しましまのマフラー",
+        "zh": "条纹围巾"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "szalik",
+        "ubranka",
+        "zima",
+        "paski",
+        "różowy",
+        "ciepłe"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-12-02T08:10:47.722835",
+      "license": "MIT",
+      "file": "svg/ubrania/cieply-szalik-w-paski.svg",
+      "bytes": 1535,
+      "sha256": "0038d907e7b96dca3a8b473403972f2e70b5bef6277add2522c4a7ec11fb713c",
+      "page_url": "https://pastelki.club/en/image/cieply-szalik-w-paski",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/cieply-szalik-w-paski.svg",
+      "site_svg_url": "https://pastelki.club/files/cieply-szalik-w-paski/cieply-szalik-w-paski-v1.svg",
+      "site_png_url": "https://pastelki.club/files/cieply-szalik-w-paski/cieply-szalik-w-paski-v1.png"
     },
     {
       "slug": "czapka-z-daszkiem",
@@ -20684,6 +20981,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/pluszowa-zyrafa.svg",
       "site_svg_url": "https://pastelki.club/files/pluszowa-zyrafa/pluszowa-zyrafa-v1.svg",
       "site_png_url": "https://pastelki.club/files/pluszowa-zyrafa/pluszowa-zyrafa-v1.png"
+    },
+    {
+      "slug": "pluszowy-kotek",
+      "title": {
+        "pl": "pluszowy kotek",
+        "en": "plush kitten",
+        "de": "Plüschkätzchen",
+        "fr": "chaton en peluche",
+        "es": "gatito de peluche",
+        "it": "gattino di peluche",
+        "pt": "gatinho de pelúcia",
+        "nl": "knuffelkatje",
+        "uk": "плюшеве кошеня",
+        "cs": "plyšové koťátko",
+        "sk": "plyšové mačiatko",
+        "sv": "gosekatt",
+        "ro": "pisicuță de pluș",
+        "hu": "plüss cica",
+        "tr": "peluş kedi",
+        "ja": "ぬいぐるみの子ねこ",
+        "zh": "毛绒小猫"
+      },
+      "category": "zabawki",
+      "tags_pl": [
+        "kotek",
+        "pluszak",
+        "zabawka",
+        "kot",
+        "miś pluszowy",
+        "szary"
+      ],
+      "color": "grey",
+      "color_hex": "#A3A7AE",
+      "version": 1,
+      "updated_at": "2026-12-02T08:10:49.407137",
+      "license": "MIT",
+      "file": "svg/zabawki/pluszowy-kotek.svg",
+      "bytes": 2250,
+      "sha256": "20f7df355d59ad95e21e08c39362c263b7243ed33c1f311da4c1210ec97b4d5d",
+      "page_url": "https://pastelki.club/en/image/pluszowy-kotek",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/pluszowy-kotek.svg",
+      "site_svg_url": "https://pastelki.club/files/pluszowy-kotek/pluszowy-kotek-v1.svg",
+      "site_png_url": "https://pastelki.club/files/pluszowy-kotek/pluszowy-kotek-v1.png"
     },
     {
       "slug": "pluszowy-krolik",
