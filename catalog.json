@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 590,
+  "count": 606,
   "categories": [
     {
       "id": "zwierzeta",
@@ -51,7 +51,7 @@
         "ja": "どうぶつ",
         "zh": "动物"
       },
-      "count": 82
+      "count": 88
     },
     {
       "id": "maluchy",
@@ -74,7 +74,7 @@
         "ja": "どうぶつの赤ちゃん",
         "zh": "动物宝宝"
       },
-      "count": 31
+      "count": 32
     },
     {
       "id": "buzki",
@@ -97,7 +97,7 @@
         "ja": "どうぶつのかお",
         "zh": "动物脸蛋"
       },
-      "count": 26
+      "count": 28
     },
     {
       "id": "jedzenie",
@@ -143,7 +143,7 @@
         "ja": "しぜん・てんき",
         "zh": "自然与天气"
       },
-      "count": 55
+      "count": 56
     },
     {
       "id": "domki",
@@ -166,7 +166,7 @@
         "ja": "おうち・まち",
         "zh": "房屋与场所"
       },
-      "count": 26
+      "count": 27
     },
     {
       "id": "pojazdy",
@@ -212,7 +212,7 @@
         "ja": "ようふく",
         "zh": "衣服"
       },
-      "count": 32
+      "count": 35
     },
     {
       "id": "dom",
@@ -327,7 +327,7 @@
         "ja": "きょうりゅう",
         "zh": "恐龙"
       },
-      "count": 14
+      "count": 15
     },
     {
       "id": "kosmos",
@@ -442,7 +442,7 @@
         "ja": "スポーツとあそび",
         "zh": "运动与游戏"
       },
-      "count": 27
+      "count": 28
     }
   ],
   "palette": [
@@ -534,6 +534,92 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-jeza.svg",
       "site_svg_url": "https://pastelki.club/files/buzka-jeza/buzka-jeza-v1.svg",
       "site_png_url": "https://pastelki.club/files/buzka-jeza/buzka-jeza-v1.png"
+    },
+    {
+      "slug": "buzka-kaczki",
+      "title": {
+        "pl": "buźka kaczki",
+        "en": "duck face",
+        "de": "Entengesicht",
+        "fr": "tête de canard",
+        "es": "carita de pato",
+        "it": "faccina di papera",
+        "pt": "carinha de pato",
+        "nl": "eendengezicht",
+        "uk": "мордочка качки",
+        "cs": "kachní obličej",
+        "sk": "kačacia tvárička",
+        "sv": "anksikte",
+        "ro": "fața de rățușcă",
+        "hu": "kacsa arca",
+        "tr": "ördek yüzü",
+        "ja": "あひるのかお",
+        "zh": "小鸭脸"
+      },
+      "category": "buzki",
+      "tags_pl": [
+        "kaczka",
+        "buźka",
+        "ptak",
+        "żółta",
+        "dziób",
+        "zwierzątko"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-03T08:08:53.585442",
+      "license": "MIT",
+      "file": "svg/buzki/buzka-kaczki.svg",
+      "bytes": 1078,
+      "sha256": "abbfc4f8c0797bf38b70ba9f9e053b84c32c5bff4c903e97af0c00485e2aee1d",
+      "page_url": "https://pastelki.club/en/image/buzka-kaczki",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-kaczki.svg",
+      "site_svg_url": "https://pastelki.club/files/buzka-kaczki/buzka-kaczki-v1.svg",
+      "site_png_url": "https://pastelki.club/files/buzka-kaczki/buzka-kaczki-v1.png"
+    },
+    {
+      "slug": "buzka-konia",
+      "title": {
+        "pl": "buźka konia",
+        "en": "horse face",
+        "de": "Pferdegesicht",
+        "fr": "tête de cheval",
+        "es": "cara de caballo",
+        "it": "muso di cavallo",
+        "pt": "carinha de cavalo",
+        "nl": "paardengezicht",
+        "uk": "мордочка коня",
+        "cs": "koňská tvářička",
+        "sk": "konská tvárička",
+        "sv": "hästansikte",
+        "ro": "fața calului",
+        "hu": "lovacska",
+        "tr": "at yüzü",
+        "ja": "うまのかお",
+        "zh": "小马的脸"
+      },
+      "category": "buzki",
+      "tags_pl": [
+        "koń",
+        "buźka",
+        "głowa",
+        "grzywka",
+        "zwierzę",
+        "wieś"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-03T08:08:55.981145",
+      "license": "MIT",
+      "file": "svg/buzki/buzka-konia.svg",
+      "bytes": 1679,
+      "sha256": "76828a3e57c005ba3fbb591a1067c553bd1f664a7d6d06a5f85a86092e35d942",
+      "page_url": "https://pastelki.club/en/image/buzka-konia",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-konia.svg",
+      "site_svg_url": "https://pastelki.club/files/buzka-konia/buzka-konia-v1.svg",
+      "site_png_url": "https://pastelki.club/files/buzka-konia/buzka-konia-v1.png"
     },
     {
       "slug": "buzka-kota",
@@ -2147,6 +2233,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dinozaury/welociraptor-z-piorkami.svg",
       "site_svg_url": "https://pastelki.club/files/welociraptor-z-piorkami/welociraptor-z-piorkami-v1.svg",
       "site_png_url": "https://pastelki.club/files/welociraptor-z-piorkami/welociraptor-z-piorkami-v1.png"
+    },
+    {
+      "slug": "zielony-dinozaurek",
+      "title": {
+        "pl": "zielony dinozaurek",
+        "en": "little green dinosaur",
+        "de": "kleiner grüner Dinosaurier",
+        "fr": "petit dinosaure vert",
+        "es": "dinosaurio verde pequeño",
+        "it": "dinosauro verde piccolo",
+        "pt": "dinossauro verde pequeno",
+        "nl": "groen dinosaurusje",
+        "uk": "зелений динозаврик",
+        "cs": "zelený dinosaurus",
+        "sk": "zelený dinosaurus",
+        "sv": "liten grön dinosaurie",
+        "ro": "dinozaur verde mic",
+        "hu": "kis zöld dinoszaurusz",
+        "tr": "küçük yeşil dinozor",
+        "ja": "みどりのこいきょうりゅう",
+        "zh": "绿色小恐龙"
+      },
+      "category": "dinozaury",
+      "tags_pl": [
+        "dinozaur",
+        "zielony",
+        "dinozaurek",
+        "zwierzątko",
+        "uśmiech"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-03T08:09:03.559357",
+      "license": "MIT",
+      "file": "svg/dinozaury/zielony-dinozaurek.svg",
+      "bytes": 1755,
+      "sha256": "14032f6d9ed9e9b1046822a76c4f85921ad29e19bb96ae87f171192cec0ce914",
+      "page_url": "https://pastelki.club/en/image/zielony-dinozaurek",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dinozaury/zielony-dinozaurek.svg",
+      "site_svg_url": "https://pastelki.club/files/zielony-dinozaurek/zielony-dinozaurek-v1.svg",
+      "site_png_url": "https://pastelki.club/files/zielony-dinozaurek/zielony-dinozaurek-v1.png"
     },
     {
       "slug": "bed",
@@ -4912,6 +5040,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/trojkatny-namiot-cyrkowy.svg",
       "site_svg_url": "https://pastelki.club/files/trojkatny-namiot-cyrkowy/trojkatny-namiot-cyrkowy-v1.svg",
       "site_png_url": "https://pastelki.club/files/trojkatny-namiot-cyrkowy/trojkatny-namiot-cyrkowy-v1.png"
+    },
+    {
+      "slug": "wesole-miasteczko-karuzela",
+      "title": {
+        "pl": "wesołe miasteczko: karuzela",
+        "en": "merry-go-round",
+        "de": "Karussell",
+        "fr": "manège",
+        "es": "tiovivo",
+        "it": "giostra",
+        "pt": "carrossel",
+        "nl": "draaimolen",
+        "uk": "карусель",
+        "cs": "kolotoč",
+        "sk": "kolotoč",
+        "sv": "karusell",
+        "ro": "carusel",
+        "hu": "körhinta",
+        "tr": "atlıkarınca",
+        "ja": "メリーゴーラウンド",
+        "zh": "旋转木马"
+      },
+      "category": "domki",
+      "tags_pl": [
+        "karuzela",
+        "wesołe miasteczko",
+        "konik",
+        "daszek w paski",
+        "plac zabaw"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-03T08:09:05.039896",
+      "license": "MIT",
+      "file": "svg/domki/wesole-miasteczko-karuzela.svg",
+      "bytes": 3281,
+      "sha256": "528d1868e9b0840ed39658da20bc8b4e7ceb2c7c54bf74961aca77d1382f489f",
+      "page_url": "https://pastelki.club/en/image/wesole-miasteczko-karuzela",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/wesole-miasteczko-karuzela.svg",
+      "site_svg_url": "https://pastelki.club/files/wesole-miasteczko-karuzela/wesole-miasteczko-karuzela-v1.svg",
+      "site_png_url": "https://pastelki.club/files/wesole-miasteczko-karuzela/wesole-miasteczko-karuzela-v1.png"
     },
     {
       "slug": "wiatrak",
@@ -9554,6 +9724,48 @@
       "site_png_url": "https://pastelki.club/files/maly-pies-szczeniak-z-pilka/maly-pies-szczeniak-z-pilka-v1.png"
     },
     {
+      "slug": "maly-wieloryb",
+      "title": {
+        "pl": "mały wieloryb",
+        "en": "baby whale",
+        "de": "kleiner Wal",
+        "fr": "bébé baleine",
+        "es": "ballenita",
+        "it": "balenottero",
+        "pt": "baleiazinha",
+        "nl": "kleine walvis",
+        "uk": "маленький кит",
+        "cs": "malá velryba",
+        "sk": "malá veľryba",
+        "sv": "liten val",
+        "ro": "balenă mică",
+        "hu": "kis bálna",
+        "tr": "yavru balina",
+        "ja": "こくじらのあかちゃん",
+        "zh": "小鲸鱼"
+      },
+      "category": "maluchy",
+      "tags_pl": [
+        "wieloryb",
+        "maluch",
+        "morze",
+        "fontanna",
+        "niebieski"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-03T08:09:06.590442",
+      "license": "MIT",
+      "file": "svg/maluchy/maly-wieloryb.svg",
+      "bytes": 1857,
+      "sha256": "e16c168568d09052c0abb1a98313f9dadd6a9dc77f5880500ba805848e0cde10",
+      "page_url": "https://pastelki.club/en/image/maly-wieloryb",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/maluchy/maly-wieloryb.svg",
+      "site_svg_url": "https://pastelki.club/files/maly-wieloryb/maly-wieloryb-v1.svg",
+      "site_png_url": "https://pastelki.club/files/maly-wieloryb/maly-wieloryb-v1.png"
+    },
+    {
       "slug": "mlode-lisiatko",
       "title": {
         "pl": "młode lisiątko",
@@ -12655,6 +12867,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/natura/karmnik.svg",
       "site_svg_url": "https://pastelki.club/files/karmnik/karmnik-v1.svg",
       "site_png_url": "https://pastelki.club/files/karmnik/karmnik-v1.png"
+    },
+    {
+      "slug": "kasztan",
+      "title": {
+        "pl": "kasztan",
+        "en": "chestnut",
+        "de": "Kastanie",
+        "fr": "marron",
+        "es": "castaña",
+        "it": "castagna",
+        "pt": "castanha",
+        "nl": "kastanje",
+        "uk": "каштан",
+        "cs": "kaštan",
+        "sk": "gaštan",
+        "sv": "kastanj",
+        "ro": "castană",
+        "hu": "vadgesztenye",
+        "tr": "kestane",
+        "ja": "栗",
+        "zh": "栗子"
+      },
+      "category": "natura",
+      "tags_pl": [
+        "kasztan",
+        "jesień",
+        "natura",
+        "orzech",
+        "przyroda"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-03T08:08:57.249486",
+      "license": "MIT",
+      "file": "svg/natura/kasztan.svg",
+      "bytes": 908,
+      "sha256": "db71b0ce92e8b82ee7bed04201a6bbfbdc7460743d1ae48770070fcba8537bb0",
+      "page_url": "https://pastelki.club/en/image/kasztan",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/natura/kasztan.svg",
+      "site_svg_url": "https://pastelki.club/files/kasztan/kasztan-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kasztan/kasztan-v1.png"
     },
     {
       "slug": "kepka-trawy",
@@ -17139,6 +17393,49 @@
       "site_png_url": "https://pastelki.club/files/koparka-piaskowa/koparka-piaskowa-v3.png"
     },
     {
+      "slug": "krokiet",
+      "title": {
+        "pl": "krokiet",
+        "en": "croquet",
+        "de": "Krocket",
+        "fr": "croquet",
+        "es": "croquet",
+        "it": "croquet",
+        "pt": "croquet",
+        "nl": "croquet",
+        "uk": "крокет",
+        "cs": "kroket",
+        "sk": "kroket",
+        "sv": "krocket",
+        "ro": "crochet",
+        "hu": "krokett",
+        "tr": "kroket",
+        "ja": "クロッケー",
+        "zh": "槌球"
+      },
+      "category": "sport",
+      "tags_pl": [
+        "krokiet",
+        "młotek",
+        "kula",
+        "sport",
+        "gra",
+        "trawnik"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-03T11:47:47.464497",
+      "license": "MIT",
+      "file": "svg/sport/krokiet.svg",
+      "bytes": 698,
+      "sha256": "edf70b0a60d480218fece75d78a20edab6a3e99bdfc5d86f5783482064779e8b",
+      "page_url": "https://pastelki.club/en/image/krokiet",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/krokiet.svg",
+      "site_svg_url": "https://pastelki.club/files/krokiet/krokiet-v1.svg",
+      "site_png_url": "https://pastelki.club/files/krokiet/krokiet-v1.png"
+    },
+    {
       "slug": "lopata-do-sniegu",
       "title": {
         "pl": "łopata do śniegu",
@@ -19035,6 +19332,49 @@
       "site_png_url": "https://pastelki.club/files/boot/boot-v1.png"
     },
     {
+      "slug": "ciepla-czapka-dla-misia",
+      "title": {
+        "pl": "ciepła czapka dla misia",
+        "en": "teddy bear's winter hat",
+        "de": "warme Mütze für den Teddy",
+        "fr": "bonnet chaud pour l'ourson",
+        "es": "gorro de invierno para el osito",
+        "it": "cappellino caldo per l'orsetto",
+        "pt": "gorro quentinho para o ursinho",
+        "nl": "warme muts voor de beer",
+        "uk": "тепла шапка для ведмедика",
+        "cs": "teplá čepice pro medvídka",
+        "sk": "teplá čiapka pre medvedíka",
+        "sv": "varm mössa till nallen",
+        "ro": "căciulă groasă pentru ursuleț",
+        "hu": "meleg sapka a mackónak",
+        "tr": "ayıcık için sıcak bere",
+        "ja": "くまさんのあたたかいぼうし",
+        "zh": "小熊的暖帽子"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "czapka",
+        "pompon",
+        "zima",
+        "paski",
+        "ubranko",
+        "miś"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-03T08:09:07.817734",
+      "license": "MIT",
+      "file": "svg/ubrania/ciepla-czapka-dla-misia.svg",
+      "bytes": 1074,
+      "sha256": "363da0273c871f2e84565d60bcf7b82889b37764c26b19b28f2d4a2528e475b4",
+      "page_url": "https://pastelki.club/en/image/ciepla-czapka-dla-misia",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/ciepla-czapka-dla-misia.svg",
+      "site_svg_url": "https://pastelki.club/files/ciepla-czapka-dla-misia/ciepla-czapka-dla-misia-v1.svg",
+      "site_png_url": "https://pastelki.club/files/ciepla-czapka-dla-misia/ciepla-czapka-dla-misia-v1.png"
+    },
+    {
       "slug": "cieply-szalik-w-paski",
       "title": {
         "pl": "ciepły szalik w paski",
@@ -19748,6 +20088,49 @@
       "site_png_url": "https://pastelki.club/files/kotek-w-kapeluszu/kotek-w-kapeluszu-v1.png"
     },
     {
+      "slug": "kozaczek",
+      "title": {
+        "pl": "kozaczek",
+        "en": "little boot",
+        "de": "Stiefelchen",
+        "fr": "petite botte",
+        "es": "botita",
+        "it": "stivaletto",
+        "pt": "botinha",
+        "nl": "laarsje",
+        "uk": "чобіток",
+        "cs": "botička",
+        "sk": "čižmička",
+        "sv": "känga",
+        "ro": "cizmuliță",
+        "hu": "csizma",
+        "tr": "küçük bot",
+        "ja": "ブーツ",
+        "zh": "小靴子"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "kozaczek",
+        "but",
+        "ubranko",
+        "czerwony",
+        "zima",
+        "obuwie"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-03T08:08:58.898783",
+      "license": "MIT",
+      "file": "svg/ubrania/kozaczek.svg",
+      "bytes": 701,
+      "sha256": "7aab657f0e365cc763608b9f442c454edb44fad5b2d19a2a4edf9f7f608d4574",
+      "page_url": "https://pastelki.club/en/image/kozaczek",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/kozaczek.svg",
+      "site_svg_url": "https://pastelki.club/files/kozaczek/kozaczek-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kozaczek/kozaczek-v1.png"
+    },
+    {
       "slug": "mitten",
       "title": {
         "pl": "rękawiczka",
@@ -20225,6 +20608,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/sweter.svg",
       "site_svg_url": "https://pastelki.club/files/sweter/sweter-v3.svg",
       "site_png_url": "https://pastelki.club/files/sweter/sweter-v3.png"
+    },
+    {
+      "slug": "sweterek-z-guzikami",
+      "title": {
+        "pl": "sweterek z guzikami",
+        "en": "cardigan with buttons",
+        "de": "Strickjacke mit Knöpfen",
+        "fr": "gilet avec des boutons",
+        "es": "chaqueta de punto con botones",
+        "it": "cardigan con i bottoni",
+        "pt": "casaco de malha com botões",
+        "nl": "vest met knopen",
+        "uk": "светрик з гудзиками",
+        "cs": "svetřík s knoflíky",
+        "sk": "sveter s gombíkmi",
+        "sv": "kofta med knappar",
+        "ro": "cardigan cu nasturi",
+        "hu": "kardigán gombokkal",
+        "tr": "düğmeli hırka",
+        "ja": "ボタンのカーディガン",
+        "zh": "带纽扣的开衫"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "sweterek",
+        "ubranie",
+        "guziki",
+        "różowy",
+        "rozpinany"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-12-03T08:09:01.396898",
+      "license": "MIT",
+      "file": "svg/ubrania/sweterek-z-guzikami.svg",
+      "bytes": 1164,
+      "sha256": "4f3a94aab6c04773de10c0389ae0651b4a511e7f9d2428463d5348db7399dc29",
+      "page_url": "https://pastelki.club/en/image/sweterek-z-guzikami",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/sweterek-z-guzikami.svg",
+      "site_svg_url": "https://pastelki.club/files/sweterek-z-guzikami/sweterek-z-guzikami-v1.svg",
+      "site_png_url": "https://pastelki.club/files/sweterek-z-guzikami/sweterek-z-guzikami-v1.png"
     },
     {
       "slug": "sztormiak-zolty-z-kapturem",
@@ -21482,6 +21907,47 @@
       "site_png_url": "https://pastelki.club/files/alpaka/alpaka-v2.png"
     },
     {
+      "slug": "bazancica-w-gniezdzie",
+      "title": {
+        "pl": "bażancica w gnieździe",
+        "en": "pheasant hen on her nest",
+        "de": "pheasant hen on her nest",
+        "fr": "pheasant hen on her nest",
+        "es": "pheasant hen on her nest",
+        "it": "pheasant hen on her nest",
+        "pt": "pheasant hen on her nest",
+        "nl": "pheasant hen on her nest",
+        "uk": "pheasant hen on her nest",
+        "cs": "pheasant hen on her nest",
+        "sk": "pheasant hen on her nest",
+        "sv": "pheasant hen on her nest",
+        "ro": "pheasant hen on her nest",
+        "hu": "pheasant hen on her nest",
+        "tr": "pheasant hen on her nest",
+        "ja": "pheasant hen on her nest",
+        "zh": "pheasant hen on her nest"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "bażant",
+        "ptak",
+        "gniazdo",
+        "wiosna"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-03T08:09:10.935151",
+      "license": "MIT",
+      "file": "svg/zwierzeta/bazancica-w-gniezdzie.svg",
+      "bytes": 3196,
+      "sha256": "186960f7ee522af657513c27d2d8134225a22e3ea35237c1d251cde1fd183877",
+      "page_url": "https://pastelki.club/en/image/bazancica-w-gniezdzie",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/bazancica-w-gniezdzie.svg",
+      "site_svg_url": "https://pastelki.club/files/bazancica-w-gniezdzie/bazancica-w-gniezdzie-v1.svg",
+      "site_png_url": "https://pastelki.club/files/bazancica-w-gniezdzie/bazancica-w-gniezdzie-v1.png"
+    },
+    {
       "slug": "bazant",
       "title": {
         "pl": "bażant",
@@ -22351,6 +22817,47 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/gil.svg",
       "site_svg_url": "https://pastelki.club/files/gil/gil-v1.svg",
       "site_png_url": "https://pastelki.club/files/gil/gil-v1.png"
+    },
+    {
+      "slug": "gil-samica",
+      "title": {
+        "pl": "gil (samica)",
+        "en": "female bullfinch",
+        "de": "female bullfinch",
+        "fr": "female bullfinch",
+        "es": "female bullfinch",
+        "it": "female bullfinch",
+        "pt": "female bullfinch",
+        "nl": "female bullfinch",
+        "uk": "female bullfinch",
+        "cs": "female bullfinch",
+        "sk": "female bullfinch",
+        "sv": "female bullfinch",
+        "ro": "female bullfinch",
+        "hu": "female bullfinch",
+        "tr": "female bullfinch",
+        "ja": "female bullfinch",
+        "zh": "female bullfinch"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "gil",
+        "ptak",
+        "zima",
+        "ptaki zimą"
+      ],
+      "color": "grey",
+      "color_hex": "#A3A7AE",
+      "version": 1,
+      "updated_at": "2026-12-03T08:09:09.234472",
+      "license": "MIT",
+      "file": "svg/zwierzeta/gil-samica.svg",
+      "bytes": 2246,
+      "sha256": "cbad1b783757577d6101a9d0149aed100a69ec65f72dd60d4f1a26c5d7addb86",
+      "page_url": "https://pastelki.club/en/image/gil-samica",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/gil-samica.svg",
+      "site_svg_url": "https://pastelki.club/files/gil-samica/gil-samica-v1.svg",
+      "site_png_url": "https://pastelki.club/files/gil-samica/gil-samica-v1.png"
     },
     {
       "slug": "giraffe",
@@ -23299,6 +23806,88 @@
       "site_png_url": "https://pastelki.club/files/lew/lew-v1.png"
     },
     {
+      "slug": "lis-polarny-latem",
+      "title": {
+        "pl": "lis polarny latem",
+        "en": "Arctic fox in summer",
+        "de": "Arctic fox in summer",
+        "fr": "Arctic fox in summer",
+        "es": "Arctic fox in summer",
+        "it": "Arctic fox in summer",
+        "pt": "Arctic fox in summer",
+        "nl": "Arctic fox in summer",
+        "uk": "Arctic fox in summer",
+        "cs": "Arctic fox in summer",
+        "sk": "Arctic fox in summer",
+        "sv": "Arctic fox in summer",
+        "ro": "Arctic fox in summer",
+        "hu": "Arctic fox in summer",
+        "tr": "Arctic fox in summer",
+        "ja": "Arctic fox in summer",
+        "zh": "Arctic fox in summer"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "lis polarny",
+        "lis",
+        "północ",
+        "lato"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-03T08:09:16.095837",
+      "license": "MIT",
+      "file": "svg/zwierzeta/lis-polarny-latem.svg",
+      "bytes": 2131,
+      "sha256": "c1cb651833782c5833be77951cd27051274d8a203283e14e291ec2e0ca56f3ef",
+      "page_url": "https://pastelki.club/en/image/lis-polarny-latem",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/lis-polarny-latem.svg",
+      "site_svg_url": "https://pastelki.club/files/lis-polarny-latem/lis-polarny-latem-v1.svg",
+      "site_png_url": "https://pastelki.club/files/lis-polarny-latem/lis-polarny-latem-v1.png"
+    },
+    {
+      "slug": "lis-polarny-zima",
+      "title": {
+        "pl": "lis polarny zimą",
+        "en": "Arctic fox in winter",
+        "de": "Arctic fox in winter",
+        "fr": "Arctic fox in winter",
+        "es": "Arctic fox in winter",
+        "it": "Arctic fox in winter",
+        "pt": "Arctic fox in winter",
+        "nl": "Arctic fox in winter",
+        "uk": "Arctic fox in winter",
+        "cs": "Arctic fox in winter",
+        "sk": "Arctic fox in winter",
+        "sv": "Arctic fox in winter",
+        "ro": "Arctic fox in winter",
+        "hu": "Arctic fox in winter",
+        "tr": "Arctic fox in winter",
+        "ja": "Arctic fox in winter",
+        "zh": "Arctic fox in winter"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "lis polarny",
+        "lis",
+        "śnieg",
+        "zima"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2026-12-03T08:09:17.342055",
+      "license": "MIT",
+      "file": "svg/zwierzeta/lis-polarny-zima.svg",
+      "bytes": 2274,
+      "sha256": "3aa5afab7c8f4e7166e373923bb2fcee18a53c9ca992c65c9a2fbcb66aa63b8e",
+      "page_url": "https://pastelki.club/en/image/lis-polarny-zima",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/lis-polarny-zima.svg",
+      "site_svg_url": "https://pastelki.club/files/lis-polarny-zima/lis-polarny-zima-v1.svg",
+      "site_png_url": "https://pastelki.club/files/lis-polarny-zima/lis-polarny-zima-v1.png"
+    },
+    {
       "slug": "malpka",
       "title": {
         "pl": "małpka",
@@ -23667,6 +24256,88 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/panda.svg",
       "site_svg_url": "https://pastelki.club/files/panda/panda-v2.svg",
       "site_png_url": "https://pastelki.club/files/panda/panda-v2.png"
+    },
+    {
+      "slug": "pardwa-latem",
+      "title": {
+        "pl": "pardwa latem",
+        "en": "ptarmigan in summer",
+        "de": "ptarmigan in summer",
+        "fr": "ptarmigan in summer",
+        "es": "ptarmigan in summer",
+        "it": "ptarmigan in summer",
+        "pt": "ptarmigan in summer",
+        "nl": "ptarmigan in summer",
+        "uk": "ptarmigan in summer",
+        "cs": "ptarmigan in summer",
+        "sk": "ptarmigan in summer",
+        "sv": "ptarmigan in summer",
+        "ro": "ptarmigan in summer",
+        "hu": "ptarmigan in summer",
+        "tr": "ptarmigan in summer",
+        "ja": "ptarmigan in summer",
+        "zh": "ptarmigan in summer"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "pardwa",
+        "ptak",
+        "góry",
+        "lato"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-03T08:09:13.486740",
+      "license": "MIT",
+      "file": "svg/zwierzeta/pardwa-latem.svg",
+      "bytes": 2542,
+      "sha256": "26c96ee868a26788f65e8523be30d58572eba30522929c66bf8b9b8065e92922",
+      "page_url": "https://pastelki.club/en/image/pardwa-latem",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/pardwa-latem.svg",
+      "site_svg_url": "https://pastelki.club/files/pardwa-latem/pardwa-latem-v1.svg",
+      "site_png_url": "https://pastelki.club/files/pardwa-latem/pardwa-latem-v1.png"
+    },
+    {
+      "slug": "pardwa-zima",
+      "title": {
+        "pl": "pardwa zimą",
+        "en": "ptarmigan in winter",
+        "de": "ptarmigan in winter",
+        "fr": "ptarmigan in winter",
+        "es": "ptarmigan in winter",
+        "it": "ptarmigan in winter",
+        "pt": "ptarmigan in winter",
+        "nl": "ptarmigan in winter",
+        "uk": "ptarmigan in winter",
+        "cs": "ptarmigan in winter",
+        "sk": "ptarmigan in winter",
+        "sv": "ptarmigan in winter",
+        "ro": "ptarmigan in winter",
+        "hu": "ptarmigan in winter",
+        "tr": "ptarmigan in winter",
+        "ja": "ptarmigan in winter",
+        "zh": "ptarmigan in winter"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "pardwa",
+        "ptak",
+        "śnieg",
+        "zima"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2026-12-03T08:09:14.713659",
+      "license": "MIT",
+      "file": "svg/zwierzeta/pardwa-zima.svg",
+      "bytes": 2007,
+      "sha256": "4c562c9ad8b8b3b545fbabb21d355cff0693fca8f40c47d102dceabf93353ab9",
+      "page_url": "https://pastelki.club/en/image/pardwa-zima",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/pardwa-zima.svg",
+      "site_svg_url": "https://pastelki.club/files/pardwa-zima/pardwa-zima-v1.svg",
+      "site_png_url": "https://pastelki.club/files/pardwa-zima/pardwa-zima-v1.png"
     },
     {
       "slug": "parrot",
