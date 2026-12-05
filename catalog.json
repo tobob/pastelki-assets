@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 606,
+  "count": 632,
   "categories": [
     {
       "id": "zwierzeta",
@@ -143,7 +143,7 @@
         "ja": "しぜん・てんき",
         "zh": "自然与天气"
       },
-      "count": 56
+      "count": 57
     },
     {
       "id": "domki",
@@ -212,7 +212,7 @@
         "ja": "ようふく",
         "zh": "衣服"
       },
-      "count": 35
+      "count": 37
     },
     {
       "id": "dom",
@@ -258,7 +258,7 @@
         "ja": "おもちゃ",
         "zh": "玩具"
       },
-      "count": 29
+      "count": 31
     },
     {
       "id": "morze",
@@ -304,7 +304,7 @@
         "ja": "むし",
         "zh": "昆虫与小虫"
       },
-      "count": 32
+      "count": 33
     },
     {
       "id": "dinozaury",
@@ -327,7 +327,7 @@
         "ja": "きょうりゅう",
         "zh": "恐龙"
       },
-      "count": 15
+      "count": 16
     },
     {
       "id": "kosmos",
@@ -373,7 +373,7 @@
         "ja": "おんがく",
         "zh": "音乐"
       },
-      "count": 27
+      "count": 29
     },
     {
       "id": "emocje",
@@ -419,7 +419,7 @@
         "ja": "おいわい",
         "zh": "节日与庆祝"
       },
-      "count": 26
+      "count": 42
     },
     {
       "id": "sport",
@@ -442,7 +442,7 @@
         "ja": "スポーツとあそび",
         "zh": "运动与游戏"
       },
-      "count": 28
+      "count": 29
     }
   ],
   "palette": [
@@ -1937,6 +1937,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dinozaury/jajko-dinozaura.svg",
       "site_svg_url": "https://pastelki.club/files/jajko-dinozaura/jajko-dinozaura-v4.svg",
       "site_png_url": "https://pastelki.club/files/jajko-dinozaura/jajko-dinozaura-v4.png"
+    },
+    {
+      "slug": "maly-dinozaur-spiacy",
+      "title": {
+        "pl": "mały dinozaur śpiący",
+        "en": "sleeping little dinosaur",
+        "de": "schlafender kleiner Dino",
+        "fr": "petit dinosaure endormi",
+        "es": "dinosaurio dormido",
+        "it": "dinosauro che dorme",
+        "pt": "dinossauro dormindo",
+        "nl": "slapend dinosaurusje",
+        "uk": "динозаврик спить",
+        "cs": "spící dinosaurek",
+        "sk": "spiaci dinosaurík",
+        "sv": "sovande liten dinosaurie",
+        "ro": "dinozaur care doarme",
+        "hu": "alvó kis dinoszaurusz",
+        "tr": "uyuyan küçük dinozor",
+        "ja": "ねむっている小さなきょうりゅう",
+        "zh": "睡觉的小恐龙"
+      },
+      "category": "dinozaury",
+      "tags_pl": [
+        "dinozaur",
+        "śpiący",
+        "zielony",
+        "kłębek",
+        "sen",
+        "maluch"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-04T08:45:14.296531",
+      "license": "MIT",
+      "file": "svg/dinozaury/maly-dinozaur-spiacy.svg",
+      "bytes": 1492,
+      "sha256": "669baa86173d2d1b72d9d3bc689af84a26f3d938fe387b499c05187d9db8fa3d",
+      "page_url": "https://pastelki.club/en/image/maly-dinozaur-spiacy",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dinozaury/maly-dinozaur-spiacy.svg",
+      "site_svg_url": "https://pastelki.club/files/maly-dinozaur-spiacy/maly-dinozaur-spiacy-v1.svg",
+      "site_png_url": "https://pastelki.club/files/maly-dinozaur-spiacy/maly-dinozaur-spiacy-v1.png"
     },
     {
       "slug": "maly-pterodaktyl",
@@ -11207,6 +11250,48 @@
       "site_png_url": "https://pastelki.club/files/beben-perkusyjny/beben-perkusyjny-v1.png"
     },
     {
+      "slug": "beben-z-wesolym-slonikiem",
+      "title": {
+        "pl": "bęben z wesołym słonikiem",
+        "en": "drum with an elephant",
+        "de": "Trommel mit Elefant",
+        "fr": "tambour avec un éléphant",
+        "es": "tambor con elefante",
+        "it": "tamburo con elefantino",
+        "pt": "tambor com elefante",
+        "nl": "trommel met olifantje",
+        "uk": "барабан зі слоником",
+        "cs": "buben se sloníkem",
+        "sk": "bubon so sloníkom",
+        "sv": "trumma med elefant",
+        "ro": "tobă cu elefănțel",
+        "hu": "dob elefántos",
+        "tr": "fil resimli davul",
+        "ja": "ぞうさんのたいこ",
+        "zh": "小象鼓"
+      },
+      "category": "muzyka",
+      "tags_pl": [
+        "bęben",
+        "słonik",
+        "pałeczki",
+        "muzyka",
+        "instrument"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-04T08:45:17.474302",
+      "license": "MIT",
+      "file": "svg/muzyka/beben-z-wesolym-slonikiem.svg",
+      "bytes": 1740,
+      "sha256": "d805b539feb008a23d752f19b6bf488ad5109bfab474855cb354f6e5eaea8a16",
+      "page_url": "https://pastelki.club/en/image/beben-z-wesolym-slonikiem",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/beben-z-wesolym-slonikiem.svg",
+      "site_svg_url": "https://pastelki.club/files/beben-z-wesolym-slonikiem/beben-z-wesolym-slonikiem-v1.svg",
+      "site_png_url": "https://pastelki.club/files/beben-z-wesolym-slonikiem/beben-z-wesolym-slonikiem-v1.png"
+    },
+    {
       "slug": "bebenek-marszowy",
       "title": {
         "pl": "bębenek marszowy",
@@ -11290,6 +11375,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/bebenek-tamburyn.svg",
       "site_svg_url": "https://pastelki.club/files/bebenek-tamburyn/bebenek-tamburyn-v1.svg",
       "site_png_url": "https://pastelki.club/files/bebenek-tamburyn/bebenek-tamburyn-v1.png"
+    },
+    {
+      "slug": "bebenek-z-kokarda",
+      "title": {
+        "pl": "bębenek z kokardą",
+        "en": "drum with a bow",
+        "de": "Trommel mit Schleife",
+        "fr": "tambour avec un nœud",
+        "es": "tambor con lazo",
+        "it": "tamburo con fiocco",
+        "pt": "tambor com laço",
+        "nl": "trommel met strik",
+        "uk": "барабан з бантом",
+        "cs": "bubínek s mašlí",
+        "sk": "bubienok s mašľou",
+        "sv": "trumma med rosett",
+        "ro": "tobă cu fundă",
+        "hu": "dob masnival",
+        "tr": "fiyonklu davul",
+        "ja": "リボンのついたたいこ",
+        "zh": "系蝴蝶结的小鼓"
+      },
+      "category": "muzyka",
+      "tags_pl": [
+        "bębenek",
+        "kokarda",
+        "pałeczki",
+        "muzyka",
+        "zabawka"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-04T08:45:15.894828",
+      "license": "MIT",
+      "file": "svg/muzyka/bebenek-z-kokarda.svg",
+      "bytes": 1309,
+      "sha256": "f6b886039308bdc9c99c7791f105a840ffce3b75e5a2951f4c0e7d62377aec8f",
+      "page_url": "https://pastelki.club/en/image/bebenek-z-kokarda",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/bebenek-z-kokarda.svg",
+      "site_svg_url": "https://pastelki.club/files/bebenek-z-kokarda/bebenek-z-kokarda-v1.svg",
+      "site_png_url": "https://pastelki.club/files/bebenek-z-kokarda/bebenek-z-kokarda-v1.png"
     },
     {
       "slug": "bebenek-z-paleczkami",
@@ -13356,6 +13483,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/natura/moon.svg",
       "site_svg_url": "https://pastelki.club/files/moon/moon-v3.svg",
       "site_png_url": "https://pastelki.club/files/moon/moon-v3.png"
+    },
+    {
+      "slug": "muchomor",
+      "title": {
+        "pl": "muchomor",
+        "en": "fly agaric",
+        "de": "Fliegenpilz",
+        "fr": "amanite tue-mouches",
+        "es": "matamoscas",
+        "it": "amanita muscaria",
+        "pt": "cogumelo vermelho",
+        "nl": "vliegenzwam",
+        "uk": "мухомор",
+        "cs": "muchomůrka",
+        "sk": "muchotrávka",
+        "sv": "röd flugsvamp",
+        "ro": "burete pestriț",
+        "hu": "légyölő galóca",
+        "tr": "kırmızı mantar",
+        "ja": "ベニテングタケ",
+        "zh": "毒蝇伞"
+      },
+      "category": "natura",
+      "tags_pl": [
+        "muchomor",
+        "grzyb",
+        "las",
+        "jesień",
+        "kapelusz",
+        "kropki"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-04T08:45:09.847244",
+      "license": "MIT",
+      "file": "svg/natura/muchomor.svg",
+      "bytes": 969,
+      "sha256": "92e73884e65d53654e865fd577324877c5b9873649559d89984d25ba67e80e38",
+      "page_url": "https://pastelki.club/en/image/muchomor",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/natura/muchomor.svg",
+      "site_svg_url": "https://pastelki.club/files/muchomor/muchomor-v1.svg",
+      "site_png_url": "https://pastelki.club/files/muchomor/muchomor-v1.png"
     },
     {
       "slug": "mushroom",
@@ -15893,6 +16063,49 @@
       "site_png_url": "https://pastelki.club/files/zuk/zuk-v2.png"
     },
     {
+      "slug": "zuk-gnojnik",
+      "title": {
+        "pl": "żuk gnojnik",
+        "en": "dung beetle",
+        "de": "Mistkäfer",
+        "fr": "bousier",
+        "es": "escarabajo pelotero",
+        "it": "scarabeo stercorario",
+        "pt": "escaravelho",
+        "nl": "mestkever",
+        "uk": "жук-гнойовик",
+        "cs": "chrostík hnojník",
+        "sk": "chrobák hnojový",
+        "sv": "dyngbagge",
+        "ro": "gândac de bălegar",
+        "hu": "ganajtúró bogár",
+        "tr": "gübre böceği",
+        "ja": "フンコロガシ",
+        "zh": "屎壳郎"
+      },
+      "category": "owady",
+      "tags_pl": [
+        "żuk",
+        "żuk gnojnik",
+        "chrząszcz",
+        "owad",
+        "granatowy",
+        "czułki"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-04T08:45:11.434298",
+      "license": "MIT",
+      "file": "svg/owady/zuk-gnojnik.svg",
+      "bytes": 1800,
+      "sha256": "0649d98b1fd498c7d25ee447ea9dc34b6cb0c54d69d5b6fd4872d8b6331e065c",
+      "page_url": "https://pastelki.club/en/image/zuk-gnojnik",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/owady/zuk-gnojnik.svg",
+      "site_svg_url": "https://pastelki.club/files/zuk-gnojnik/zuk-gnojnik-v1.svg",
+      "site_png_url": "https://pastelki.club/files/zuk-gnojnik/zuk-gnojnik-v1.png"
+    },
+    {
       "slug": "airplane",
       "title": {
         "pl": "samolot",
@@ -17860,6 +18073,49 @@
       "site_png_url": "https://pastelki.club/files/rower-biegowy/rower-biegowy-v1.png"
     },
     {
+      "slug": "rurka-do-plywania",
+      "title": {
+        "pl": "rurka do pływania",
+        "en": "snorkel",
+        "de": "Schnorchel",
+        "fr": "tuba de plongée",
+        "es": "tubo de snorkel",
+        "it": "snorkel",
+        "pt": "snorkel",
+        "nl": "snorkel",
+        "uk": "трубка для плавання",
+        "cs": "šnorchl",
+        "sk": "šnorchel",
+        "sv": "snorkel",
+        "ro": "tub de snorkeling",
+        "hu": "snorkel",
+        "tr": "şnorkel",
+        "ja": "シュノーケル",
+        "zh": "潜水呼吸管"
+      },
+      "category": "sport",
+      "tags_pl": [
+        "rurka",
+        "nurkowanie",
+        "pływanie",
+        "morze",
+        "wakacje",
+        "sprzęt"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-04T08:45:12.808410",
+      "license": "MIT",
+      "file": "svg/sport/rurka-do-plywania.svg",
+      "bytes": 742,
+      "sha256": "ffb9782eacca09fbf0a7118c7f96dfe023207889730bf0fd6dd3a51e397c4ef3",
+      "page_url": "https://pastelki.club/en/image/rurka-do-plywania",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/rurka-do-plywania.svg",
+      "site_svg_url": "https://pastelki.club/files/rurka-do-plywania/rurka-do-plywania-v1.svg",
+      "site_png_url": "https://pastelki.club/files/rurka-do-plywania/rurka-do-plywania-v1.png"
+    },
+    {
       "slug": "sanki",
       "title": {
         "pl": "sanki",
@@ -18154,6 +18410,92 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/zjezdzalnia-wodna-z-kaczuszka.svg",
       "site_svg_url": "https://pastelki.club/files/zjezdzalnia-wodna-z-kaczuszka/zjezdzalnia-wodna-z-kaczuszka-v1.svg",
       "site_png_url": "https://pastelki.club/files/zjezdzalnia-wodna-z-kaczuszka/zjezdzalnia-wodna-z-kaczuszka-v1.png"
+    },
+    {
+      "slug": "adwentowy-lampion",
+      "title": {
+        "pl": "adwentowy lampion",
+        "en": "advent lantern",
+        "de": "Adventslaterne",
+        "fr": "lanterne de l'Avent",
+        "es": "farolillo de Adviento",
+        "it": "lanterna dell'Avvento",
+        "pt": "lanterna do Advento",
+        "nl": "adventslantaarn",
+        "uk": "адвентський ліхтарик",
+        "cs": "adventní lampión",
+        "sk": "adventný lampáš",
+        "sv": "adventslykta",
+        "ro": "felinar de Advent",
+        "hu": "adventi lámpás",
+        "tr": "Advent feneri",
+        "ja": "アドベントのランタン",
+        "zh": "将临期小灯笼"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "lampion",
+        "roraty",
+        "adwent",
+        "płomień",
+        "latarenka",
+        "święta"
+      ],
+      "color": "purple",
+      "color_hex": "#9B6BC9",
+      "version": 3,
+      "updated_at": "2026-12-04T09:38:40.409954",
+      "license": "MIT",
+      "file": "svg/swieta/adwentowy-lampion.svg",
+      "bytes": 872,
+      "sha256": "7918156bf57f55cd6d164a52174789f85d9badb02b3a1e8acb1e086cadadd8e3",
+      "page_url": "https://pastelki.club/en/image/adwentowy-lampion",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/adwentowy-lampion.svg",
+      "site_svg_url": "https://pastelki.club/files/adwentowy-lampion/adwentowy-lampion-v3.svg",
+      "site_png_url": "https://pastelki.club/files/adwentowy-lampion/adwentowy-lampion-v3.png"
+    },
+    {
+      "slug": "aniolek",
+      "title": {
+        "pl": "aniołek",
+        "en": "little angel",
+        "de": "little angel",
+        "fr": "little angel",
+        "es": "little angel",
+        "it": "little angel",
+        "pt": "little angel",
+        "nl": "little angel",
+        "uk": "little angel",
+        "cs": "little angel",
+        "sk": "little angel",
+        "sv": "little angel",
+        "ro": "little angel",
+        "hu": "little angel",
+        "tr": "little angel",
+        "ja": "little angel",
+        "zh": "little angel"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "adwent",
+        "anioł",
+        "aniołek",
+        "skrzydła",
+        "aureola",
+        "święta"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-04T09:22:31.071950",
+      "license": "MIT",
+      "file": "svg/swieta/aniolek.svg",
+      "bytes": 1857,
+      "sha256": "9ceb85676e08294174f62c7e1aeddcdf98d53b93874757e89c0f19c6c41ec85d",
+      "page_url": "https://pastelki.club/en/image/aniolek",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/aniolek.svg",
+      "site_svg_url": "https://pastelki.club/files/aniolek/aniolek-v1.svg",
+      "site_png_url": "https://pastelki.club/files/aniolek/aniolek-v1.png"
     },
     {
       "slug": "balon-z-usmiechem",
@@ -18452,6 +18794,51 @@
       "site_png_url": "https://pastelki.club/files/czapka-mikolaja/czapka-mikolaja-v1.png"
     },
     {
+      "slug": "domek-w-laponii",
+      "title": {
+        "pl": "Domek w Laponii",
+        "en": "Cabin in Lapland",
+        "de": "Hütte in Lappland",
+        "fr": "Chalet en Laponie",
+        "es": "Cabaña en Laponia",
+        "it": "Casetta in Lapponia",
+        "pt": "Casinha na Lapónia",
+        "nl": "Huisje in Lapland",
+        "uk": "Хатинка в Лапландії",
+        "cs": "Chaloupka v Laponsku",
+        "sk": "Chatka v Laponsku",
+        "sv": "Stuga i Lappland",
+        "ro": "Căsuță în Laponia",
+        "hu": "Faház Lappföldön",
+        "tr": "Laponya'daki kulübe",
+        "ja": "ラップランドの小屋",
+        "zh": "拉普兰的小木屋"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "domek",
+        "laponia",
+        "chata",
+        "mikołaj",
+        "święta",
+        "zima",
+        "śnieg",
+        "dom"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-04T09:21:53.027011",
+      "license": "MIT",
+      "file": "svg/swieta/domek-w-laponii.svg",
+      "bytes": 1399,
+      "sha256": "fdfbaf666c3552187fc0ff9e677fe68fdd137ced081db413d62af2b4d91392da",
+      "page_url": "https://pastelki.club/en/image/domek-w-laponii",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/domek-w-laponii.svg",
+      "site_svg_url": "https://pastelki.club/files/domek-w-laponii/domek-w-laponii-v1.svg",
+      "site_png_url": "https://pastelki.club/files/domek-w-laponii/domek-w-laponii-v1.png"
+    },
+    {
       "slug": "duzy-czerwony-balon",
       "title": {
         "pl": "duży czerwony balon",
@@ -18573,6 +18960,50 @@
       "site_png_url": "https://pastelki.club/files/dzwonek/dzwonek-v4.png"
     },
     {
+      "slug": "elf",
+      "title": {
+        "pl": "Elf",
+        "en": "Elf",
+        "de": "Weihnachtswichtel",
+        "fr": "Lutin",
+        "es": "Elfo",
+        "it": "Elfo",
+        "pt": "Duende",
+        "nl": "Kerstelf",
+        "uk": "Ельф",
+        "cs": "Elf",
+        "sk": "Škriatok",
+        "sv": "Tomtenisse",
+        "ro": "Spiridușul",
+        "hu": "Manó",
+        "tr": "Noel cücesi",
+        "ja": "エルフ",
+        "zh": "圣诞小精灵"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "elf",
+        "pomocnik",
+        "mikołaj",
+        "święta",
+        "boże narodzenie",
+        "laponia",
+        "czapka"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-04T09:21:50.718230",
+      "license": "MIT",
+      "file": "svg/swieta/elf.svg",
+      "bytes": 2315,
+      "sha256": "4f8c43809e470dc04a85b9db1464cecb234a96f18248523dcc5a5daafeec11a3",
+      "page_url": "https://pastelki.club/en/image/elf",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/elf.svg",
+      "site_svg_url": "https://pastelki.club/files/elf/elf-v1.svg",
+      "site_png_url": "https://pastelki.club/files/elf/elf-v1.png"
+    },
+    {
       "slug": "fajerwerk",
       "title": {
         "pl": "fajerwerk",
@@ -18614,6 +19045,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/fajerwerk.svg",
       "site_svg_url": "https://pastelki.club/files/fajerwerk/fajerwerk-v1.svg",
       "site_png_url": "https://pastelki.club/files/fajerwerk/fajerwerk-v1.png"
+    },
+    {
+      "slug": "gwiazda-betlejemska",
+      "title": {
+        "pl": "gwiazda betlejemska",
+        "en": "Star of Bethlehem",
+        "de": "Star of Bethlehem",
+        "fr": "Star of Bethlehem",
+        "es": "Star of Bethlehem",
+        "it": "Star of Bethlehem",
+        "pt": "Star of Bethlehem",
+        "nl": "Star of Bethlehem",
+        "uk": "Star of Bethlehem",
+        "cs": "Star of Bethlehem",
+        "sk": "Star of Bethlehem",
+        "sv": "Star of Bethlehem",
+        "ro": "Star of Bethlehem",
+        "hu": "Star of Bethlehem",
+        "tr": "Star of Bethlehem",
+        "ja": "Star of Bethlehem",
+        "zh": "Star of Bethlehem"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "adwent",
+        "gwiazda",
+        "gwiazdka",
+        "światło",
+        "niebo",
+        "święta"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-04T09:22:30.014606",
+      "license": "MIT",
+      "file": "svg/swieta/gwiazda-betlejemska.svg",
+      "bytes": 696,
+      "sha256": "bd3084f8d6e7b9647f6ae207767284b41eb4879feb8bedb3dea6e4561287e373",
+      "page_url": "https://pastelki.club/en/image/gwiazda-betlejemska",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/gwiazda-betlejemska.svg",
+      "site_svg_url": "https://pastelki.club/files/gwiazda-betlejemska/gwiazda-betlejemska-v1.svg",
+      "site_png_url": "https://pastelki.club/files/gwiazda-betlejemska/gwiazda-betlejemska-v1.png"
     },
     {
       "slug": "gwiazda-wigilijna",
@@ -18828,6 +19302,50 @@
       "site_png_url": "https://pastelki.club/files/kolorowy-baner-z-choragiewkami/kolorowy-baner-z-choragiewkami-v1.png"
     },
     {
+      "slug": "koperta-do-mikolaja",
+      "title": {
+        "pl": "Koperta z listem do Mikołaja",
+        "en": "Envelope for Santa",
+        "de": "Brief an den Weihnachtsmann",
+        "fr": "Lettre au Père Noël",
+        "es": "Carta para Papá Noel",
+        "it": "Lettera a Babbo Natale",
+        "pt": "Carta ao Pai Natal",
+        "nl": "Brief aan de Kerstman",
+        "uk": "Лист до Миколая",
+        "cs": "Dopis pro Mikuláše",
+        "sk": "List pre Mikuláša",
+        "sv": "Brev till tomten",
+        "ro": "Scrisoare pentru Moș Crăciun",
+        "hu": "Levél a Mikulásnak",
+        "tr": "Noel Baba'ya mektup",
+        "ja": "サンタへの手紙",
+        "zh": "给圣诞老人的信"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "list",
+        "koperta",
+        "mikołaj",
+        "święta",
+        "boże narodzenie",
+        "poczta",
+        "życzenia"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2026-12-04T09:21:54.399944",
+      "license": "MIT",
+      "file": "svg/swieta/koperta-do-mikolaja.svg",
+      "bytes": 607,
+      "sha256": "435af8773206cec7a6c6aec8a72f39527e7b9f2a1e248c7fd5f69956f81346e5",
+      "page_url": "https://pastelki.club/en/image/koperta-do-mikolaja",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/koperta-do-mikolaja.svg",
+      "site_svg_url": "https://pastelki.club/files/koperta-do-mikolaja/koperta-do-mikolaja-v1.svg",
+      "site_png_url": "https://pastelki.club/files/koperta-do-mikolaja/koperta-do-mikolaja-v1.png"
+    },
+    {
       "slug": "krasnoludek",
       "title": {
         "pl": "krasnoludek",
@@ -18868,6 +19386,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/krasnoludek.svg",
       "site_svg_url": "https://pastelki.club/files/krasnoludek/krasnoludek-v3.svg",
       "site_png_url": "https://pastelki.club/files/krasnoludek/krasnoludek-v3.png"
+    },
+    {
+      "slug": "kubek-kakao",
+      "title": {
+        "pl": "Kubek gorącego kakao",
+        "en": "Mug of hot cocoa",
+        "de": "Tasse heißer Kakao",
+        "fr": "Tasse de chocolat chaud",
+        "es": "Taza de chocolate caliente",
+        "it": "Tazza di cioccolata calda",
+        "pt": "Caneca de chocolate quente",
+        "nl": "Mok warme chocolademelk",
+        "uk": "Горнятко какао",
+        "cs": "Hrneček kakaa",
+        "sk": "Hrnček kakaa",
+        "sv": "Mugg varm choklad",
+        "ro": "Cană de cacao caldă",
+        "hu": "Bögre forró kakaó",
+        "tr": "Sıcak kakao kupası",
+        "ja": "ホットココアのカップ",
+        "zh": "热可可杯"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "kakao",
+        "kubek",
+        "napój",
+        "zima",
+        "święta",
+        "ciepło"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-04T09:21:55.991175",
+      "license": "MIT",
+      "file": "svg/swieta/kubek-kakao.svg",
+      "bytes": 1032,
+      "sha256": "7ee9fd1771c4a4f1a1599d0844542a734f5a7f9926fe55a64fdfaa0b045840b8",
+      "page_url": "https://pastelki.club/en/image/kubek-kakao",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/kubek-kakao.svg",
+      "site_svg_url": "https://pastelki.club/files/kubek-kakao/kubek-kakao-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kubek-kakao/kubek-kakao-v1.png"
     },
     {
       "slug": "lampion",
@@ -19128,6 +19689,95 @@
       "site_png_url": "https://pastelki.club/files/renifer/renifer-v1.png"
     },
     {
+      "slug": "reniferek-buzka",
+      "title": {
+        "pl": "Buźka reniferka",
+        "en": "Reindeer face",
+        "de": "Rentier-Gesicht",
+        "fr": "Tête de renne",
+        "es": "Carita de reno",
+        "it": "Muso di renna",
+        "pt": "Carinha de rena",
+        "nl": "Rendiergezicht",
+        "uk": "Мордочка оленя",
+        "cs": "Tvář soba",
+        "sk": "Tvár soba",
+        "sv": "Renansikte",
+        "ro": "Fața unui ren",
+        "hu": "Rénszarvas arca",
+        "tr": "Ren geyiği yüzü",
+        "ja": "トナカイの顔",
+        "zh": "驯鹿的脸"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "renifer",
+        "reniferek",
+        "buźka",
+        "święta",
+        "boże narodzenie",
+        "zima",
+        "mikołaj",
+        "laponia"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-04T09:21:58.025592",
+      "license": "MIT",
+      "file": "svg/swieta/reniferek-buzka.svg",
+      "bytes": 1771,
+      "sha256": "bc7ce09f9ad5f7c164fefa80879d9b3b70501c06e561510b7cb87e356de1dfab",
+      "page_url": "https://pastelki.club/en/image/reniferek-buzka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/reniferek-buzka.svg",
+      "site_svg_url": "https://pastelki.club/files/reniferek-buzka/reniferek-buzka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/reniferek-buzka/reniferek-buzka-v1.png"
+    },
+    {
+      "slug": "sanie-mikolaja",
+      "title": {
+        "pl": "Sanie Mikołaja",
+        "en": "Santa's sleigh",
+        "de": "Schlitten des Weihnachtsmanns",
+        "fr": "Traîneau du Père Noël",
+        "es": "Trineo de Papá Noel",
+        "it": "Slitta di Babbo Natale",
+        "pt": "Trenó do Pai Natal",
+        "nl": "Slee van de Kerstman",
+        "uk": "Сани Миколая",
+        "cs": "Mikulášovy sáně",
+        "sk": "Mikulášove sane",
+        "sv": "Tomtens släde",
+        "ro": "Sania lui Moș Crăciun",
+        "hu": "A Mikulás szánja",
+        "tr": "Noel Baba'nın kızağı",
+        "ja": "サンタのそり",
+        "zh": "圣诞老人的雪橇"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "sanie",
+        "mikołaj",
+        "święta",
+        "boże narodzenie",
+        "prezenty",
+        "zima",
+        "laponia"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-04T09:21:49.296007",
+      "license": "MIT",
+      "file": "svg/swieta/sanie-mikolaja.svg",
+      "bytes": 1229,
+      "sha256": "1656687f8cc57d42910b8b07508e53b4383b28f5c030b4361da9912c7fc5afb2",
+      "page_url": "https://pastelki.club/en/image/sanie-mikolaja",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/sanie-mikolaja.svg",
+      "site_svg_url": "https://pastelki.club/files/sanie-mikolaja/sanie-mikolaja-v1.svg",
+      "site_png_url": "https://pastelki.club/files/sanie-mikolaja/sanie-mikolaja-v1.png"
+    },
+    {
       "slug": "skarpeta-swiateczna",
       "title": {
         "pl": "skarpeta świąteczna",
@@ -19168,6 +19818,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/skarpeta-swiateczna.svg",
       "site_svg_url": "https://pastelki.club/files/skarpeta-swiateczna/skarpeta-swiateczna-v1.svg",
       "site_png_url": "https://pastelki.club/files/skarpeta-swiateczna/skarpeta-swiateczna-v1.png"
+    },
+    {
+      "slug": "swieca-adwentowa",
+      "title": {
+        "pl": "świeca adwentowa",
+        "en": "Advent candle",
+        "de": "Advent candle",
+        "fr": "Advent candle",
+        "es": "Advent candle",
+        "it": "Advent candle",
+        "pt": "Advent candle",
+        "nl": "Advent candle",
+        "uk": "Advent candle",
+        "cs": "Advent candle",
+        "sk": "Advent candle",
+        "sv": "Advent candle",
+        "ro": "Advent candle",
+        "hu": "Advent candle",
+        "tr": "Advent candle",
+        "ja": "Advent candle",
+        "zh": "Advent candle"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "adwent",
+        "świeca",
+        "płomyk",
+        "światło",
+        "grudzień",
+        "święta"
+      ],
+      "color": "purple",
+      "color_hex": "#9B6BC9",
+      "version": 1,
+      "updated_at": "2026-12-04T09:22:28.783951",
+      "license": "MIT",
+      "file": "svg/swieta/swieca-adwentowa.svg",
+      "bytes": 1422,
+      "sha256": "ca304ccee63800cbe6c2a1022ba62b75b766d46a872d303d3dc2a3156a32a09c",
+      "page_url": "https://pastelki.club/en/image/swieca-adwentowa",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/swieca-adwentowa.svg",
+      "site_svg_url": "https://pastelki.club/files/swieca-adwentowa/swieca-adwentowa-v1.svg",
+      "site_png_url": "https://pastelki.club/files/swieca-adwentowa/swieca-adwentowa-v1.png"
     },
     {
       "slug": "urodzinowa-swieczka",
@@ -19252,6 +19945,264 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/wielkanocny-zajaczek.svg",
       "site_svg_url": "https://pastelki.club/files/wielkanocny-zajaczek/wielkanocny-zajaczek-v1.svg",
       "site_png_url": "https://pastelki.club/files/wielkanocny-zajaczek/wielkanocny-zajaczek-v1.png"
+    },
+    {
+      "slug": "wieniec-adwentowy",
+      "title": {
+        "pl": "wieniec adwentowy",
+        "en": "Advent wreath",
+        "de": "Advent wreath",
+        "fr": "Advent wreath",
+        "es": "Advent wreath",
+        "it": "Advent wreath",
+        "pt": "Advent wreath",
+        "nl": "Advent wreath",
+        "uk": "Advent wreath",
+        "cs": "Advent wreath",
+        "sk": "Advent wreath",
+        "sv": "Advent wreath",
+        "ro": "Advent wreath",
+        "hu": "Advent wreath",
+        "tr": "Advent wreath",
+        "ja": "Advent wreath",
+        "zh": "Advent wreath"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "adwent",
+        "wieniec",
+        "świece",
+        "cztery niedziele",
+        "grudzień",
+        "święta"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-04T09:22:27.465653",
+      "license": "MIT",
+      "file": "svg/swieta/wieniec-adwentowy.svg",
+      "bytes": 2669,
+      "sha256": "7ea4c37389ac2f15b47a5628b6ed16422c9d28b2c53dae7ebba2bd91e3be1c73",
+      "page_url": "https://pastelki.club/en/image/wieniec-adwentowy",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/wieniec-adwentowy.svg",
+      "site_svg_url": "https://pastelki.club/files/wieniec-adwentowy/wieniec-adwentowy-v1.svg",
+      "site_png_url": "https://pastelki.club/files/wieniec-adwentowy/wieniec-adwentowy-v1.png"
+    },
+    {
+      "slug": "witraz-aniolek",
+      "title": {
+        "pl": "witraż z aniołkiem",
+        "en": "stained glass angel",
+        "de": "stained glass angel",
+        "fr": "stained glass angel",
+        "es": "stained glass angel",
+        "it": "stained glass angel",
+        "pt": "stained glass angel",
+        "nl": "stained glass angel",
+        "uk": "stained glass angel",
+        "cs": "stained glass angel",
+        "sk": "stained glass angel",
+        "sv": "stained glass angel",
+        "ro": "stained glass angel",
+        "hu": "stained glass angel",
+        "tr": "stained glass angel",
+        "ja": "stained glass angel",
+        "zh": "stained glass angel"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "adwent",
+        "witraż",
+        "anioł",
+        "szkło",
+        "okno",
+        "święta"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-04T09:22:36.197342",
+      "license": "MIT",
+      "file": "svg/swieta/witraz-aniolek.svg",
+      "bytes": 1975,
+      "sha256": "f71d742699a906e9b773145f8c417cff7c6db8accfa9ef9e0231ab2a978173c1",
+      "page_url": "https://pastelki.club/en/image/witraz-aniolek",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/witraz-aniolek.svg",
+      "site_svg_url": "https://pastelki.club/files/witraz-aniolek/witraz-aniolek-v1.svg",
+      "site_png_url": "https://pastelki.club/files/witraz-aniolek/witraz-aniolek-v1.png"
+    },
+    {
+      "slug": "witraz-gwiazda",
+      "title": {
+        "pl": "witraż z gwiazdą",
+        "en": "stained glass star",
+        "de": "stained glass star",
+        "fr": "stained glass star",
+        "es": "stained glass star",
+        "it": "stained glass star",
+        "pt": "stained glass star",
+        "nl": "stained glass star",
+        "uk": "stained glass star",
+        "cs": "stained glass star",
+        "sk": "stained glass star",
+        "sv": "stained glass star",
+        "ro": "stained glass star",
+        "hu": "stained glass star",
+        "tr": "stained glass star",
+        "ja": "stained glass star",
+        "zh": "stained glass star"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "adwent",
+        "witraż",
+        "gwiazda",
+        "szkło",
+        "okno",
+        "święta"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-04T09:22:32.408890",
+      "license": "MIT",
+      "file": "svg/swieta/witraz-gwiazda.svg",
+      "bytes": 2454,
+      "sha256": "e4d938cfd3dc23e2aa2c16d15f043af7e7dfc572b4f0d4cf823e6f4d4655710e",
+      "page_url": "https://pastelki.club/en/image/witraz-gwiazda",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/witraz-gwiazda.svg",
+      "site_svg_url": "https://pastelki.club/files/witraz-gwiazda/witraz-gwiazda-v1.svg",
+      "site_png_url": "https://pastelki.club/files/witraz-gwiazda/witraz-gwiazda-v1.png"
+    },
+    {
+      "slug": "witraz-lampion",
+      "title": {
+        "pl": "witraż z lampionem",
+        "en": "stained glass lantern",
+        "de": "stained glass lantern",
+        "fr": "stained glass lantern",
+        "es": "stained glass lantern",
+        "it": "stained glass lantern",
+        "pt": "stained glass lantern",
+        "nl": "stained glass lantern",
+        "uk": "stained glass lantern",
+        "cs": "stained glass lantern",
+        "sk": "stained glass lantern",
+        "sv": "stained glass lantern",
+        "ro": "stained glass lantern",
+        "hu": "stained glass lantern",
+        "tr": "stained glass lantern",
+        "ja": "stained glass lantern",
+        "zh": "stained glass lantern"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "adwent",
+        "witraż",
+        "lampion",
+        "szkło",
+        "okno",
+        "święta"
+      ],
+      "color": "orange",
+      "color_hex": "#F28C38",
+      "version": 1,
+      "updated_at": "2026-12-04T09:22:35.005279",
+      "license": "MIT",
+      "file": "svg/swieta/witraz-lampion.svg",
+      "bytes": 2169,
+      "sha256": "cead260516c0a941f7845841c68b0fb27bf0301af5cdcf60a469983b4e022374",
+      "page_url": "https://pastelki.club/en/image/witraz-lampion",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/witraz-lampion.svg",
+      "site_svg_url": "https://pastelki.club/files/witraz-lampion/witraz-lampion-v1.svg",
+      "site_png_url": "https://pastelki.club/files/witraz-lampion/witraz-lampion-v1.png"
+    },
+    {
+      "slug": "witraz-swieca",
+      "title": {
+        "pl": "witraż ze świecą",
+        "en": "stained glass candle",
+        "de": "stained glass candle",
+        "fr": "stained glass candle",
+        "es": "stained glass candle",
+        "it": "stained glass candle",
+        "pt": "stained glass candle",
+        "nl": "stained glass candle",
+        "uk": "stained glass candle",
+        "cs": "stained glass candle",
+        "sk": "stained glass candle",
+        "sv": "stained glass candle",
+        "ro": "stained glass candle",
+        "hu": "stained glass candle",
+        "tr": "stained glass candle",
+        "ja": "stained glass candle",
+        "zh": "stained glass candle"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "adwent",
+        "witraż",
+        "świeca",
+        "szkło",
+        "okno",
+        "święta"
+      ],
+      "color": "purple",
+      "color_hex": "#9B6BC9",
+      "version": 1,
+      "updated_at": "2026-12-04T09:22:33.576312",
+      "license": "MIT",
+      "file": "svg/swieta/witraz-swieca.svg",
+      "bytes": 1847,
+      "sha256": "e8754e52665b1a9e54ca337f98db3c170d78c4716b6d80dca18d1340041c2663",
+      "page_url": "https://pastelki.club/en/image/witraz-swieca",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/witraz-swieca.svg",
+      "site_svg_url": "https://pastelki.club/files/witraz-swieca/witraz-swieca-v1.svg",
+      "site_png_url": "https://pastelki.club/files/witraz-swieca/witraz-swieca-v1.png"
+    },
+    {
+      "slug": "worek-z-prezentami",
+      "title": {
+        "pl": "Worek z prezentami",
+        "en": "Sack of presents",
+        "de": "Sack voller Geschenke",
+        "fr": "Hotte de cadeaux",
+        "es": "Saco de regalos",
+        "it": "Sacco di regali",
+        "pt": "Saco de presentes",
+        "nl": "Zak met cadeautjes",
+        "uk": "Мішок з подарунками",
+        "cs": "Pytel s dárky",
+        "sk": "Vrece s darčekmi",
+        "sv": "Säck med julklappar",
+        "ro": "Sac cu cadouri",
+        "hu": "Ajándékos zsák",
+        "tr": "Hediye çuvalı",
+        "ja": "プレゼントの袋",
+        "zh": "礼物袋"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "worek",
+        "prezenty",
+        "mikołaj",
+        "święta",
+        "boże narodzenie",
+        "zima"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-04T09:21:51.803345",
+      "license": "MIT",
+      "file": "svg/swieta/worek-z-prezentami.svg",
+      "bytes": 912,
+      "sha256": "98f7e48ebc35693f4871df11095cfe0909abd0cfac932fbe58df2d393323773f",
+      "page_url": "https://pastelki.club/en/image/worek-z-prezentami",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/worek-z-prezentami.svg",
+      "site_svg_url": "https://pastelki.club/files/worek-z-prezentami/worek-z-prezentami-v1.svg",
+      "site_png_url": "https://pastelki.club/files/worek-z-prezentami/worek-z-prezentami-v1.png"
     },
     {
       "slug": "bluza-z-kapturem",
@@ -19750,6 +20701,48 @@
       "site_png_url": "https://pastelki.club/files/kapelusz-slomkowy/kapelusz-slomkowy-v3.png"
     },
     {
+      "slug": "kapelusz-z-piorkiem",
+      "title": {
+        "pl": "kapelusz z piórkiem",
+        "en": "feathered hat",
+        "de": "Hut mit Feder",
+        "fr": "chapeau à plume",
+        "es": "sombrero con pluma",
+        "it": "cappello con piuma",
+        "pt": "chapéu com pena",
+        "nl": "hoed met veer",
+        "uk": "капелюх з пір'їнкою",
+        "cs": "klobouk s pírkem",
+        "sk": "klobúk s pierkom",
+        "sv": "hatt med fjäder",
+        "ro": "pălărie cu pană",
+        "hu": "kalap tollal",
+        "tr": "tüylü şapka",
+        "ja": "はねのついたぼうし",
+        "zh": "带羽毛的帽子"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "kapelusz",
+        "piórko",
+        "ubranko",
+        "niebieski",
+        "rondo"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-04T08:45:07.522917",
+      "license": "MIT",
+      "file": "svg/ubrania/kapelusz-z-piorkiem.svg",
+      "bytes": 630,
+      "sha256": "397abdaf87d5172fa0d51081988b3360c09fd53fca5f76e8083bb2a56f4a71ae",
+      "page_url": "https://pastelki.club/en/image/kapelusz-z-piorkiem",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/kapelusz-z-piorkiem.svg",
+      "site_svg_url": "https://pastelki.club/files/kapelusz-z-piorkiem/kapelusz-z-piorkiem-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kapelusz-z-piorkiem/kapelusz-z-piorkiem-v1.png"
+    },
+    {
       "slug": "kolorowy-kostium-klauna",
       "title": {
         "pl": "kolorowy kostium klauna",
@@ -20165,6 +21158,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/mitten.svg",
       "site_svg_url": "https://pastelki.club/files/mitten/mitten-v1.svg",
       "site_png_url": "https://pastelki.club/files/mitten/mitten-v1.png"
+    },
+    {
+      "slug": "pizama",
+      "title": {
+        "pl": "piżama",
+        "en": "pyjamas",
+        "de": "Schlafanzug",
+        "fr": "pyjama",
+        "es": "pijama",
+        "it": "pigiama",
+        "pt": "pijama",
+        "nl": "pyjama",
+        "uk": "піжама",
+        "cs": "pyžamo",
+        "sk": "pyžama",
+        "sv": "pyjamas",
+        "ro": "pijama",
+        "hu": "pizsama",
+        "tr": "pijama",
+        "ja": "パジャマ",
+        "zh": "睡衣"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "piżama",
+        "ubranko",
+        "sen",
+        "noc",
+        "guziki",
+        "niebieski"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-04T08:45:08.783999",
+      "license": "MIT",
+      "file": "svg/ubrania/pizama.svg",
+      "bytes": 992,
+      "sha256": "4862077d7102085a9b0ffaf8117ad758dd729a7434031ff4d0cf887614fe6cb9",
+      "page_url": "https://pastelki.club/en/image/pizama",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/pizama.svg",
+      "site_svg_url": "https://pastelki.club/files/pizama/pizama-v1.svg",
+      "site_png_url": "https://pastelki.club/files/pizama/pizama-v1.png"
     },
     {
       "slug": "plaszcz",
@@ -21074,6 +22110,49 @@
       "site_png_url": "https://pastelki.club/files/heart-toy/heart-toy-v3.png"
     },
     {
+      "slug": "kaczka-na-kolkach-do-ciagniecia",
+      "title": {
+        "pl": "kaczka na kółkach do ciągnięcia",
+        "en": "pull-along duck",
+        "de": "Nachziehente",
+        "fr": "canard à tirer",
+        "es": "patito de arrastre",
+        "it": "paperella da tirare",
+        "pt": "patinho de puxar",
+        "nl": "trekeend",
+        "uk": "качечка на колесах",
+        "cs": "kačenka na kolečkách",
+        "sk": "kačička na kolieskach",
+        "sv": "dragand",
+        "ro": "rățușcă pe roți",
+        "hu": "húzogatós kacsa",
+        "tr": "çekmeli ördek",
+        "ja": "引っぱるあひる",
+        "zh": "拉线小鸭"
+      },
+      "category": "zabawki",
+      "tags_pl": [
+        "kaczka",
+        "kaczuszka",
+        "zabawka",
+        "kółka",
+        "sznurek",
+        "żółta"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-04T08:45:03.985877",
+      "license": "MIT",
+      "file": "svg/zabawki/kaczka-na-kolkach-do-ciagniecia.svg",
+      "bytes": 1339,
+      "sha256": "6bb78d0dfa37854446903a443eb0d7be1d54a9ff8cda53fdc10bf15809e9eead",
+      "page_url": "https://pastelki.club/en/image/kaczka-na-kolkach-do-ciagniecia",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/kaczka-na-kolkach-do-ciagniecia.svg",
+      "site_svg_url": "https://pastelki.club/files/kaczka-na-kolkach-do-ciagniecia/kaczka-na-kolkach-do-ciagniecia-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kaczka-na-kolkach-do-ciagniecia/kaczka-na-kolkach-do-ciagniecia-v1.png"
+    },
+    {
       "slug": "kite",
       "title": {
         "pl": "latawiec",
@@ -21491,6 +22570,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/pluszowy-krolik.svg",
       "site_svg_url": "https://pastelki.club/files/pluszowy-krolik/pluszowy-krolik-v1.svg",
       "site_png_url": "https://pastelki.club/files/pluszowy-krolik/pluszowy-krolik-v1.png"
+    },
+    {
+      "slug": "pluszowy-pies",
+      "title": {
+        "pl": "pluszowy pies",
+        "en": "plush dog",
+        "de": "Plüschhund",
+        "fr": "chien en peluche",
+        "es": "perro de peluche",
+        "it": "cagnolino di peluche",
+        "pt": "cachorrinho de pelúcia",
+        "nl": "knuffelhond",
+        "uk": "плюшевий песик",
+        "cs": "plyšový pejsek",
+        "sk": "plyšový psík",
+        "sv": "gosedjurshund",
+        "ro": "căţeluş de pluş",
+        "hu": "plüss kutya",
+        "tr": "peluş köpek",
+        "ja": "犬のぬいぐるみ",
+        "zh": "毛绒小狗"
+      },
+      "category": "zabawki",
+      "tags_pl": [
+        "pies",
+        "pluszak",
+        "zabawka",
+        "przytulanka",
+        "piesek"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-04T08:45:06.423119",
+      "license": "MIT",
+      "file": "svg/zabawki/pluszowy-pies.svg",
+      "bytes": 1684,
+      "sha256": "c81003f4fbbf22061828006253b0779f05a3c0bc01abbf514e4980a6630586f8",
+      "page_url": "https://pastelki.club/en/image/pluszowy-pies",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/pluszowy-pies.svg",
+      "site_svg_url": "https://pastelki.club/files/pluszowy-pies/pluszowy-pies-v1.svg",
+      "site_png_url": "https://pastelki.club/files/pluszowy-pies/pluszowy-pies-v1.png"
     },
     {
       "slug": "pluszowy-slon",
