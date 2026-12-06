@@ -139,17 +139,17 @@ python3 scripts/sync.py --check   # only report differences
 
 <!-- gallery:start -->
 
-**632 pictures in 18 categories.** Click a category for every picture with its name and download links.
+**641 pictures in 18 categories.** Click a category for every picture with its name and download links.
 
-**[Animals](gallery/zwierzeta.md)** · Zwierzęta · 88
+**[Animals](gallery/zwierzeta.md)** · Zwierzęta · 89
 
 <img src="svg/zwierzeta/alpaka.svg" width="64" alt="Alpaca"> <img src="svg/zwierzeta/bazancica-w-gniezdzie.svg" width="64" alt="Pheasant hen on her nest"> <img src="svg/zwierzeta/bazant.svg" width="64" alt="Pheasant"> <img src="svg/zwierzeta/bear.svg" width="64" alt="Bear"> <img src="svg/zwierzeta/bee.svg" width="64" alt="Bee"> <img src="svg/zwierzeta/bird.svg" width="64" alt="Little bird"> <img src="svg/zwierzeta/bobr.svg" width="64" alt="Beaver"> <img src="svg/zwierzeta/bocian.svg" width="64" alt="Stork">
 
-**[Baby animals](gallery/maluchy.md)** · Zwierzęce maluchy · 32
+**[Baby animals](gallery/maluchy.md)** · Zwierzęce maluchy · 33
 
 <img src="svg/maluchy/chick.svg" width="64" alt="Chick"> <img src="svg/maluchy/chomik.svg" width="64" alt="Hamster"> <img src="svg/maluchy/cielatko.svg" width="64" alt="Little calf"> <img src="svg/maluchy/duckling.svg" width="64" alt="Duckling"> <img src="svg/maluchy/dzik.svg" width="64" alt="Baby wild boar"> <img src="svg/maluchy/foczka.svg" width="64" alt="Little seal"> <img src="svg/maluchy/foka-maluch.svg" width="64" alt="Baby seal"> <img src="svg/maluchy/golabek-w-gniezdzie.svg" width="64" alt="Little pigeon in a nest">
 
-**[Animal faces](gallery/buzki.md)** · Zwierzęce buźki · 28
+**[Animal faces](gallery/buzki.md)** · Zwierzęce buźki · 29
 
 <img src="svg/buzki/buzka-jeza.svg" width="64" alt="Hedgehog face"> <img src="svg/buzki/buzka-kaczki.svg" width="64" alt="Duck face"> <img src="svg/buzki/buzka-konia.svg" width="64" alt="Horse face"> <img src="svg/buzki/buzka-kota.svg" width="64" alt="Cat face"> <img src="svg/buzki/buzka-krolika.svg" width="64" alt="Rabbit face"> <img src="svg/buzki/buzka-misia.svg" width="64" alt="Bear face"> <img src="svg/buzki/buzka-owieczki.svg" width="64" alt="Sheep face"> <img src="svg/buzki/buzka-pandy.svg" width="64" alt="Panda face">
 
@@ -161,11 +161,11 @@ python3 scripts/sync.py --check   # only report differences
 
 <img src="svg/natura/acorn.svg" width="64" alt="Acorn"> <img src="svg/natura/cebulka-tulipana.svg" width="64" alt="Tulip bulb"> <img src="svg/natura/cloud.svg" width="64" alt="Cloud"> <img src="svg/natura/dmuchawiec.svg" width="64" alt="Dandelion clock"> <img src="svg/natura/flower.svg" width="64" alt="Flower"> <img src="svg/natura/gajno-wiewiorki.svg" width="64" alt="Squirrel's drey"> <img src="svg/natura/galazka-jarzebiny.svg" width="64" alt="Rowan twig with berries"> <img src="svg/natura/iceberg.svg" width="64" alt="Iceberg">
 
-**[Houses & places](gallery/domki.md)** · Domki i miejsca · 27
+**[Houses & places](gallery/domki.md)** · Domki i miejsca · 28
 
 <img src="svg/domki/barn.svg" width="64" alt="Barn"> <img src="svg/domki/beehive.svg" width="64" alt="Beehive"> <img src="svg/domki/doghouse.svg" width="64" alt="Doghouse"> <img src="svg/domki/domek-dla-ptakow.svg" width="64" alt="Birdhouse"> <img src="svg/domki/domek-na-drzewie.svg" width="64" alt="Treehouse"> <img src="svg/domki/domek-z-kominem.svg" width="64" alt="Cottage with a chimney"> <img src="svg/domki/domek-z-soplami.svg" width="64" alt="House with icicles"> <img src="svg/domki/house.svg" width="64" alt="House">
 
-**[Vehicles](gallery/pojazdy.md)** · Pojazdy · 26
+**[Vehicles](gallery/pojazdy.md)** · Pojazdy · 27
 
 <img src="svg/pojazdy/airplane.svg" width="64" alt="Airplane"> <img src="svg/pojazdy/autobus.svg" width="64" alt="Bus"> <img src="svg/pojazdy/balon-na-gorace-powietrze.svg" width="64" alt="Hot air balloon"> <img src="svg/pojazdy/bicycle.svg" width="64" alt="Bicycle"> <img src="svg/pojazdy/boat.svg" width="64" alt="Boat"> <img src="svg/pojazdy/car.svg" width="64" alt="Car"> <img src="svg/pojazdy/czerwony-autobus-pietrowy.svg" width="64" alt="Double-decker bus"> <img src="svg/pojazdy/dzieciecy-wozek.svg" width="64" alt="Doll's pram">
 
@@ -173,13 +173,13 @@ python3 scripts/sync.py --check   # only report differences
 
 <img src="svg/ubrania/bluza-z-kapturem.svg" width="64" alt="Hoodie"> <img src="svg/ubrania/boot.svg" width="64" alt="Rain boot"> <img src="svg/ubrania/ciepla-czapka-dla-misia.svg" width="64" alt="Teddy bear's winter hat"> <img src="svg/ubrania/cieply-szalik-w-paski.svg" width="64" alt="Striped scarf"> <img src="svg/ubrania/czapka-z-daszkiem.svg" width="64" alt="Baseball cap"> <img src="svg/ubrania/czapka-z-pomponem.svg" width="64" alt="Bobble hat"> <img src="svg/ubrania/czapka-z-uszami.svg" width="64" alt="Bear ear hat"> <img src="svg/ubrania/hat.svg" width="64" alt="Hat">
 
-**[At home](gallery/dom.md)** · W domu · 45
+**[At home](gallery/dom.md)** · W domu · 46
 
 <img src="svg/dom/bed.svg" width="64" alt="Bed"> <img src="svg/dom/book.svg" width="64" alt="Book"> <img src="svg/dom/chusteczka.svg" width="64" alt="Tissue"> <img src="svg/dom/clock.svg" width="64" alt="Clock"> <img src="svg/dom/crayon.svg" width="64" alt="Crayon"> <img src="svg/dom/cup.svg" width="64" alt="Cup"> <img src="svg/dom/druty-z-szalikiem.svg" width="64" alt="Knitting needles with a scarf"> <img src="svg/dom/grzebien-do-wlosow.svg" width="64" alt="Hair comb">
 
-**[Toys](gallery/zabawki.md)** · Zabawki · 31
+**[Toys](gallery/zabawki.md)** · Zabawki · 33
 
-<img src="svg/zabawki/baczek.svg" width="64" alt="Spinning top"> <img src="svg/zabawki/ball.svg" width="64" alt="Ball"> <img src="svg/zabawki/balloon.svg" width="64" alt="Balloon"> <img src="svg/zabawki/block.svg" width="64" alt="Toy block"> <img src="svg/zabawki/bucket.svg" width="64" alt="Bucket"> <img src="svg/zabawki/drum.svg" width="64" alt="Drum"> <img src="svg/zabawki/gift.svg" width="64" alt="Gift"> <img src="svg/zabawki/grzechotka.svg" width="64" alt="Rattle">
+<img src="svg/zabawki/autko-wyscigowe.svg" width="64" alt="Toy race car"> <img src="svg/zabawki/baczek.svg" width="64" alt="Spinning top"> <img src="svg/zabawki/ball.svg" width="64" alt="Ball"> <img src="svg/zabawki/balloon.svg" width="64" alt="Balloon"> <img src="svg/zabawki/block.svg" width="64" alt="Toy block"> <img src="svg/zabawki/bucket.svg" width="64" alt="Bucket"> <img src="svg/zabawki/ciuchcia-z-klockami.svg" width="64" alt="Toy train with blocks"> <img src="svg/zabawki/drum.svg" width="64" alt="Drum">
 
 **[Sea creatures](gallery/morze.md)** · Morskie stworzenia · 23
 
@@ -193,9 +193,9 @@ python3 scripts/sync.py --check   # only report differences
 
 <img src="svg/dinozaury/ankylozaur.svg" width="64" alt="Little ankylosaurus"> <img src="svg/dinozaury/dinozaur-z-dluga-szyja.svg" width="64" alt="Long-neck dinosaur"> <img src="svg/dinozaury/dinozaurek-w-skorupce.svg" width="64" alt="Baby dinosaur in an egg"> <img src="svg/dinozaury/dinozaurek-z-balonikiem.svg" width="64" alt="Little dinosaur with a balloon"> <img src="svg/dinozaury/dinozaurek-z-kwiatkiem.svg" width="64" alt="Little dinosaur with a flower"> <img src="svg/dinozaury/diplodok.svg" width="64" alt="Diplodocus"> <img src="svg/dinozaury/jajko-dinozaura.svg" width="64" alt="Dinosaur egg"> <img src="svg/dinozaury/maly-dinozaur-spiacy.svg" width="64" alt="Sleeping little dinosaur">
 
-**[Space](gallery/kosmos.md)** · Kosmos · 27
+**[Space](gallery/kosmos.md)** · Kosmos · 28
 
-<img src="svg/kosmos/astronauta-mis.svg" width="64" alt="Astronaut teddy bear"> <img src="svg/kosmos/gwiazda-kosmiczna-z-usmiechem.svg" width="64" alt="Smiling star"> <img src="svg/kosmos/gwiazda-polarna.svg" width="64" alt="Bright star"> <img src="svg/kosmos/gwiazda-spadajaca.svg" width="64" alt="Shooting star"> <img src="svg/kosmos/gwiazda-w-koronie.svg" width="64" alt="Star with a crown"> <img src="svg/kosmos/gwiazdozbior-wielkiego-wozu.svg" width="64" alt="Big dipper"> <img src="svg/kosmos/helm-astronauty.svg" width="64" alt="Space helmet"> <img src="svg/kosmos/kometa.svg" width="64" alt="Comet">
+<img src="svg/kosmos/astronauta-mis.svg" width="64" alt="Astronaut teddy bear"> <img src="svg/kosmos/gwiazda-kosmiczna-z-usmiechem.svg" width="64" alt="Smiling star"> <img src="svg/kosmos/gwiazda-polarna.svg" width="64" alt="Bright star"> <img src="svg/kosmos/gwiazda-spadajaca.svg" width="64" alt="Shooting star"> <img src="svg/kosmos/gwiazda-w-koronie.svg" width="64" alt="Star with a crown"> <img src="svg/kosmos/gwiazdozbior-wielkiego-wozu.svg" width="64" alt="Big dipper"> <img src="svg/kosmos/helm-astronauty.svg" width="64" alt="Space helmet"> <img src="svg/kosmos/jowisz.svg" width="64" alt="Jupiter">
 
 **[Music](gallery/muzyka.md)** · Muzyka · 29
 
