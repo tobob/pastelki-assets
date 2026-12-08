@@ -4,21 +4,21 @@
 
 | Category | | Pictures |
 |---|---|--:|
-| [Animals](zwierzeta.md) | Zwierzęta | 89 |
-| [Baby animals](maluchy.md) | Zwierzęce maluchy | 33 |
-| [Animal faces](buzki.md) | Zwierzęce buźki | 29 |
-| [Food](jedzenie.md) | Jedzenie | 48 |
-| [Nature & weather](natura.md) | Natura i pogoda | 57 |
+| [Animals](zwierzeta.md) | Zwierzęta | 90 |
+| [Baby animals](maluchy.md) | Zwierzęce maluchy | 34 |
+| [Animal faces](buzki.md) | Zwierzęce buźki | 31 |
+| [Food](jedzenie.md) | Jedzenie | 50 |
+| [Nature & weather](natura.md) | Natura i pogoda | 58 |
 | [Houses & places](domki.md) | Domki i miejsca | 28 |
 | [Vehicles](pojazdy.md) | Pojazdy | 27 |
-| [Clothes](ubrania.md) | Ubranka | 37 |
-| [At home](dom.md) | W domu | 46 |
-| [Toys](zabawki.md) | Zabawki | 33 |
-| [Sea creatures](morze.md) | Morskie stworzenia | 23 |
+| [Clothes](ubrania.md) | Ubranka | 38 |
+| [At home](dom.md) | W domu | 48 |
+| [Toys](zabawki.md) | Zabawki | 34 |
+| [Sea creatures](morze.md) | Morskie stworzenia | 26 |
 | [Bugs & insects](owady.md) | Owady i robaczki | 33 |
 | [Dinosaurs](dinozaury.md) | Dinozaury | 16 |
-| [Space](kosmos.md) | Kosmos | 28 |
-| [Music](muzyka.md) | Muzyka | 29 |
-| [Faces & feelings](emocje.md) | Buzie i emocje | 14 |
+| [Space](kosmos.md) | Kosmos | 30 |
+| [Music](muzyka.md) | Muzyka | 30 |
+| [Faces & feelings](emocje.md) | Buzie i emocje | 15 |
 | [Celebrations](swieta.md) | Święta i przyjęcia | 42 |
-| [Sports & play](sport.md) | Sport i ruch | 29 |
+| [Sports & play](sport.md) | Sport i ruch | 30 |
