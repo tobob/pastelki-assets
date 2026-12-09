@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 660,
+  "count": 672,
   "categories": [
     {
       "id": "zwierzeta",
@@ -51,7 +51,7 @@
         "ja": "どうぶつ",
         "zh": "动物"
       },
-      "count": 90
+      "count": 94
     },
     {
       "id": "maluchy",
@@ -120,7 +120,7 @@
         "ja": "たべもの",
         "zh": "食物"
       },
-      "count": 50
+      "count": 51
     },
     {
       "id": "natura",
@@ -189,7 +189,7 @@
         "ja": "のりもの",
         "zh": "交通工具"
       },
-      "count": 27
+      "count": 28
     },
     {
       "id": "ubrania",
@@ -212,7 +212,7 @@
         "ja": "ようふく",
         "zh": "衣服"
       },
-      "count": 38
+      "count": 39
     },
     {
       "id": "dom",
@@ -235,7 +235,7 @@
         "ja": "おうちのなか",
         "zh": "家里"
       },
-      "count": 48
+      "count": 49
     },
     {
       "id": "zabawki",
@@ -258,7 +258,7 @@
         "ja": "おもちゃ",
         "zh": "玩具"
       },
-      "count": 34
+      "count": 36
     },
     {
       "id": "morze",
@@ -281,7 +281,7 @@
         "ja": "うみのいきもの",
         "zh": "海洋动物"
       },
-      "count": 26
+      "count": 27
     },
     {
       "id": "owady",
@@ -419,7 +419,7 @@
         "ja": "おいわい",
         "zh": "节日与庆祝"
       },
-      "count": 42
+      "count": 43
     },
     {
       "id": "sport",
@@ -2711,6 +2711,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/druty-z-szalikiem.svg",
       "site_svg_url": "https://pastelki.club/files/druty-z-szalikiem/druty-z-szalikiem-v1.svg",
       "site_png_url": "https://pastelki.club/files/druty-z-szalikiem/druty-z-szalikiem-v1.png"
+    },
+    {
+      "slug": "grabie",
+      "title": {
+        "pl": "grabie",
+        "en": "Rake",
+        "de": "Harke",
+        "fr": "Râteau",
+        "es": "Rastrillo",
+        "it": "Rastrello",
+        "pt": "Ancinho",
+        "nl": "Hark",
+        "uk": "Граблі",
+        "cs": "Hrábě",
+        "sk": "Hrable",
+        "sv": "Kratta",
+        "ro": "Greblă",
+        "hu": "Gereblye",
+        "tr": "Tırmık",
+        "ja": "くまで",
+        "zh": "耙子"
+      },
+      "category": "dom",
+      "tags_pl": [
+        "grabie",
+        "ogród",
+        "narzędzie",
+        "trzonek",
+        "zęby"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-08T08:11:16.088960",
+      "license": "MIT",
+      "file": "svg/dom/grabie.svg",
+      "bytes": 718,
+      "sha256": "ddea01c9c1d3bcf538e430b77c9d5699a505b57bdad8456f5e95177a08d9576a",
+      "page_url": "https://pastelki.club/en/image/grabie",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/grabie.svg",
+      "site_svg_url": "https://pastelki.club/files/grabie/grabie-v1.svg",
+      "site_png_url": "https://pastelki.club/files/grabie/grabie-v1.png"
     },
     {
       "slug": "grzebien-do-wlosow",
@@ -7111,6 +7153,49 @@
       "site_png_url": "https://pastelki.club/files/kiwi/kiwi-v1.png"
     },
     {
+      "slug": "kubeczek-z-truskawkami",
+      "title": {
+        "pl": "kubeczek z truskawkami",
+        "en": "cup of strawberries",
+        "de": "Becher mit Erdbeeren",
+        "fr": "gobelet de fraises",
+        "es": "vasito de fresas",
+        "it": "bicchierino di fragole",
+        "pt": "copinho de morangos",
+        "nl": "bakje aardbeien",
+        "uk": "стаканчик з полуницями",
+        "cs": "kelímek s jahodami",
+        "sk": "pohárik s jahodami",
+        "sv": "bägare med jordgubbar",
+        "ro": "păhărel cu căpșuni",
+        "hu": "pohár eperrel",
+        "tr": "çilekli bardak",
+        "ja": "いちごのカップ",
+        "zh": "草莓杯"
+      },
+      "category": "jedzenie",
+      "tags_pl": [
+        "truskawki",
+        "kubeczek",
+        "owoce",
+        "jedzenie",
+        "deser",
+        "lato"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-08T08:11:10.642931",
+      "license": "MIT",
+      "file": "svg/jedzenie/kubeczek-z-truskawkami.svg",
+      "bytes": 1849,
+      "sha256": "6fb981293a0ed3824c95b3b08decb8d54b61cb0782295b692dc6bdfbc03f8604",
+      "page_url": "https://pastelki.club/en/image/kubeczek-z-truskawkami",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/jedzenie/kubeczek-z-truskawkami.svg",
+      "site_svg_url": "https://pastelki.club/files/kubeczek-z-truskawkami/kubeczek-z-truskawkami-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kubeczek-z-truskawkami/kubeczek-z-truskawkami-v1.png"
+    },
+    {
       "slug": "lemon",
       "title": {
         "pl": "cytryna",
@@ -10870,6 +10955,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/morze/delfinek-skaczacy.svg",
       "site_svg_url": "https://pastelki.club/files/delfinek-skaczacy/delfinek-skaczacy-v1.svg",
       "site_png_url": "https://pastelki.club/files/delfinek-skaczacy/delfinek-skaczacy-v1.png"
+    },
+    {
+      "slug": "fala",
+      "title": {
+        "pl": "fala",
+        "en": "Wave",
+        "de": "Welle",
+        "fr": "Vague",
+        "es": "Ola",
+        "it": "Onda",
+        "pt": "Onda",
+        "nl": "Golf",
+        "uk": "Хвиля",
+        "cs": "Vlna",
+        "sk": "Vlna",
+        "sv": "Våg",
+        "ro": "Val",
+        "hu": "Hullám",
+        "tr": "Dalga",
+        "ja": "なみ",
+        "zh": "海浪"
+      },
+      "category": "morze",
+      "tags_pl": [
+        "fala",
+        "morze",
+        "woda",
+        "piana",
+        "ocean",
+        "błękit"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-08T08:10:54.816212",
+      "license": "MIT",
+      "file": "svg/morze/fala.svg",
+      "bytes": 1160,
+      "sha256": "fb081605f8f1cd51851b4c0d5cc71567ecb4492ca69f2aef55a7559aa290208d",
+      "page_url": "https://pastelki.club/en/image/fala",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/morze/fala.svg",
+      "site_svg_url": "https://pastelki.club/files/fala/fala-v1.svg",
+      "site_png_url": "https://pastelki.club/files/fala/fala-v1.png"
     },
     {
       "slug": "kalamarnica",
@@ -17772,6 +17900,48 @@
       "site_png_url": "https://pastelki.club/files/tramwaj/tramwaj-v1.png"
     },
     {
+      "slug": "woz-kempingowy",
+      "title": {
+        "pl": "wóz kempingowy",
+        "en": "camper van",
+        "de": "Wohnmobil",
+        "fr": "camping-car",
+        "es": "autocaravana",
+        "it": "camper",
+        "pt": "autocaravana",
+        "nl": "camper",
+        "uk": "кемпер",
+        "cs": "karavan",
+        "sk": "karavan",
+        "sv": "husbil",
+        "ro": "autorulotă",
+        "hu": "lakóautó",
+        "tr": "karavan",
+        "ja": "キャンピングカー",
+        "zh": "露营车"
+      },
+      "category": "pojazdy",
+      "tags_pl": [
+        "wóz kempingowy",
+        "kamper",
+        "pojazd",
+        "wakacje",
+        "żółty"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 2,
+      "updated_at": "2026-12-08T08:18:47.458145",
+      "license": "MIT",
+      "file": "svg/pojazdy/woz-kempingowy.svg",
+      "bytes": 1323,
+      "sha256": "72e6745d5822b78267f4124407910ceb8f1f146c834ebd73d80bc73a437bfa28",
+      "page_url": "https://pastelki.club/en/image/woz-kempingowy",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/woz-kempingowy.svg",
+      "site_svg_url": "https://pastelki.club/files/woz-kempingowy/woz-kempingowy-v2.svg",
+      "site_png_url": "https://pastelki.club/files/woz-kempingowy/woz-kempingowy-v2.png"
+    },
+    {
       "slug": "woz-policyjny",
       "title": {
         "pl": "wóz policyjny",
@@ -20496,6 +20666,50 @@
       "site_png_url": "https://pastelki.club/files/muffinka-z-wisienka/muffinka-z-wisienka-v1.png"
     },
     {
+      "slug": "papierowa-korona",
+      "title": {
+        "pl": "papierowa korona",
+        "en": "paper crown",
+        "de": "paper crown",
+        "fr": "paper crown",
+        "es": "paper crown",
+        "it": "paper crown",
+        "pt": "paper crown",
+        "nl": "paper crown",
+        "uk": "paper crown",
+        "cs": "paper crown",
+        "sk": "paper crown",
+        "sv": "paper crown",
+        "ro": "paper crown",
+        "hu": "paper crown",
+        "tr": "paper crown",
+        "ja": "paper crown",
+        "zh": "paper crown"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "korona",
+        "trzech króli",
+        "święto trzech króli",
+        "król",
+        "papier",
+        "zabawa",
+        "święta"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-08T13:52:18.174912",
+      "license": "MIT",
+      "file": "svg/swieta/papierowa-korona.svg",
+      "bytes": 1408,
+      "sha256": "e99b4abda92684331627117fe0c16b9c15880c9c35bd4cd4c44798ed3b4cab8b",
+      "page_url": "https://pastelki.club/en/image/papierowa-korona",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/papierowa-korona.svg",
+      "site_svg_url": "https://pastelki.club/files/papierowa-korona/papierowa-korona-v1.svg",
+      "site_png_url": "https://pastelki.club/files/papierowa-korona/papierowa-korona-v1.png"
+    },
+    {
       "slug": "pierniczek",
       "title": {
         "pl": "pierniczek",
@@ -21507,6 +21721,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/kapcie.svg",
       "site_svg_url": "https://pastelki.club/files/kapcie/kapcie-v5.svg",
       "site_png_url": "https://pastelki.club/files/kapcie/kapcie-v5.png"
+    },
+    {
+      "slug": "kapcie-dla-dziecka",
+      "title": {
+        "pl": "kapcie dla dziecka",
+        "en": "slippers",
+        "de": "Hausschuhe",
+        "fr": "chaussons",
+        "es": "zapatillas de casa",
+        "it": "pantofole",
+        "pt": "pantufas",
+        "nl": "pantoffels",
+        "uk": "капці",
+        "cs": "bačkory",
+        "sk": "papuče",
+        "sv": "tofflor",
+        "ro": "papuci de casă",
+        "hu": "papucs",
+        "tr": "patik",
+        "ja": "スリッパ",
+        "zh": "拖鞋"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "kapcie",
+        "buty",
+        "ubranka",
+        "domowe",
+        "różowe",
+        "para"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-12-08T08:11:06.347480",
+      "license": "MIT",
+      "file": "svg/ubrania/kapcie-dla-dziecka.svg",
+      "bytes": 1157,
+      "sha256": "58ab2b5f1dcdc879d81c1faa5a4a6ea6c6ef3f7c60dd8d49b667df9786c4a1ab",
+      "page_url": "https://pastelki.club/en/image/kapcie-dla-dziecka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/kapcie-dla-dziecka.svg",
+      "site_svg_url": "https://pastelki.club/files/kapcie-dla-dziecka/kapcie-dla-dziecka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kapcie-dla-dziecka/kapcie-dla-dziecka-v1.png"
     },
     {
       "slug": "kapcie-w-ksztalcie-krolika",
@@ -23678,6 +23935,48 @@
       "site_png_url": "https://pastelki.club/files/pluszowy-krolik/pluszowy-krolik-v1.png"
     },
     {
+      "slug": "pluszowy-lis",
+      "title": {
+        "pl": "pluszowy lis",
+        "en": "Plush fox",
+        "de": "Plüschfuchs",
+        "fr": "Renard en peluche",
+        "es": "Zorrito de peluche",
+        "it": "Volpe di peluche",
+        "pt": "Raposa de pelúcia",
+        "nl": "Pluche vosje",
+        "uk": "М'яка лисичка",
+        "cs": "Plyšová liška",
+        "sk": "Plyšová líška",
+        "sv": "Gosedjursräv",
+        "ro": "Vulpiță de pluș",
+        "hu": "Plüss rókus",
+        "tr": "Peluş tilki",
+        "ja": "きつねのぬいぐるみ",
+        "zh": "毛绒小狐狸"
+      },
+      "category": "zabawki",
+      "tags_pl": [
+        "lis",
+        "lisek",
+        "pluszak",
+        "zabawka",
+        "maskotka"
+      ],
+      "color": "orange",
+      "color_hex": "#F28C38",
+      "version": 1,
+      "updated_at": "2026-12-08T08:11:03.793217",
+      "license": "MIT",
+      "file": "svg/zabawki/pluszowy-lis.svg",
+      "bytes": 2153,
+      "sha256": "3d0fa5a26ef14dc42b9b243fa7a5c498e02b30791de047ad3330e228045fed48",
+      "page_url": "https://pastelki.club/en/image/pluszowy-lis",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/pluszowy-lis.svg",
+      "site_svg_url": "https://pastelki.club/files/pluszowy-lis/pluszowy-lis-v1.svg",
+      "site_png_url": "https://pastelki.club/files/pluszowy-lis/pluszowy-lis-v1.png"
+    },
+    {
       "slug": "pluszowy-pies",
       "title": {
         "pl": "pluszowy pies",
@@ -24004,6 +24303,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/zabawkowy-pociag.svg",
       "site_svg_url": "https://pastelki.club/files/zabawkowy-pociag/zabawkowy-pociag-v1.svg",
       "site_png_url": "https://pastelki.club/files/zabawkowy-pociag/zabawkowy-pociag-v1.png"
+    },
+    {
+      "slug": "zjezdzalnia-dla-lalek",
+      "title": {
+        "pl": "zjeżdżalnia dla lalek",
+        "en": "doll slide",
+        "de": "Puppenrutsche",
+        "fr": "toboggan de poupée",
+        "es": "tobogán de muñecas",
+        "it": "scivolo per bambole",
+        "pt": "escorregador de boneca",
+        "nl": "poppenglijbaan",
+        "uk": "гірка для ляльок",
+        "cs": "skluzavka pro panenky",
+        "sk": "šmykľavka pre bábiky",
+        "sv": "dockrutschkana",
+        "ro": "tobogan de păpuși",
+        "hu": "babacsúszda",
+        "tr": "oyuncak bebek kaydırağı",
+        "ja": "お人形のすべり台",
+        "zh": "娃娃滑梯"
+      },
+      "category": "zabawki",
+      "tags_pl": [
+        "zjeżdżalnia",
+        "zabawka",
+        "drabinka",
+        "różowa",
+        "plac zabaw"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-12-08T08:11:14.582640",
+      "license": "MIT",
+      "file": "svg/zabawki/zjezdzalnia-dla-lalek.svg",
+      "bytes": 1221,
+      "sha256": "249676054fcb238564f8d002aefd2e83acd1abd76fabd9bebaac8adc67377f0b",
+      "page_url": "https://pastelki.club/en/image/zjezdzalnia-dla-lalek",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/zjezdzalnia-dla-lalek.svg",
+      "site_svg_url": "https://pastelki.club/files/zjezdzalnia-dla-lalek/zjezdzalnia-dla-lalek-v1.svg",
+      "site_png_url": "https://pastelki.club/files/zjezdzalnia-dla-lalek/zjezdzalnia-dla-lalek-v1.png"
     },
     {
       "slug": "zolta-kaczka-na-kolkach",
@@ -25441,6 +25782,48 @@
       "site_png_url": "https://pastelki.club/files/jemioluszka/jemioluszka-v1.png"
     },
     {
+      "slug": "jez-z-jablkiem",
+      "title": {
+        "pl": "jeż z jabłkiem",
+        "en": "Hedgehog with an apple",
+        "de": "Igel mit Apfel",
+        "fr": "Hérisson à la pomme",
+        "es": "Erizo con manzana",
+        "it": "Riccio con la mela",
+        "pt": "Ouriço com maçã",
+        "nl": "Egel met appel",
+        "uk": "Їжачок з яблуком",
+        "cs": "Ježek s jablkem",
+        "sk": "Ježko s jablkom",
+        "sv": "Igelkott med äpple",
+        "ro": "Arici cu măr",
+        "hu": "Sün almával",
+        "tr": "Elmalı kirpi",
+        "ja": "りんごをのせたハリネズミ",
+        "zh": "背着苹果的刺猬"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "jeż",
+        "jabłko",
+        "kolce",
+        "zwierzęta",
+        "las"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 2,
+      "updated_at": "2026-12-08T08:18:49.175010",
+      "license": "MIT",
+      "file": "svg/zwierzeta/jez-z-jablkiem.svg",
+      "bytes": 1584,
+      "sha256": "9c92f0222a3faeeff12711a8d274f1a8e67709510794adb3620cb7e87b5cd274",
+      "page_url": "https://pastelki.club/en/image/jez-z-jablkiem",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/jez-z-jablkiem.svg",
+      "site_svg_url": "https://pastelki.club/files/jez-z-jablkiem/jez-z-jablkiem-v2.svg",
+      "site_png_url": "https://pastelki.club/files/jez-z-jablkiem/jez-z-jablkiem-v2.png"
+    },
+    {
       "slug": "jezozwierz",
       "title": {
         "pl": "jeżozwierz",
@@ -26032,6 +26415,48 @@
       "site_png_url": "https://pastelki.club/files/ladybug/ladybug-v5.png"
     },
     {
+      "slug": "leniwiec",
+      "title": {
+        "pl": "leniwiec",
+        "en": "sloth",
+        "de": "Faultier",
+        "fr": "paresseux",
+        "es": "perezoso",
+        "it": "bradipo",
+        "pt": "preguiça",
+        "nl": "luiaard",
+        "uk": "лінивець",
+        "cs": "lenochod",
+        "sk": "lenivec",
+        "sv": "sengångare",
+        "ro": "leneș",
+        "hu": "lajhár",
+        "tr": "tembel hayvan",
+        "ja": "ナマケモノ",
+        "zh": "树懒"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "leniwiec",
+        "gałąź",
+        "zwierzę",
+        "dżungla",
+        "uśmiech"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-08T08:11:01.929655",
+      "license": "MIT",
+      "file": "svg/zwierzeta/leniwiec.svg",
+      "bytes": 2105,
+      "sha256": "c0d32c6166e3034a09c02e689b8ecd0992fad2bc255278a57fbdfbc1f1941cc8",
+      "page_url": "https://pastelki.club/en/image/leniwiec",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/leniwiec.svg",
+      "site_svg_url": "https://pastelki.club/files/leniwiec/leniwiec-v1.svg",
+      "site_png_url": "https://pastelki.club/files/leniwiec/leniwiec-v1.png"
+    },
+    {
       "slug": "lew",
       "title": {
         "pl": "lew",
@@ -26525,6 +26950,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/panda.svg",
       "site_svg_url": "https://pastelki.club/files/panda/panda-v2.svg",
       "site_png_url": "https://pastelki.club/files/panda/panda-v2.png"
+    },
+    {
+      "slug": "papuga-ara",
+      "title": {
+        "pl": "papuga ara",
+        "en": "macaw",
+        "de": "Ara",
+        "fr": "ara",
+        "es": "guacamayo",
+        "it": "ara",
+        "pt": "arara",
+        "nl": "ara",
+        "uk": "папуга ара",
+        "cs": "papoušek ara",
+        "sk": "papagáj ara",
+        "sv": "ara-papegoja",
+        "ro": "papagal ara",
+        "hu": "ara papagáj",
+        "tr": "ara papağanı",
+        "ja": "コンゴウインコ",
+        "zh": "金刚鹦鹉"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "papuga",
+        "ara",
+        "ptak",
+        "tropiki",
+        "czerwona",
+        "dziób"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-08T08:11:12.571712",
+      "license": "MIT",
+      "file": "svg/zwierzeta/papuga-ara.svg",
+      "bytes": 1809,
+      "sha256": "18fa7570cbdfe47f9159bf7486c7db4d48fc2f8f51eb116c1dac708e21442de9",
+      "page_url": "https://pastelki.club/en/image/papuga-ara",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/papuga-ara.svg",
+      "site_svg_url": "https://pastelki.club/files/papuga-ara/papuga-ara-v1.svg",
+      "site_png_url": "https://pastelki.club/files/papuga-ara/papuga-ara-v1.png"
     },
     {
       "slug": "pardwa-latem",
@@ -27270,6 +27738,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/whale.svg",
       "site_svg_url": "https://pastelki.club/files/whale/whale-v4.svg",
       "site_png_url": "https://pastelki.club/files/whale/whale-v4.png"
+    },
+    {
+      "slug": "wielblad",
+      "title": {
+        "pl": "wielbłąd",
+        "en": "Camel",
+        "de": "Kamel",
+        "fr": "Chameau",
+        "es": "Camello",
+        "it": "Cammello",
+        "pt": "Camelo",
+        "nl": "Kameel",
+        "uk": "Верблюд",
+        "cs": "Velbloud",
+        "sk": "Ťava",
+        "sv": "Kamel",
+        "ro": "Cămilă",
+        "hu": "Teve",
+        "tr": "Deve",
+        "ja": "ラクダ",
+        "zh": "骆驼"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "wielbłąd",
+        "zwierzę",
+        "pustynia",
+        "dwa garby",
+        "ZOO"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 2,
+      "updated_at": "2026-12-08T14:00:41.181073",
+      "license": "MIT",
+      "file": "svg/zwierzeta/wielblad.svg",
+      "bytes": 1625,
+      "sha256": "cab09d3602fa4a4fa006fdb3fdb21884b79613ff243f40846cc5c2b8a56cbc2b",
+      "page_url": "https://pastelki.club/en/image/wielblad",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/wielblad.svg",
+      "site_svg_url": "https://pastelki.club/files/wielblad/wielblad-v2.svg",
+      "site_png_url": "https://pastelki.club/files/wielblad/wielblad-v2.png"
     },
     {
       "slug": "wilk",

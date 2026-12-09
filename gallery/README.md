@@ -4,21 +4,21 @@
 
 | Category | | Pictures |
 |---|---|--:|
-| [Animals](zwierzeta.md) | Zwierzęta | 90 |
+| [Animals](zwierzeta.md) | Zwierzęta | 94 |
 | [Baby animals](maluchy.md) | Zwierzęce maluchy | 34 |
 | [Animal faces](buzki.md) | Zwierzęce buźki | 31 |
-| [Food](jedzenie.md) | Jedzenie | 50 |
+| [Food](jedzenie.md) | Jedzenie | 51 |
 | [Nature & weather](natura.md) | Natura i pogoda | 58 |
 | [Houses & places](domki.md) | Domki i miejsca | 28 |
-| [Vehicles](pojazdy.md) | Pojazdy | 27 |
-| [Clothes](ubrania.md) | Ubranka | 38 |
-| [At home](dom.md) | W domu | 48 |
-| [Toys](zabawki.md) | Zabawki | 34 |
-| [Sea creatures](morze.md) | Morskie stworzenia | 26 |
+| [Vehicles](pojazdy.md) | Pojazdy | 28 |
+| [Clothes](ubrania.md) | Ubranka | 39 |
+| [At home](dom.md) | W domu | 49 |
+| [Toys](zabawki.md) | Zabawki | 36 |
+| [Sea creatures](morze.md) | Morskie stworzenia | 27 |
 | [Bugs & insects](owady.md) | Owady i robaczki | 33 |
 | [Dinosaurs](dinozaury.md) | Dinozaury | 16 |
 | [Space](kosmos.md) | Kosmos | 30 |
 | [Music](muzyka.md) | Muzyka | 30 |
 | [Faces & feelings](emocje.md) | Buzie i emocje | 15 |
-| [Celebrations](swieta.md) | Święta i przyjęcia | 42 |
+| [Celebrations](swieta.md) | Święta i przyjęcia | 43 |
 | [Sports & play](sport.md) | Sport i ruch | 30 |
