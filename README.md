@@ -17,6 +17,7 @@ as an SVG file, plus a catalog with names in 17 languages. It is refreshed autom
 | How | |
 |---|---|
 | **Everything as a ZIP** | Green **Code → Download ZIP** button on GitHub, or [download the ZIP from pastelki.club](https://pastelki.club/api/download/pastelki.zip) (SVGs only, same files) |
+| **A versioned package** | [Releases](https://github.com/tobob/pastelki-assets/releases): every update of the pictures is a release (`v2026.12.10`…) with a ZIP — all SVGs + the catalogue in Polish and English — and a list of new / updated / removed pictures. Prefer an earlier version? Download that release. Latest: [releases/latest](https://github.com/tobob/pastelki-assets/releases/latest) |
 | **With git** | `git clone https://github.com/tobob/pastelki-assets.git` — then `git pull` for new pictures |
 | **One picture** | Open it in the [gallery](gallery/README.md) and click *raw*, or use a link like `https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/cat.svg` |
 | **From a CDN** | `https://cdn.jsdelivr.net/gh/tobob/pastelki-assets@main/svg/<category>/<slug>.svg` |
@@ -128,7 +129,9 @@ repository with the next sync — see [CONTRIBUTING.md](CONTRIBUTING.md).
 SVGs, checks each one (valid XML, `viewBox 0 0 100 100`, no scripts or external references), removes pictures that are
 no longer published, and regenerates `catalog.json`, `catalog.csv` and the gallery. A
 [GitHub Action](.github/workflows/sync.yml) runs it every day and commits the changes after `npm run validate` has
-rendered every SVG.
+rendered every SVG. Each such change is also published as a release:
+[`scripts/release.py`](scripts/release.py) builds `pastelki-v<date>.zip` (pictures + Polish/English catalogue) and the
+notes, and the workflow attaches them to a new tag on the Releases page.
 
 ```bash
 python3 scripts/sync.py           # refresh
