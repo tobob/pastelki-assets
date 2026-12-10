@@ -4,16 +4,16 @@
 
 | Category | | Pictures |
 |---|---|--:|
-| [Animals](zwierzeta.md) | Zwierzęta | 96 |
-| [Baby animals](maluchy.md) | Zwierzęce maluchy | 35 |
-| [Animal faces](buzki.md) | Zwierzęce buźki | 32 |
+| [Animals](zwierzeta.md) | Zwierzęta | 98 |
+| [Baby animals](maluchy.md) | Zwierzęce maluchy | 36 |
+| [Animal faces](buzki.md) | Zwierzęce buźki | 33 |
 | [Food](jedzenie.md) | Jedzenie | 52 |
 | [Nature & weather](natura.md) | Natura i pogoda | 63 |
-| [Houses & places](domki.md) | Domki i miejsca | 30 |
-| [Vehicles](pojazdy.md) | Pojazdy | 28 |
-| [Clothes](ubrania.md) | Ubranka | 40 |
+| [Houses & places](domki.md) | Domki i miejsca | 31 |
+| [Vehicles](pojazdy.md) | Pojazdy | 30 |
+| [Clothes](ubrania.md) | Ubranka | 41 |
 | [At home](dom.md) | W domu | 51 |
-| [Toys](zabawki.md) | Zabawki | 38 |
+| [Toys](zabawki.md) | Zabawki | 39 |
 | [Sea creatures](morze.md) | Morskie stworzenia | 27 |
 | [Bugs & insects](owady.md) | Owady i robaczki | 43 |
 | [Dinosaurs](dinozaury.md) | Dinozaury | 16 |

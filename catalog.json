@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 700,
+  "count": 709,
   "categories": [
     {
       "id": "zwierzeta",
@@ -51,7 +51,7 @@
         "ja": "どうぶつ",
         "zh": "动物"
       },
-      "count": 96
+      "count": 98
     },
     {
       "id": "maluchy",
@@ -74,7 +74,7 @@
         "ja": "どうぶつの赤ちゃん",
         "zh": "动物宝宝"
       },
-      "count": 35
+      "count": 36
     },
     {
       "id": "buzki",
@@ -97,7 +97,7 @@
         "ja": "どうぶつのかお",
         "zh": "动物脸蛋"
       },
-      "count": 32
+      "count": 33
     },
     {
       "id": "jedzenie",
@@ -166,7 +166,7 @@
         "ja": "おうち・まち",
         "zh": "房屋与场所"
       },
-      "count": 30
+      "count": 31
     },
     {
       "id": "pojazdy",
@@ -189,7 +189,7 @@
         "ja": "のりもの",
         "zh": "交通工具"
       },
-      "count": 28
+      "count": 30
     },
     {
       "id": "ubrania",
@@ -212,7 +212,7 @@
         "ja": "ようふく",
         "zh": "衣服"
       },
-      "count": 40
+      "count": 41
     },
     {
       "id": "dom",
@@ -258,7 +258,7 @@
         "ja": "おもちゃ",
         "zh": "玩具"
       },
-      "count": 38
+      "count": 39
     },
     {
       "id": "morze",
@@ -1091,6 +1091,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-swinki.svg",
       "site_svg_url": "https://pastelki.club/files/buzka-swinki/buzka-swinki-v2.svg",
       "site_png_url": "https://pastelki.club/files/buzka-swinki/buzka-swinki-v2.png"
+    },
+    {
+      "slug": "buzka-szczeniaczka",
+      "title": {
+        "pl": "buźka szczeniaczka",
+        "en": "Puppy face",
+        "de": "Welpengesicht",
+        "fr": "Tête de chiot",
+        "es": "Carita de cachorro",
+        "it": "Muso di cucciolo",
+        "pt": "Carinha de cachorrinho",
+        "nl": "Puppygezichtje",
+        "uk": "Мордочка цуценяти",
+        "cs": "Tvářička štěněte",
+        "sk": "Tvárička šteniatka",
+        "sv": "Valpansikte",
+        "ro": "Căpșorul unui cățeluș",
+        "hu": "Kiskutya arc",
+        "tr": "Yavru köpek yüzü",
+        "ja": "こいぬのかお",
+        "zh": "小狗的脸"
+      },
+      "category": "buzki",
+      "tags_pl": [
+        "szczeniaczek",
+        "pies",
+        "buźka",
+        "zwisające uszy",
+        "zwierzątko"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-10T08:20:02.570681",
+      "license": "MIT",
+      "file": "svg/buzki/buzka-szczeniaczka.svg",
+      "bytes": 1320,
+      "sha256": "223862c613e56185db4f158f7b62088ff7179acc440d17d2d2105007fbe73839",
+      "page_url": "https://pastelki.club/en/image/buzka-szczeniaczka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-szczeniaczka.svg",
+      "site_svg_url": "https://pastelki.club/files/buzka-szczeniaczka/buzka-szczeniaczka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/buzka-szczeniaczka/buzka-szczeniaczka-v1.png"
     },
     {
       "slug": "buzka-tygrysiatka",
@@ -5762,6 +5804,50 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/zamek-z-piasku.svg",
       "site_svg_url": "https://pastelki.club/files/zamek-z-piasku/zamek-z-piasku-v1.svg",
       "site_png_url": "https://pastelki.club/files/zamek-z-piasku/zamek-z-piasku-v1.png"
+    },
+    {
+      "slug": "zaspa-z-norka",
+      "title": {
+        "pl": "zaspa z norką",
+        "en": "snowdrift with a fox den",
+        "de": "snowdrift with a fox den",
+        "fr": "snowdrift with a fox den",
+        "es": "snowdrift with a fox den",
+        "it": "snowdrift with a fox den",
+        "pt": "snowdrift with a fox den",
+        "nl": "snowdrift with a fox den",
+        "uk": "snowdrift with a fox den",
+        "cs": "snowdrift with a fox den",
+        "sk": "snowdrift with a fox den",
+        "sv": "snowdrift with a fox den",
+        "ro": "snowdrift with a fox den",
+        "hu": "snowdrift with a fox den",
+        "tr": "snowdrift with a fox den",
+        "ja": "snowdrift with a fox den",
+        "zh": "snowdrift with a fox den"
+      },
+      "category": "domki",
+      "tags_pl": [
+        "zaspa",
+        "nora",
+        "norka",
+        "śnieg",
+        "zima",
+        "lis polarny",
+        "domek"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2026-12-10T09:17:29.336088",
+      "license": "MIT",
+      "file": "svg/domki/zaspa-z-norka.svg",
+      "bytes": 1072,
+      "sha256": "dd764ba3ceb37663a9de096a43e1864c67ccdaac2dc8930d4474a37edb135e73",
+      "page_url": "https://pastelki.club/en/image/zaspa-z-norka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/zaspa-z-norka.svg",
+      "site_svg_url": "https://pastelki.club/files/zaspa-z-norka/zaspa-z-norka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/zaspa-z-norka/zaspa-z-norka-v1.png"
     },
     {
       "slug": "zegar-z-kukulka",
@@ -10572,6 +10658,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/maluchy/lamb.svg",
       "site_svg_url": "https://pastelki.club/files/lamb/lamb-v3.svg",
       "site_png_url": "https://pastelki.club/files/lamb/lamb-v3.png"
+    },
+    {
+      "slug": "mala-osmiornica",
+      "title": {
+        "pl": "mała ośmiornica",
+        "en": "baby octopus",
+        "de": "kleiner Oktopus",
+        "fr": "bébé poulpe",
+        "es": "pulpito",
+        "it": "piccolo polpo",
+        "pt": "polvinho",
+        "nl": "kleine octopus",
+        "uk": "маленький восьминіг",
+        "cs": "malá chobotnice",
+        "sk": "malá chobotnica",
+        "sv": "liten bläckfisk",
+        "ro": "caracatiță mică",
+        "hu": "kis polip",
+        "tr": "küçük ahtapot",
+        "ja": "ちいさなタコ",
+        "zh": "小章鱼"
+      },
+      "category": "maluchy",
+      "tags_pl": [
+        "ośmiornica",
+        "maluch",
+        "morze",
+        "różowy",
+        "zwierzę morskie"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-12-10T08:20:09.195791",
+      "license": "MIT",
+      "file": "svg/maluchy/mala-osmiornica.svg",
+      "bytes": 1324,
+      "sha256": "0ffd680957d350c608623f46db842e39a2405fbb44b0f7aae5b18bd4e7ae45ec",
+      "page_url": "https://pastelki.club/en/image/mala-osmiornica",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/maluchy/mala-osmiornica.svg",
+      "site_svg_url": "https://pastelki.club/files/mala-osmiornica/mala-osmiornica-v1.svg",
+      "site_png_url": "https://pastelki.club/files/mala-osmiornica/mala-osmiornica-v1.png"
     },
     {
       "slug": "maluch-pandy",
@@ -18495,6 +18623,49 @@
       "site_png_url": "https://pastelki.club/files/koparka-bohatera/koparka-bohatera-v1.png"
     },
     {
+      "slug": "koparka-na-budowie",
+      "title": {
+        "pl": "koparka na budowie",
+        "en": "Digger",
+        "de": "Bagger",
+        "fr": "Pelleteuse",
+        "es": "Excavadora",
+        "it": "Escavatore",
+        "pt": "Escavadora",
+        "nl": "Graafmachine",
+        "uk": "Екскаватор",
+        "cs": "Bagr",
+        "sk": "Bager",
+        "sv": "Grävmaskin",
+        "ro": "Excavator",
+        "hu": "Exkavátor",
+        "tr": "Kepçe",
+        "ja": "ショベルカー",
+        "zh": "挖掘机"
+      },
+      "category": "pojazdy",
+      "tags_pl": [
+        "koparka",
+        "budowa",
+        "pojazd",
+        "gąsienice",
+        "łyżka",
+        "maszyna"
+      ],
+      "color": "orange",
+      "color_hex": "#F28C38",
+      "version": 1,
+      "updated_at": "2026-12-10T08:20:13.763580",
+      "license": "MIT",
+      "file": "svg/pojazdy/koparka-na-budowie.svg",
+      "bytes": 1073,
+      "sha256": "580bfc3b64dd1d12128fff6af4b345af6d95fcd49a2a6ea0bc1879a9bbcdb828",
+      "page_url": "https://pastelki.club/en/image/koparka-na-budowie",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/koparka-na-budowie.svg",
+      "site_svg_url": "https://pastelki.club/files/koparka-na-budowie/koparka-na-budowie-v1.svg",
+      "site_png_url": "https://pastelki.club/files/koparka-na-budowie/koparka-na-budowie-v1.png"
+    },
+    {
       "slug": "maly-woz-z-dynia",
       "title": {
         "pl": "mały wóz z dynią",
@@ -18953,6 +19124,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/woz-strazacki.svg",
       "site_svg_url": "https://pastelki.club/files/woz-strazacki/woz-strazacki-v1.svg",
       "site_png_url": "https://pastelki.club/files/woz-strazacki/woz-strazacki-v1.png"
+    },
+    {
+      "slug": "woz-z-arbuzami",
+      "title": {
+        "pl": "wóz z arbuzami",
+        "en": "Watermelon cart",
+        "de": "Wagen mit Wassermelonen",
+        "fr": "Charrette de pastèques",
+        "es": "Carro de sandías",
+        "it": "Carretto di angurie",
+        "pt": "Carrinho de melancias",
+        "nl": "Kar met watermeloenen",
+        "uk": "Візок з кавунами",
+        "cs": "Vozík s melouny",
+        "sk": "Vozík s melónmi",
+        "sv": "Vagn med vattenmeloner",
+        "ro": "Căruț cu pepeni",
+        "hu": "Görögdinnyés kocsi",
+        "tr": "Karpuz arabası",
+        "ja": "スイカのカート",
+        "zh": "西瓜小车"
+      },
+      "category": "pojazdy",
+      "tags_pl": [
+        "wózek",
+        "arbuzy",
+        "drewniany",
+        "koła",
+        "owoce",
+        "lato"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-10T08:20:20.561934",
+      "license": "MIT",
+      "file": "svg/pojazdy/woz-z-arbuzami.svg",
+      "bytes": 1035,
+      "sha256": "5c0aba604ac600616b05bcdf478a5853e509f05358fbebf608f724148f57eff9",
+      "page_url": "https://pastelki.club/en/image/woz-z-arbuzami",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/woz-z-arbuzami.svg",
+      "site_svg_url": "https://pastelki.club/files/woz-z-arbuzami/woz-z-arbuzami-v1.svg",
+      "site_png_url": "https://pastelki.club/files/woz-z-arbuzami/woz-z-arbuzami-v1.png"
     },
     {
       "slug": "woz-z-lodami",
@@ -23118,6 +23332,48 @@
       "site_png_url": "https://pastelki.club/files/kombinezon-dinozaura/kombinezon-dinozaura-v1.png"
     },
     {
+      "slug": "kombinezon-przeciwdeszczowy",
+      "title": {
+        "pl": "kombinezon przeciwdeszczowy",
+        "en": "rain overalls",
+        "de": "Regenanzug",
+        "fr": "combinaison de pluie",
+        "es": "mono de lluvia",
+        "it": "tuta antipioggia",
+        "pt": "macacão de chuva",
+        "nl": "regenpak",
+        "uk": "дощовий комбінезон",
+        "cs": "pláštěnka v overalu",
+        "sk": "pršiplášť v overale",
+        "sv": "regnoverall",
+        "ro": "combinezon de ploaie",
+        "hu": "esőálló overall",
+        "tr": "yağmur tulumu",
+        "ja": "レインオーバーオール",
+        "zh": "雨衣连体服"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "kombinezon",
+        "deszcz",
+        "ubranko",
+        "kaptur",
+        "żółty"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-10T08:20:07.698380",
+      "license": "MIT",
+      "file": "svg/ubrania/kombinezon-przeciwdeszczowy.svg",
+      "bytes": 1084,
+      "sha256": "f8c778cd6fde53bd8aefbeff912fa764ed25ce2a1966a9ffba2d2762dc9f1491",
+      "page_url": "https://pastelki.club/en/image/kombinezon-przeciwdeszczowy",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/kombinezon-przeciwdeszczowy.svg",
+      "site_svg_url": "https://pastelki.club/files/kombinezon-przeciwdeszczowy/kombinezon-przeciwdeszczowy-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kombinezon-przeciwdeszczowy/kombinezon-przeciwdeszczowy-v1.png"
+    },
+    {
       "slug": "koszulka",
       "title": {
         "pl": "koszulka",
@@ -25269,16 +25525,16 @@
       ],
       "color": "white",
       "color_hex": "#FAF7F0",
-      "version": 4,
-      "updated_at": "2026-11-18T13:57:18.865135",
+      "version": 5,
+      "updated_at": "2026-12-10T08:43:59.137652",
       "license": "MIT",
       "file": "svg/zabawki/snowman.svg",
-      "bytes": 1719,
-      "sha256": "b2985d1d6d4f14c1b8cda92b3ec670b5064f4a44014d7da776e6435d448c75a5",
+      "bytes": 2014,
+      "sha256": "79a5febb59b2027680c974641cbe46773db65c42fa63220e33ee777dba90a6f1",
       "page_url": "https://pastelki.club/en/image/snowman",
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/snowman.svg",
-      "site_svg_url": "https://pastelki.club/files/snowman/snowman-v4.svg",
-      "site_png_url": "https://pastelki.club/files/snowman/snowman-v4.png"
+      "site_svg_url": "https://pastelki.club/files/snowman/snowman-v5.svg",
+      "site_png_url": "https://pastelki.club/files/snowman/snowman-v5.png"
     },
     {
       "slug": "teddy",
@@ -25358,6 +25614,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/wesoly-wagonik.svg",
       "site_svg_url": "https://pastelki.club/files/wesoly-wagonik/wesoly-wagonik-v1.svg",
       "site_png_url": "https://pastelki.club/files/wesoly-wagonik/wesoly-wagonik-v1.png"
+    },
+    {
+      "slug": "wiaderko-z-babeczka-z-piasku",
+      "title": {
+        "pl": "wiaderko z babeczką z piasku",
+        "en": "Sand bucket with a sand cake",
+        "de": "Sandeimer mit Sandkuchen",
+        "fr": "Seau avec un gâteau de sable",
+        "es": "Cubo con un pastelito de arena",
+        "it": "Secchiello con un tortino di sabbia",
+        "pt": "Balde com um bolinho de areia",
+        "nl": "Emmertje met een zandtaartje",
+        "uk": "Відерко з пасочкою з піску",
+        "cs": "Kyblíček s bábovičkou z písku",
+        "sk": "Vedierko s pieskovou bábovkou",
+        "sv": "Hink med en sandkaka",
+        "ro": "Găleată cu o prăjitură de nisip",
+        "hu": "Vödör homoksüteménnyel",
+        "tr": "Kova ve kum kek",
+        "ja": "砂のケーキとバケツ",
+        "zh": "小桶和沙子蛋糕"
+      },
+      "category": "zabawki",
+      "tags_pl": [
+        "wiaderko",
+        "piasek",
+        "babeczka",
+        "plaża",
+        "zabawka"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-10T08:20:11.682906",
+      "license": "MIT",
+      "file": "svg/zabawki/wiaderko-z-babeczka-z-piasku.svg",
+      "bytes": 858,
+      "sha256": "e5dec5210fb37c9dec7edfec0d0ca5dc02f5f6caf7deb87cc04cc1d4b59c483d",
+      "page_url": "https://pastelki.club/en/image/wiaderko-z-babeczka-z-piasku",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/wiaderko-z-babeczka-z-piasku.svg",
+      "site_svg_url": "https://pastelki.club/files/wiaderko-z-babeczka-z-piasku/wiaderko-z-babeczka-z-piasku-v1.svg",
+      "site_png_url": "https://pastelki.club/files/wiaderko-z-babeczka-z-piasku/wiaderko-z-babeczka-z-piasku-v1.png"
     },
     {
       "slug": "zabawkowy-pociag",
@@ -27603,6 +27901,49 @@
       "site_png_url": "https://pastelki.club/files/ladybug/ladybug-v5.png"
     },
     {
+      "slug": "lama",
+      "title": {
+        "pl": "lama",
+        "en": "Llama",
+        "de": "Lama",
+        "fr": "Lama",
+        "es": "Llama",
+        "it": "Lama",
+        "pt": "Lama",
+        "nl": "Lama",
+        "uk": "Лама",
+        "cs": "Lama",
+        "sk": "Lama",
+        "sv": "Lama",
+        "ro": "Lama",
+        "hu": "Láma",
+        "tr": "Lama",
+        "ja": "ラマ",
+        "zh": "羊驼"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "lama",
+        "zwierzę",
+        "długa szyja",
+        "wełna",
+        "Ameryka Południowa",
+        "kremowy"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2026-12-10T08:20:16.621935",
+      "license": "MIT",
+      "file": "svg/zwierzeta/lama.svg",
+      "bytes": 1617,
+      "sha256": "fe0b67e288edcbada39567a08871033bffc1c19ea45d35f4077d49fe0367e1bf",
+      "page_url": "https://pastelki.club/en/image/lama",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/lama.svg",
+      "site_svg_url": "https://pastelki.club/files/lama/lama-v1.svg",
+      "site_png_url": "https://pastelki.club/files/lama/lama-v1.png"
+    },
+    {
       "slug": "leniwiec",
       "title": {
         "pl": "leniwiec",
@@ -27717,16 +28058,16 @@
       ],
       "color": "brown",
       "color_hex": "#9A6B4A",
-      "version": 2,
-      "updated_at": "2026-12-09T08:17:43.679619",
+      "version": 3,
+      "updated_at": "2026-12-10T09:21:39.217742",
       "license": "MIT",
       "file": "svg/zwierzeta/lis-polarny-latem.svg",
-      "bytes": 2256,
-      "sha256": "78c41628082f1960fd8024fba3aff56c46b20067045961618b42ed00d0fbaef8",
+      "bytes": 3348,
+      "sha256": "aad3d00f42b8b28b279475e22c4f50891d919c40e1e8acef46644665f190a342",
       "page_url": "https://pastelki.club/en/image/lis-polarny-latem",
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/lis-polarny-latem.svg",
-      "site_svg_url": "https://pastelki.club/files/lis-polarny-latem/lis-polarny-latem-v2.svg",
-      "site_png_url": "https://pastelki.club/files/lis-polarny-latem/lis-polarny-latem-v2.png"
+      "site_svg_url": "https://pastelki.club/files/lis-polarny-latem/lis-polarny-latem-v3.svg",
+      "site_png_url": "https://pastelki.club/files/lis-polarny-latem/lis-polarny-latem-v3.png"
     },
     {
       "slug": "lis-polarny-zima",
@@ -27758,16 +28099,16 @@
       ],
       "color": "white",
       "color_hex": "#FAF7F0",
-      "version": 2,
-      "updated_at": "2026-12-09T08:17:44.251098",
+      "version": 3,
+      "updated_at": "2026-12-10T09:17:27.876216",
       "license": "MIT",
       "file": "svg/zwierzeta/lis-polarny-zima.svg",
-      "bytes": 2399,
-      "sha256": "284cf6fbced38a398af5aa75b81d5c12628dfff0a020fdf813828a3ff7cbaa12",
+      "bytes": 3149,
+      "sha256": "b9e4f88b24df3df7fab79bb69c901d784222f9c82a0a779273e13556ec090ef0",
       "page_url": "https://pastelki.club/en/image/lis-polarny-zima",
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/lis-polarny-zima.svg",
-      "site_svg_url": "https://pastelki.club/files/lis-polarny-zima/lis-polarny-zima-v2.svg",
-      "site_png_url": "https://pastelki.club/files/lis-polarny-zima/lis-polarny-zima-v2.png"
+      "site_svg_url": "https://pastelki.club/files/lis-polarny-zima/lis-polarny-zima-v3.svg",
+      "site_png_url": "https://pastelki.club/files/lis-polarny-zima/lis-polarny-zima-v3.png"
     },
     {
       "slug": "malpka",
@@ -28811,6 +29152,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/squirrel.svg",
       "site_svg_url": "https://pastelki.club/files/squirrel/squirrel-v5.svg",
       "site_png_url": "https://pastelki.club/files/squirrel/squirrel-v5.png"
+    },
+    {
+      "slug": "szop",
+      "title": {
+        "pl": "szop",
+        "en": "raccoon",
+        "de": "Waschbär",
+        "fr": "raton laveur",
+        "es": "mapache",
+        "it": "procione",
+        "pt": "guaxinim",
+        "nl": "wasbeer",
+        "uk": "єнот",
+        "cs": "mýval",
+        "sk": "medvedík čistotný",
+        "sv": "tvättbjörn",
+        "ro": "raton",
+        "hu": "mosómedve",
+        "tr": "rakun",
+        "ja": "アライグマ",
+        "zh": "浣熊"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "szop",
+        "zwierzę",
+        "pasiasty ogon",
+        "maska",
+        "łapki",
+        "szary"
+      ],
+      "color": "grey",
+      "color_hex": "#A3A7AE",
+      "version": 2,
+      "updated_at": "2026-12-10T08:23:29.748315",
+      "license": "MIT",
+      "file": "svg/zwierzeta/szop.svg",
+      "bytes": 2257,
+      "sha256": "f3b07656ba61035d52cdb72f6c19db925b61461c01110bea3b9580050f818ccd",
+      "page_url": "https://pastelki.club/en/image/szop",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/szop.svg",
+      "site_svg_url": "https://pastelki.club/files/szop/szop-v2.svg",
+      "site_png_url": "https://pastelki.club/files/szop/szop-v2.png"
     },
     {
       "slug": "turtle",
