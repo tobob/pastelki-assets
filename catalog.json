@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 730,
+  "count": 740,
   "categories": [
     {
       "id": "zwierzeta",
@@ -166,7 +166,7 @@
         "ja": "おうち・まち",
         "zh": "房屋与场所"
       },
-      "count": 33
+      "count": 35
     },
     {
       "id": "pojazdy",
@@ -189,7 +189,7 @@
         "ja": "のりもの",
         "zh": "交通工具"
       },
-      "count": 32
+      "count": 34
     },
     {
       "id": "ubrania",
@@ -281,7 +281,7 @@
         "ja": "うみのいきもの",
         "zh": "海洋动物"
       },
-      "count": 29
+      "count": 30
     },
     {
       "id": "owady",
@@ -327,7 +327,7 @@
         "ja": "きょうりゅう",
         "zh": "恐龙"
       },
-      "count": 18
+      "count": 19
     },
     {
       "id": "kosmos",
@@ -350,7 +350,7 @@
         "ja": "うちゅう",
         "zh": "太空"
       },
-      "count": 31
+      "count": 32
     },
     {
       "id": "muzyka",
@@ -373,7 +373,7 @@
         "ja": "おんがく",
         "zh": "音乐"
       },
-      "count": 31
+      "count": 33
     },
     {
       "id": "emocje",
@@ -442,7 +442,7 @@
         "ja": "スポーツとあそび",
         "zh": "运动与游戏"
       },
-      "count": 32
+      "count": 33
     }
   ],
   "palette": [
@@ -2533,6 +2533,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dinozaury/smok.svg",
       "site_svg_url": "https://pastelki.club/files/smok/smok-v4.svg",
       "site_png_url": "https://pastelki.club/files/smok/smok-v4.png"
+    },
+    {
+      "slug": "spinozaur",
+      "title": {
+        "pl": "spinozaur",
+        "en": "spinosaurus",
+        "de": "Spinosaurus",
+        "fr": "spinosaure",
+        "es": "espinosaurio",
+        "it": "spinosauro",
+        "pt": "espinossauro",
+        "nl": "spinosaurus",
+        "uk": "спінозавр",
+        "cs": "spinosaurus",
+        "sk": "spinosaurus",
+        "sv": "spinosaurus",
+        "ro": "spinozaur",
+        "hu": "spinoszaurusz",
+        "tr": "spinozor",
+        "ja": "スピノサウルス",
+        "zh": "棘龙"
+      },
+      "category": "dinozaury",
+      "tags_pl": [
+        "spinozaur",
+        "dinozaur",
+        "żagiel",
+        "długi pysk",
+        "prehistoria"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-13T21:13:38.748105",
+      "license": "MIT",
+      "file": "svg/dinozaury/spinozaur.svg",
+      "bytes": 1779,
+      "sha256": "ee9070cdb803c4d963c8f2041802c2a44e4a05986b0051168f99cca7cfcf84fe",
+      "page_url": "https://pastelki.club/en/image/spinozaur",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dinozaury/spinozaur.svg",
+      "site_svg_url": "https://pastelki.club/files/spinozaur/spinozaur-v1.svg",
+      "site_png_url": "https://pastelki.club/files/spinozaur/spinozaur-v1.png"
     },
     {
       "slug": "stegozaur",
@@ -5647,6 +5689,48 @@
       "site_png_url": "https://pastelki.club/files/maly-domek-z-ogrodkiem/maly-domek-z-ogrodkiem-v1.png"
     },
     {
+      "slug": "most",
+      "title": {
+        "pl": "most",
+        "en": "bridge",
+        "de": "Brücke",
+        "fr": "pont",
+        "es": "puente",
+        "it": "ponte",
+        "pt": "ponte",
+        "nl": "brug",
+        "uk": "міст",
+        "cs": "most",
+        "sk": "most",
+        "sv": "bro",
+        "ro": "pod",
+        "hu": "híd",
+        "tr": "köprü",
+        "ja": "はし",
+        "zh": "小桥"
+      },
+      "category": "domki",
+      "tags_pl": [
+        "most",
+        "kamienny most",
+        "rzeka",
+        "woda",
+        "budowla"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-13T21:14:14.774071",
+      "license": "MIT",
+      "file": "svg/domki/most.svg",
+      "bytes": 1192,
+      "sha256": "7afd8a13e21bf677df875d49385b8c22a704f247469fc623be4340013cde42e4",
+      "page_url": "https://pastelki.club/en/image/most",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/most.svg",
+      "site_svg_url": "https://pastelki.club/files/most/most-v1.svg",
+      "site_png_url": "https://pastelki.club/files/most/most-v1.png"
+    },
+    {
       "slug": "namiot",
       "title": {
         "pl": "namiot",
@@ -6059,6 +6143,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/wiatrak.svg",
       "site_svg_url": "https://pastelki.club/files/wiatrak/wiatrak-v1.svg",
       "site_png_url": "https://pastelki.club/files/wiatrak/wiatrak-v1.png"
+    },
+    {
+      "slug": "zamek",
+      "title": {
+        "pl": "zamek",
+        "en": "castle",
+        "de": "Schloss",
+        "fr": "château",
+        "es": "castillo",
+        "it": "castello",
+        "pt": "castelo",
+        "nl": "kasteel",
+        "uk": "замок",
+        "cs": "zámek",
+        "sk": "zámok",
+        "sv": "slott",
+        "ro": "castel",
+        "hu": "kastély",
+        "tr": "kale",
+        "ja": "おしろ",
+        "zh": "城堡"
+      },
+      "category": "domki",
+      "tags_pl": [
+        "zamek",
+        "wieże",
+        "brama",
+        "bajka",
+        "budowla"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-13T21:13:56.472231",
+      "license": "MIT",
+      "file": "svg/domki/zamek.svg",
+      "bytes": 969,
+      "sha256": "e72403aaddca76fb83ff662210f4af693a4633480c3b3d0f2a8f82c654e68217",
+      "page_url": "https://pastelki.club/en/image/zamek",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/zamek.svg",
+      "site_svg_url": "https://pastelki.club/files/zamek/zamek-v1.svg",
+      "site_png_url": "https://pastelki.club/files/zamek/zamek-v1.png"
     },
     {
       "slug": "zamek-z-piasku",
@@ -9623,6 +9749,47 @@
       "site_png_url": "https://pastelki.club/files/ksiezycowy-lazik/ksiezycowy-lazik-v1.png"
     },
     {
+      "slug": "ladownik-ksiezycowy",
+      "title": {
+        "pl": "lądownik księżycowy",
+        "en": "moon lander",
+        "de": "Mondlandefähre",
+        "fr": "module lunaire",
+        "es": "módulo lunar",
+        "it": "modulo lunare",
+        "pt": "módulo lunar",
+        "nl": "maanlander",
+        "uk": "місячний модуль",
+        "cs": "lunární modul",
+        "sk": "lunárny modul",
+        "sv": "månlandare",
+        "ro": "modul lunar",
+        "hu": "holdkomp",
+        "tr": "ay modülü",
+        "ja": "つきちゃくりくせん",
+        "zh": "月球着陆器"
+      },
+      "category": "kosmos",
+      "tags_pl": [
+        "lądownik",
+        "księżyc",
+        "kosmos",
+        "pojazd kosmiczny"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-13T21:13:41.316903",
+      "license": "MIT",
+      "file": "svg/kosmos/ladownik-ksiezycowy.svg",
+      "bytes": 1103,
+      "sha256": "56805f2251ce0872b4a212eb1b32a3c7ef0abcf124f3a926edcef5393bd38dc8",
+      "page_url": "https://pastelki.club/en/image/ladownik-ksiezycowy",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/kosmos/ladownik-ksiezycowy.svg",
+      "site_svg_url": "https://pastelki.club/files/ladownik-ksiezycowy/ladownik-ksiezycowy-v1.svg",
+      "site_png_url": "https://pastelki.club/files/ladownik-ksiezycowy/ladownik-ksiezycowy-v1.png"
+    },
+    {
       "slug": "mala-kometa-z-usmiechem",
       "title": {
         "pl": "mała kometa z uśmiechem",
@@ -11808,6 +11975,48 @@
       "site_png_url": "https://pastelki.club/files/fala/fala-v1.png"
     },
     {
+      "slug": "homar",
+      "title": {
+        "pl": "homar",
+        "en": "lobster",
+        "de": "Hummer",
+        "fr": "homard",
+        "es": "bogavante",
+        "it": "astice",
+        "pt": "lavagante",
+        "nl": "kreeft",
+        "uk": "омар",
+        "cs": "humr",
+        "sk": "homár",
+        "sv": "hummer",
+        "ro": "homar",
+        "hu": "homár",
+        "tr": "ıstakoz",
+        "ja": "ロブスター",
+        "zh": "龙虾"
+      },
+      "category": "morze",
+      "tags_pl": [
+        "homar",
+        "morze",
+        "szczypce",
+        "czułki",
+        "zwierzę morskie"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-13T21:13:44.458947",
+      "license": "MIT",
+      "file": "svg/morze/homar.svg",
+      "bytes": 3124,
+      "sha256": "95c462ffc3f5e39228baa731ed6dbbe4b5676b4eef25aa2c4db64695859a153b",
+      "page_url": "https://pastelki.club/en/image/homar",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/morze/homar.svg",
+      "site_svg_url": "https://pastelki.club/files/homar/homar-v1.svg",
+      "site_png_url": "https://pastelki.club/files/homar/homar-v1.png"
+    },
+    {
       "slug": "kalamarnica",
       "title": {
         "pl": "kałamarnica",
@@ -13499,6 +13708,89 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/gitara-basowa.svg",
       "site_svg_url": "https://pastelki.club/files/gitara-basowa/gitara-basowa-v1.svg",
       "site_png_url": "https://pastelki.club/files/gitara-basowa/gitara-basowa-v1.png"
+    },
+    {
+      "slug": "gwizdek",
+      "title": {
+        "pl": "gwizdek",
+        "en": "whistle",
+        "de": "Pfeife",
+        "fr": "sifflet",
+        "es": "silbato",
+        "it": "fischietto",
+        "pt": "apito",
+        "nl": "fluitje",
+        "uk": "свисток",
+        "cs": "píšťalka",
+        "sk": "píšťalka",
+        "sv": "visselpipa",
+        "ro": "fluier",
+        "hu": "síp",
+        "tr": "düdük",
+        "ja": "ふえ",
+        "zh": "哨子"
+      },
+      "category": "muzyka",
+      "tags_pl": [
+        "gwizdek",
+        "muzyka",
+        "dźwięk",
+        "instrument",
+        "zabawka"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 2,
+      "updated_at": "2026-12-13T21:15:35.898575",
+      "license": "MIT",
+      "file": "svg/muzyka/gwizdek.svg",
+      "bytes": 867,
+      "sha256": "fca2c66229e2a78a1b50088794bbc50151f3d743a61de4f41e52bd4a82868c9d",
+      "page_url": "https://pastelki.club/en/image/gwizdek",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/gwizdek.svg",
+      "site_svg_url": "https://pastelki.club/files/gwizdek/gwizdek-v2.svg",
+      "site_png_url": "https://pastelki.club/files/gwizdek/gwizdek-v2.png"
+    },
+    {
+      "slug": "harfa",
+      "title": {
+        "pl": "harfa",
+        "en": "harp",
+        "de": "Harfe",
+        "fr": "harpe",
+        "es": "arpa",
+        "it": "arpa",
+        "pt": "harpa",
+        "nl": "harp",
+        "uk": "арфа",
+        "cs": "harfa",
+        "sk": "harfa",
+        "sv": "harpa",
+        "ro": "harpă",
+        "hu": "hárfa",
+        "tr": "arp",
+        "ja": "ハープ",
+        "zh": "竖琴"
+      },
+      "category": "muzyka",
+      "tags_pl": [
+        "harfa",
+        "instrument",
+        "muzyka",
+        "struny"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-13T21:13:42.883048",
+      "license": "MIT",
+      "file": "svg/muzyka/harfa.svg",
+      "bytes": 713,
+      "sha256": "8ad7b4f9459708897dce527a5e27a55b625b3cab79d478478cd509218966e787",
+      "page_url": "https://pastelki.club/en/image/harfa",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/harfa.svg",
+      "site_svg_url": "https://pastelki.club/files/harfa/harfa-v1.svg",
+      "site_png_url": "https://pastelki.club/files/harfa/harfa-v1.png"
     },
     {
       "slug": "harmonijka-ustna",
@@ -18856,6 +19148,48 @@
       "site_png_url": "https://pastelki.club/files/balon-na-gorace-powietrze/balon-na-gorace-powietrze-v1.png"
     },
     {
+      "slug": "betoniarka",
+      "title": {
+        "pl": "betoniarka",
+        "en": "cement mixer",
+        "de": "Betonmischer",
+        "fr": "camion toupie",
+        "es": "hormigonera",
+        "it": "betoniera",
+        "pt": "betoneira",
+        "nl": "betonwagen",
+        "uk": "бетономішалка",
+        "cs": "míchačka",
+        "sk": "domiešavač",
+        "sv": "betongbil",
+        "ro": "betonieră",
+        "hu": "betonkeverő",
+        "tr": "beton mikseri",
+        "ja": "ミキサー車",
+        "zh": "水泥搅拌车"
+      },
+      "category": "pojazdy",
+      "tags_pl": [
+        "betoniarka",
+        "ciężarówka",
+        "pojazd",
+        "budowa",
+        "bęben"
+      ],
+      "color": "orange",
+      "color_hex": "#F28C38",
+      "version": 1,
+      "updated_at": "2026-12-13T21:13:54.643457",
+      "license": "MIT",
+      "file": "svg/pojazdy/betoniarka.svg",
+      "bytes": 1780,
+      "sha256": "ef04989b497c022f88c6c26973695474190d03e418f7e211eb15d0036408749c",
+      "page_url": "https://pastelki.club/en/image/betoniarka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/betoniarka.svg",
+      "site_svg_url": "https://pastelki.club/files/betoniarka/betoniarka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/betoniarka/betoniarka-v1.png"
+    },
+    {
       "slug": "bicycle",
       "title": {
         "pl": "rower",
@@ -19343,6 +19677,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/maly-woz-z-dynia.svg",
       "site_svg_url": "https://pastelki.club/files/maly-woz-z-dynia/maly-woz-z-dynia-v1.svg",
       "site_png_url": "https://pastelki.club/files/maly-woz-z-dynia/maly-woz-z-dynia-v1.png"
+    },
+    {
+      "slug": "motocykl",
+      "title": {
+        "pl": "motocykl",
+        "en": "motorcycle",
+        "de": "Motorrad",
+        "fr": "moto",
+        "es": "moto",
+        "it": "moto",
+        "pt": "moto",
+        "nl": "motor",
+        "uk": "мотоцикл",
+        "cs": "motorka",
+        "sk": "motorka",
+        "sv": "motorcykel",
+        "ro": "motocicletă",
+        "hu": "motor",
+        "tr": "motosiklet",
+        "ja": "バイク",
+        "zh": "摩托车"
+      },
+      "category": "pojazdy",
+      "tags_pl": [
+        "motocykl",
+        "motor",
+        "pojazd",
+        "koła",
+        "czerwony"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-13T21:13:50.212866",
+      "license": "MIT",
+      "file": "svg/pojazdy/motocykl.svg",
+      "bytes": 1176,
+      "sha256": "e3003a1ebd34215adf46a2b2a6f402dde24c760bbf277a2782962cbb31581601",
+      "page_url": "https://pastelki.club/en/image/motocykl",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/motocykl.svg",
+      "site_svg_url": "https://pastelki.club/files/motocykl/motocykl-v1.svg",
+      "site_png_url": "https://pastelki.club/files/motocykl/motocykl-v1.png"
     },
     {
       "slug": "parowoz",
@@ -20147,6 +20523,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/banki-mydlane.svg",
       "site_svg_url": "https://pastelki.club/files/banki-mydlane/banki-mydlane-v3.svg",
       "site_png_url": "https://pastelki.club/files/banki-mydlane/banki-mydlane-v3.png"
+    },
+    {
+      "slug": "deskorolka",
+      "title": {
+        "pl": "deskorolka",
+        "en": "skateboard",
+        "de": "Skateboard",
+        "fr": "skateboard",
+        "es": "monopatín",
+        "it": "skateboard",
+        "pt": "skate",
+        "nl": "skateboard",
+        "uk": "скейтборд",
+        "cs": "skateboard",
+        "sk": "skateboard",
+        "sv": "skateboard",
+        "ro": "skateboard",
+        "hu": "gördeszka",
+        "tr": "kaykay",
+        "ja": "スケートボード",
+        "zh": "滑板"
+      },
+      "category": "sport",
+      "tags_pl": [
+        "deskorolka",
+        "sport",
+        "kółka",
+        "jazda",
+        "zabawa"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-13T21:13:48.725908",
+      "license": "MIT",
+      "file": "svg/sport/deskorolka.svg",
+      "bytes": 1031,
+      "sha256": "9a085fe8931416fd69f15712912e4a0f8f5afbd30310dcfa63c19f946e47ded6",
+      "page_url": "https://pastelki.club/en/image/deskorolka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/deskorolka.svg",
+      "site_svg_url": "https://pastelki.club/files/deskorolka/deskorolka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/deskorolka/deskorolka-v1.png"
     },
     {
       "slug": "dmuchane-kolko-do-plywania",
