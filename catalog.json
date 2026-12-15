@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 740,
+  "count": 749,
   "categories": [
     {
       "id": "zwierzeta",
@@ -97,7 +97,7 @@
         "ja": "どうぶつのかお",
         "zh": "动物脸蛋"
       },
-      "count": 36
+      "count": 37
     },
     {
       "id": "jedzenie",
@@ -166,7 +166,7 @@
         "ja": "おうち・まち",
         "zh": "房屋与场所"
       },
-      "count": 35
+      "count": 36
     },
     {
       "id": "pojazdy",
@@ -189,7 +189,7 @@
         "ja": "のりもの",
         "zh": "交通工具"
       },
-      "count": 34
+      "count": 35
     },
     {
       "id": "ubrania",
@@ -281,7 +281,7 @@
         "ja": "うみのいきもの",
         "zh": "海洋动物"
       },
-      "count": 30
+      "count": 32
     },
     {
       "id": "owady",
@@ -327,7 +327,7 @@
         "ja": "きょうりゅう",
         "zh": "恐龙"
       },
-      "count": 19
+      "count": 20
     },
     {
       "id": "kosmos",
@@ -350,7 +350,7 @@
         "ja": "うちゅう",
         "zh": "太空"
       },
-      "count": 32
+      "count": 33
     },
     {
       "id": "muzyka",
@@ -442,7 +442,7 @@
         "ja": "スポーツとあそび",
         "zh": "运动与游戏"
       },
-      "count": 33
+      "count": 35
     }
   ],
   "palette": [
@@ -878,6 +878,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-misia.svg",
       "site_svg_url": "https://pastelki.club/files/buzka-misia/buzka-misia-v2.svg",
       "site_png_url": "https://pastelki.club/files/buzka-misia/buzka-misia-v2.png"
+    },
+    {
+      "slug": "buzka-myszki",
+      "title": {
+        "pl": "buźka myszki",
+        "en": "mouse face",
+        "de": "Mäusegesicht",
+        "fr": "tête de souris",
+        "es": "carita de ratón",
+        "it": "musetto di topolino",
+        "pt": "carinha de ratinho",
+        "nl": "muizenkopje",
+        "uk": "мордочка мишки",
+        "cs": "hlavička myšky",
+        "sk": "hlavička myšky",
+        "sv": "musansikte",
+        "ro": "fețișoară de șoricel",
+        "hu": "egérpofi",
+        "tr": "fare yüzü",
+        "ja": "ねずみさんのかお",
+        "zh": "小老鼠的脸"
+      },
+      "category": "buzki",
+      "tags_pl": [
+        "mysz",
+        "myszka",
+        "buźka",
+        "zwierzątko",
+        "uszy",
+        "wąsy"
+      ],
+      "color": "grey",
+      "color_hex": "#A3A7AE",
+      "version": 1,
+      "updated_at": "2026-12-14T15:14:42.318623",
+      "license": "MIT",
+      "file": "svg/buzki/buzka-myszki.svg",
+      "bytes": 1421,
+      "sha256": "9a0f2edc0487f9e6c3b6387df1a9db49dea8fc93e5f53ce83fd7dfd816d5607f",
+      "page_url": "https://pastelki.club/en/image/buzka-myszki",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-myszki.svg",
+      "site_svg_url": "https://pastelki.club/files/buzka-myszki/buzka-myszki-v1.svg",
+      "site_png_url": "https://pastelki.club/files/buzka-myszki/buzka-myszki-v1.png"
     },
     {
       "slug": "buzka-owieczki",
@@ -2448,6 +2491,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dinozaury/parazaurolof.svg",
       "site_svg_url": "https://pastelki.club/files/parazaurolof/parazaurolof-v2.svg",
       "site_png_url": "https://pastelki.club/files/parazaurolof/parazaurolof-v2.png"
+    },
+    {
+      "slug": "plezjozaur",
+      "title": {
+        "pl": "plezjozaur",
+        "en": "plesiosaur",
+        "de": "Plesiosaurier",
+        "fr": "plésiosaure",
+        "es": "plesiosaurio",
+        "it": "plesiosauro",
+        "pt": "plesiossauro",
+        "nl": "plesiosaurus",
+        "uk": "плезіозавр",
+        "cs": "plesiosaurus",
+        "sk": "plesiosaurus",
+        "sv": "plesiosaurie",
+        "ro": "pleziozaur",
+        "hu": "pleziosaurus",
+        "tr": "pleziyozor",
+        "ja": "プレシオサウルス",
+        "zh": "蛇颈龙"
+      },
+      "category": "dinozaury",
+      "tags_pl": [
+        "plezjozaur",
+        "dinozaur",
+        "długa szyja",
+        "płetwy",
+        "turkusowy"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-14T15:14:23.601924",
+      "license": "MIT",
+      "file": "svg/dinozaury/plezjozaur.svg",
+      "bytes": 1562,
+      "sha256": "5f4745682e1f3666073ae5e776863d728d459def0579e2aa096e6fc8946f6a3d",
+      "page_url": "https://pastelki.club/en/image/plezjozaur",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dinozaury/plezjozaur.svg",
+      "site_svg_url": "https://pastelki.club/files/plezjozaur/plezjozaur-v1.svg",
+      "site_png_url": "https://pastelki.club/files/plezjozaur/plezjozaur-v1.png"
     },
     {
       "slug": "slad-dinozaura",
@@ -5976,6 +6061,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/studnia.svg",
       "site_svg_url": "https://pastelki.club/files/studnia/studnia-v1.svg",
       "site_png_url": "https://pastelki.club/files/studnia/studnia-v1.png"
+    },
+    {
+      "slug": "szklarnia",
+      "title": {
+        "pl": "szklarnia",
+        "en": "greenhouse",
+        "de": "Gewächshaus",
+        "fr": "serre",
+        "es": "invernadero",
+        "it": "serra",
+        "pt": "estufa",
+        "nl": "kas",
+        "uk": "теплиця",
+        "cs": "skleník",
+        "sk": "skleník",
+        "sv": "växthus",
+        "ro": "seră",
+        "hu": "üvegház",
+        "tr": "sera",
+        "ja": "おんしつ",
+        "zh": "温室"
+      },
+      "category": "domki",
+      "tags_pl": [
+        "szklarnia",
+        "ogród",
+        "rośliny",
+        "doniczki",
+        "domek"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-14T15:14:41.192772",
+      "license": "MIT",
+      "file": "svg/domki/szklarnia.svg",
+      "bytes": 1146,
+      "sha256": "851f46f9930b658ab57d425141630104f3bd6c28f9688282dec3a58d1f470d9a",
+      "page_url": "https://pastelki.club/en/image/szklarnia",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/szklarnia.svg",
+      "site_svg_url": "https://pastelki.club/files/szklarnia/szklarnia-v1.svg",
+      "site_png_url": "https://pastelki.club/files/szklarnia/szklarnia-v1.png"
     },
     {
       "slug": "trojkatny-namiot-cyrkowy",
@@ -10170,6 +10297,47 @@
       "site_png_url": "https://pastelki.club/files/sloneczko-kosmiczne-z-promykami/sloneczko-kosmiczne-z-promykami-v1.png"
     },
     {
+      "slug": "stacja-kosmiczna",
+      "title": {
+        "pl": "stacja kosmiczna",
+        "en": "space station",
+        "de": "Raumstation",
+        "fr": "station spatiale",
+        "es": "estación espacial",
+        "it": "stazione spaziale",
+        "pt": "estação espacial",
+        "nl": "ruimtestation",
+        "uk": "космічна станція",
+        "cs": "vesmírná stanice",
+        "sk": "vesmírna stanica",
+        "sv": "rymdstation",
+        "ro": "stație spațială",
+        "hu": "űrállomás",
+        "tr": "uzay istasyonu",
+        "ja": "うちゅうステーション",
+        "zh": "空间站"
+      },
+      "category": "kosmos",
+      "tags_pl": [
+        "stacja kosmiczna",
+        "kosmos",
+        "panele słoneczne",
+        "okienko"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-14T15:14:27.274382",
+      "license": "MIT",
+      "file": "svg/kosmos/stacja-kosmiczna.svg",
+      "bytes": 1132,
+      "sha256": "936cc626000be856db61462fbc78f993a45ba2427701fbba6a6ad1832bac9b69",
+      "page_url": "https://pastelki.club/en/image/stacja-kosmiczna",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/kosmos/stacja-kosmiczna.svg",
+      "site_svg_url": "https://pastelki.club/files/stacja-kosmiczna/stacja-kosmiczna-v1.svg",
+      "site_png_url": "https://pastelki.club/files/stacja-kosmiczna/stacja-kosmiczna-v1.png"
+    },
+    {
       "slug": "statek-kosmiczny",
       "title": {
         "pl": "statek kosmiczny",
@@ -12609,6 +12777,48 @@
       "site_png_url": "https://pastelki.club/files/narwal/narwal-v3.png"
     },
     {
+      "slug": "orka",
+      "title": {
+        "pl": "orka",
+        "en": "orca",
+        "de": "Orca",
+        "fr": "orque",
+        "es": "orca",
+        "it": "orca",
+        "pt": "orca",
+        "nl": "orka",
+        "uk": "косатка",
+        "cs": "kosatka",
+        "sk": "kosatka",
+        "sv": "späckhuggare",
+        "ro": "orcă",
+        "hu": "kardszárnyú delfin",
+        "tr": "katil balina",
+        "ja": "シャチ",
+        "zh": "虎鲸"
+      },
+      "category": "morze",
+      "tags_pl": [
+        "orka",
+        "morze",
+        "ocean",
+        "zwierzę morskie",
+        "płetwy"
+      ],
+      "color": "black",
+      "color_hex": "#3A3A44",
+      "version": 1,
+      "updated_at": "2026-12-14T15:14:45.468762",
+      "license": "MIT",
+      "file": "svg/morze/orka.svg",
+      "bytes": 2030,
+      "sha256": "abfe2dd1bffab7d549cd24a339c69c61319900b55290c9ab36c606e46e05f6d9",
+      "page_url": "https://pastelki.club/en/image/orka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/morze/orka.svg",
+      "site_svg_url": "https://pastelki.club/files/orka/orka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/orka/orka-v1.png"
+    },
+    {
       "slug": "osmiornica-w-kapieli",
       "title": {
         "pl": "ośmiornica w kąpieli",
@@ -12862,6 +13072,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/morze/rekin-wielorybi.svg",
       "site_svg_url": "https://pastelki.club/files/rekin-wielorybi/rekin-wielorybi-v2.svg",
       "site_png_url": "https://pastelki.club/files/rekin-wielorybi/rekin-wielorybi-v2.png"
+    },
+    {
+      "slug": "rozdymka",
+      "title": {
+        "pl": "rozdymka",
+        "en": "pufferfish",
+        "de": "Kugelfisch",
+        "fr": "poisson-globe",
+        "es": "pez globo",
+        "it": "pesce palla",
+        "pt": "peixe-balão",
+        "nl": "kogelvis",
+        "uk": "риба-їжак",
+        "cs": "čtverzubec",
+        "sk": "štvorzubec",
+        "sv": "blåsfisk",
+        "ro": "pește-balon",
+        "hu": "gömbhal",
+        "tr": "balon balığı",
+        "ja": "ふぐ",
+        "zh": "河豚"
+      },
+      "category": "morze",
+      "tags_pl": [
+        "rozdymka",
+        "ryba",
+        "morze",
+        "kolce",
+        "zwierzę"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-14T15:14:31.274998",
+      "license": "MIT",
+      "file": "svg/morze/rozdymka.svg",
+      "bytes": 1913,
+      "sha256": "c925e2a080a01416db851a2b14e672c2f2667f42bf220f9e3f85f08b5d2397f9",
+      "page_url": "https://pastelki.club/en/image/rozdymka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/morze/rozdymka.svg",
+      "site_svg_url": "https://pastelki.club/files/rozdymka/rozdymka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/rozdymka/rozdymka-v1.png"
     },
     {
       "slug": "rozgwiazda",
@@ -20054,6 +20306,48 @@
       "site_png_url": "https://pastelki.club/files/tramwaj/tramwaj-v1.png"
     },
     {
+      "slug": "walec-drogowy",
+      "title": {
+        "pl": "walec drogowy",
+        "en": "road roller",
+        "de": "Straßenwalze",
+        "fr": "rouleau compresseur",
+        "es": "apisonadora",
+        "it": "rullo compressore",
+        "pt": "rolo compressor",
+        "nl": "wals",
+        "uk": "дорожній каток",
+        "cs": "silniční válec",
+        "sk": "cestný valec",
+        "sv": "vägvält",
+        "ro": "rulou compresor",
+        "hu": "úthenger",
+        "tr": "yol silindiri",
+        "ja": "ロードローラー",
+        "zh": "压路机"
+      },
+      "category": "pojazdy",
+      "tags_pl": [
+        "walec",
+        "pojazd",
+        "budowa",
+        "droga",
+        "maszyna"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-14T15:14:39.817807",
+      "license": "MIT",
+      "file": "svg/pojazdy/walec-drogowy.svg",
+      "bytes": 1140,
+      "sha256": "f6e29612f56a9fc4e219d777b84484e9d3ca26c95772bfd6cdb732849a59e726",
+      "page_url": "https://pastelki.club/en/image/walec-drogowy",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/walec-drogowy.svg",
+      "site_svg_url": "https://pastelki.club/files/walec-drogowy/walec-drogowy-v1.svg",
+      "site_png_url": "https://pastelki.club/files/walec-drogowy/walec-drogowy-v1.png"
+    },
+    {
       "slug": "woz-kempingowy",
       "title": {
         "pl": "wóz kempingowy",
@@ -21120,6 +21414,48 @@
       "site_png_url": "https://pastelki.club/files/maska-do-plywania/maska-do-plywania-v1.png"
     },
     {
+      "slug": "medal",
+      "title": {
+        "pl": "medal",
+        "en": "medal",
+        "de": "Medaille",
+        "fr": "médaille",
+        "es": "medalla",
+        "it": "medaglia",
+        "pt": "medalha",
+        "nl": "medaille",
+        "uk": "медаль",
+        "cs": "medaile",
+        "sk": "medaila",
+        "sv": "medalj",
+        "ro": "medalie",
+        "hu": "érem",
+        "tr": "madalya",
+        "ja": "メダル",
+        "zh": "奖牌"
+      },
+      "category": "sport",
+      "tags_pl": [
+        "medal",
+        "gwiazdka",
+        "wstążka",
+        "sport",
+        "nagroda"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-14T15:14:37.757924",
+      "license": "MIT",
+      "file": "svg/sport/medal.svg",
+      "bytes": 791,
+      "sha256": "b400c2862c627aedcf747946a65a438d90c80aedeacf824f06f158fc0f103516",
+      "page_url": "https://pastelki.club/en/image/medal",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/medal.svg",
+      "site_svg_url": "https://pastelki.club/files/medal/medal-v1.svg",
+      "site_png_url": "https://pastelki.club/files/medal/medal-v1.png"
+    },
+    {
       "slug": "narty",
       "title": {
         "pl": "narty",
@@ -21160,6 +21496,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/narty.svg",
       "site_svg_url": "https://pastelki.club/files/narty/narty-v1.svg",
       "site_png_url": "https://pastelki.club/files/narty/narty-v1.png"
+    },
+    {
+      "slug": "paletka-z-pileczka",
+      "title": {
+        "pl": "paletka z piłeczką",
+        "en": "paddle and ball",
+        "de": "Tischtennisschläger mit Ball",
+        "fr": "raquette et balle",
+        "es": "pala y pelota",
+        "it": "racchetta e pallina",
+        "pt": "raquete e bolinha",
+        "nl": "batje met balletje",
+        "uk": "ракетка з м'ячиком",
+        "cs": "pálka s míčkem",
+        "sk": "raketa s loptičkou",
+        "sv": "pingisracket och boll",
+        "ro": "paletă cu minge",
+        "hu": "ütő és labda",
+        "tr": "raket ve top",
+        "ja": "ラケットとボール",
+        "zh": "球拍和小球"
+      },
+      "category": "sport",
+      "tags_pl": [
+        "paletka",
+        "piłeczka",
+        "ping-pong",
+        "sport",
+        "gra"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-14T15:14:43.890497",
+      "license": "MIT",
+      "file": "svg/sport/paletka-z-pileczka.svg",
+      "bytes": 740,
+      "sha256": "47d30021f98caa12604682e2c00770af7ef7270f8ded5b8c0fe27df1f050d6b2",
+      "page_url": "https://pastelki.club/en/image/paletka-z-pileczka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/paletka-z-pileczka.svg",
+      "site_svg_url": "https://pastelki.club/files/paletka-z-pileczka/paletka-z-pileczka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/paletka-z-pileczka/paletka-z-pileczka-v1.png"
     },
     {
       "slug": "piaskownica",

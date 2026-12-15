@@ -6,19 +6,19 @@
 |---|---|--:|
 | [Animals](zwierzeta.md) | Zwierzęta | 98 |
 | [Baby animals](maluchy.md) | Zwierzęce maluchy | 36 |
-| [Animal faces](buzki.md) | Zwierzęce buźki | 36 |
+| [Animal faces](buzki.md) | Zwierzęce buźki | 37 |
 | [Food](jedzenie.md) | Jedzenie | 53 |
 | [Nature & weather](natura.md) | Natura i pogoda | 64 |
-| [Houses & places](domki.md) | Domki i miejsca | 35 |
-| [Vehicles](pojazdy.md) | Pojazdy | 34 |
+| [Houses & places](domki.md) | Domki i miejsca | 36 |
+| [Vehicles](pojazdy.md) | Pojazdy | 35 |
 | [Clothes](ubrania.md) | Ubranka | 43 |
 | [At home](dom.md) | W domu | 51 |
 | [Toys](zabawki.md) | Zabawki | 40 |
-| [Sea creatures](morze.md) | Morskie stworzenia | 30 |
+| [Sea creatures](morze.md) | Morskie stworzenia | 32 |
 | [Bugs & insects](owady.md) | Owady i robaczki | 44 |
-| [Dinosaurs](dinozaury.md) | Dinozaury | 19 |
-| [Space](kosmos.md) | Kosmos | 32 |
+| [Dinosaurs](dinozaury.md) | Dinozaury | 20 |
+| [Space](kosmos.md) | Kosmos | 33 |
 | [Music](muzyka.md) | Muzyka | 33 |
 | [Faces & feelings](emocje.md) | Buzie i emocje | 15 |
 | [Celebrations](swieta.md) | Święta i przyjęcia | 44 |
-| [Sports & play](sport.md) | Sport i ruch | 33 |
+| [Sports & play](sport.md) | Sport i ruch | 35 |
