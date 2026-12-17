@@ -142,9 +142,9 @@ python3 scripts/sync.py --check   # only report differences
 
 <!-- gallery:start -->
 
-**759 pictures in 18 categories.** Click a category for every picture with its name and download links.
+**769 pictures in 18 categories.** Click a category for every picture with its name and download links.
 
-**[Animals](gallery/zwierzeta.md)** · Zwierzęta · 98
+**[Animals](gallery/zwierzeta.md)** · Zwierzęta · 100
 
 <img src="svg/zwierzeta/alpaka.svg" width="64" alt="Alpaca"> <img src="svg/zwierzeta/bazancica-w-gniezdzie.svg" width="64" alt="Pheasant hen on her nest"> <img src="svg/zwierzeta/bazant.svg" width="64" alt="Pheasant"> <img src="svg/zwierzeta/bear.svg" width="64" alt="Bear"> <img src="svg/zwierzeta/bee.svg" width="64" alt="Bee"> <img src="svg/zwierzeta/bird.svg" width="64" alt="Little bird"> <img src="svg/zwierzeta/bobr.svg" width="64" alt="Beaver"> <img src="svg/zwierzeta/bocian.svg" width="64" alt="Stork">
 
@@ -160,7 +160,7 @@ python3 scripts/sync.py --check   # only report differences
 
 <img src="svg/jedzenie/ananas.svg" width="64" alt="Pineapple"> <img src="svg/jedzenie/ananas-w-okularach.svg" width="64" alt="Pineapple with sunglasses"> <img src="svg/jedzenie/apple.svg" width="64" alt="Apple"> <img src="svg/jedzenie/banana.svg" width="64" alt="Banana"> <img src="svg/jedzenie/blueberries.svg" width="64" alt="Blueberries"> <img src="svg/jedzenie/bone.svg" width="64" alt="Bone"> <img src="svg/jedzenie/bread.svg" width="64" alt="Bread"> <img src="svg/jedzenie/brokul.svg" width="64" alt="Broccoli">
 
-**[Nature & weather](gallery/natura.md)** · Natura i pogoda · 64
+**[Nature & weather](gallery/natura.md)** · Natura i pogoda · 65
 
 <img src="svg/natura/acorn.svg" width="64" alt="Acorn"> <img src="svg/natura/cebulka-tulipana.svg" width="64" alt="Tulip bulb"> <img src="svg/natura/cloud.svg" width="64" alt="Cloud"> <img src="svg/natura/dmuchawiec.svg" width="64" alt="Dandelion clock"> <img src="svg/natura/flower.svg" width="64" alt="Flower"> <img src="svg/natura/gajno-wiewiorki.svg" width="64" alt="Squirrel's drey"> <img src="svg/natura/galazka-jarzebiny.svg" width="64" alt="Rowan twig with berries"> <img src="svg/natura/iceberg.svg" width="64" alt="Iceberg">
 
@@ -168,7 +168,7 @@ python3 scripts/sync.py --check   # only report differences
 
 <img src="svg/domki/bacowka.svg" width="64" alt="Shepherd’s hut"> <img src="svg/domki/barn.svg" width="64" alt="Barn"> <img src="svg/domki/beehive.svg" width="64" alt="Beehive"> <img src="svg/domki/doghouse.svg" width="64" alt="Doghouse"> <img src="svg/domki/domek-dla-ptakow.svg" width="64" alt="Birdhouse"> <img src="svg/domki/domek-na-drzewie.svg" width="64" alt="Treehouse"> <img src="svg/domki/domek-z-kominem.svg" width="64" alt="Cottage with a chimney"> <img src="svg/domki/domek-z-soplami.svg" width="64" alt="House with icicles">
 
-**[Vehicles](gallery/pojazdy.md)** · Pojazdy · 36
+**[Vehicles](gallery/pojazdy.md)** · Pojazdy · 38
 
 <img src="svg/pojazdy/airplane.svg" width="64" alt="Airplane"> <img src="svg/pojazdy/autobus.svg" width="64" alt="Bus"> <img src="svg/pojazdy/balon-na-gorace-powietrze.svg" width="64" alt="Hot air balloon"> <img src="svg/pojazdy/betoniarka.svg" width="64" alt="Cement mixer"> <img src="svg/pojazdy/bicycle.svg" width="64" alt="Bicycle"> <img src="svg/pojazdy/boat.svg" width="64" alt="Boat"> <img src="svg/pojazdy/car.svg" width="64" alt="Car"> <img src="svg/pojazdy/czerwony-autobus-pietrowy.svg" width="64" alt="Double-decker bus">
 
@@ -176,11 +176,11 @@ python3 scripts/sync.py --check   # only report differences
 
 <img src="svg/ubrania/baca.svg" width="64" alt="Shepherd"> <img src="svg/ubrania/bluza-z-kapturem.svg" width="64" alt="Hoodie"> <img src="svg/ubrania/boot.svg" width="64" alt="Rain boot"> <img src="svg/ubrania/ciepla-czapka-dla-misia.svg" width="64" alt="Teddy bear's winter hat"> <img src="svg/ubrania/cieply-szalik-w-paski.svg" width="64" alt="Striped scarf"> <img src="svg/ubrania/czapka-z-daszkiem.svg" width="64" alt="Baseball cap"> <img src="svg/ubrania/czapka-z-daszkiem-do-tylu.svg" width="64" alt="Baseball cap"> <img src="svg/ubrania/czapka-z-pomponem.svg" width="64" alt="Bobble hat">
 
-**[At home](gallery/dom.md)** · W domu · 51
+**[At home](gallery/dom.md)** · W domu · 54
 
-<img src="svg/dom/bed.svg" width="64" alt="Bed"> <img src="svg/dom/book.svg" width="64" alt="Book"> <img src="svg/dom/chusteczka.svg" width="64" alt="Tissue"> <img src="svg/dom/clock.svg" width="64" alt="Clock"> <img src="svg/dom/crayon.svg" width="64" alt="Crayon"> <img src="svg/dom/cup.svg" width="64" alt="Cup"> <img src="svg/dom/druty-z-szalikiem.svg" width="64" alt="Knitting needles with a scarf"> <img src="svg/dom/grabie.svg" width="64" alt="Rake">
+<img src="svg/dom/bed.svg" width="64" alt="Bed"> <img src="svg/dom/book.svg" width="64" alt="Book"> <img src="svg/dom/chusteczka.svg" width="64" alt="Tissue"> <img src="svg/dom/chusteczka-w-pudelku.svg" width="64" alt="Tissue box"> <img src="svg/dom/clock.svg" width="64" alt="Clock"> <img src="svg/dom/crayon.svg" width="64" alt="Crayon"> <img src="svg/dom/cup.svg" width="64" alt="Cup"> <img src="svg/dom/druty-z-szalikiem.svg" width="64" alt="Knitting needles with a scarf">
 
-**[Toys](gallery/zabawki.md)** · Zabawki · 40
+**[Toys](gallery/zabawki.md)** · Zabawki · 41
 
 <img src="svg/zabawki/autko-wyscigowe.svg" width="64" alt="Toy race car"> <img src="svg/zabawki/baczek.svg" width="64" alt="Spinning top"> <img src="svg/zabawki/ball.svg" width="64" alt="Ball"> <img src="svg/zabawki/balloon.svg" width="64" alt="Balloon"> <img src="svg/zabawki/block.svg" width="64" alt="Toy block"> <img src="svg/zabawki/bucket.svg" width="64" alt="Bucket"> <img src="svg/zabawki/ciuchcia-z-klockami.svg" width="64" alt="Toy train with blocks"> <img src="svg/zabawki/drum.svg" width="64" alt="Drum">
 
@@ -204,9 +204,9 @@ python3 scripts/sync.py --check   # only report differences
 
 <img src="svg/muzyka/akordeon.svg" width="64" alt="Accordion"> <img src="svg/muzyka/beben-perkusyjny.svg" width="64" alt="Drum"> <img src="svg/muzyka/beben-z-wesolym-slonikiem.svg" width="64" alt="Drum with an elephant"> <img src="svg/muzyka/bebenek-marszowy.svg" width="64" alt="Drum"> <img src="svg/muzyka/bebenek-tamburyn.svg" width="64" alt="Tambourine"> <img src="svg/muzyka/bebenek-z-kokarda.svg" width="64" alt="Drum with a bow"> <img src="svg/muzyka/bebenek-z-paleczkami.svg" width="64" alt="Drum with sticks"> <img src="svg/muzyka/cymbalki.svg" width="64" alt="Xylophone">
 
-**[Faces & feelings](gallery/emocje.md)** · Buzie i emocje · 15
+**[Faces & feelings](gallery/emocje.md)** · Buzie i emocje · 16
 
-<img src="svg/emocje/buzia-ze-lza-ze-szczescia.svg" width="64" alt="Happy tears face"> <img src="svg/emocje/emotikon-zdziwiona-gwiazdka.svg" width="64" alt="Surprised star"> <img src="svg/emocje/smutna-buzia.svg" width="64" alt="Sad face"> <img src="svg/emocje/smutna-buzia-z-lezka.svg" width="64" alt="Sad face with a tear"> <img src="svg/emocje/smutna-chmurka.svg" width="64" alt="Sad cloud"> <img src="svg/emocje/smutny-deszczowy-obloczek.svg" width="64" alt="Sad little rain cloud"> <img src="svg/emocje/spiaca-buzia.svg" width="64" alt="Sleepy face"> <img src="svg/emocje/usmiechnieta-buzia.svg" width="64" alt="Smiley face">
+<img src="svg/emocje/banka.svg" width="64" alt="Soap bubble"> <img src="svg/emocje/buzia-ze-lza-ze-szczescia.svg" width="64" alt="Happy tears face"> <img src="svg/emocje/emotikon-zdziwiona-gwiazdka.svg" width="64" alt="Surprised star"> <img src="svg/emocje/smutna-buzia.svg" width="64" alt="Sad face"> <img src="svg/emocje/smutna-buzia-z-lezka.svg" width="64" alt="Sad face with a tear"> <img src="svg/emocje/smutna-chmurka.svg" width="64" alt="Sad cloud"> <img src="svg/emocje/smutny-deszczowy-obloczek.svg" width="64" alt="Sad little rain cloud"> <img src="svg/emocje/spiaca-buzia.svg" width="64" alt="Sleepy face">
 
 **[Celebrations](gallery/swieta.md)** · Święta i przyjęcia · 44
 

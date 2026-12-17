@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 759,
+  "count": 769,
   "categories": [
     {
       "id": "zwierzeta",
@@ -51,7 +51,7 @@
         "ja": "どうぶつ",
         "zh": "动物"
       },
-      "count": 98
+      "count": 100
     },
     {
       "id": "maluchy",
@@ -143,7 +143,7 @@
         "ja": "しぜん・てんき",
         "zh": "自然与天气"
       },
-      "count": 64
+      "count": 65
     },
     {
       "id": "domki",
@@ -189,7 +189,7 @@
         "ja": "のりもの",
         "zh": "交通工具"
       },
-      "count": 36
+      "count": 38
     },
     {
       "id": "ubrania",
@@ -235,7 +235,7 @@
         "ja": "おうちのなか",
         "zh": "家里"
       },
-      "count": 51
+      "count": 54
     },
     {
       "id": "zabawki",
@@ -258,7 +258,7 @@
         "ja": "おもちゃ",
         "zh": "玩具"
       },
-      "count": 40
+      "count": 41
     },
     {
       "id": "morze",
@@ -396,7 +396,7 @@
         "ja": "かおときもち",
         "zh": "表情与情绪"
       },
-      "count": 15
+      "count": 16
     },
     {
       "id": "swieta",
@@ -3029,6 +3029,48 @@
       "site_png_url": "https://pastelki.club/files/chusteczka/chusteczka-v1.png"
     },
     {
+      "slug": "chusteczka-w-pudelku",
+      "title": {
+        "pl": "chusteczka w pudełku",
+        "en": "tissue box",
+        "de": "Taschentuchbox",
+        "fr": "boîte de mouchoirs",
+        "es": "caja de pañuelos",
+        "it": "scatola di fazzoletti",
+        "pt": "caixa de lenços",
+        "nl": "tissuedoos",
+        "uk": "коробка серветок",
+        "cs": "krabička kapesníků",
+        "sk": "škatuľka vreckoviek",
+        "sv": "näsduksask",
+        "ro": "cutie cu șervețele",
+        "hu": "zsebkendős doboz",
+        "tr": "mendil kutusu",
+        "ja": "ティッシュばこ",
+        "zh": "纸巾盒"
+      },
+      "category": "dom",
+      "tags_pl": [
+        "chusteczki",
+        "pudełko",
+        "łazienka",
+        "katar",
+        "dom"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 2,
+      "updated_at": "2026-12-16T08:57:58.305784",
+      "license": "MIT",
+      "file": "svg/dom/chusteczka-w-pudelku.svg",
+      "bytes": 1258,
+      "sha256": "4a497b4fa7566e474a0acf4790ee594a710b22444830755122bcd8bc87c8e001",
+      "page_url": "https://pastelki.club/en/image/chusteczka-w-pudelku",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/chusteczka-w-pudelku.svg",
+      "site_svg_url": "https://pastelki.club/files/chusteczka-w-pudelku/chusteczka-w-pudelku-v2.svg",
+      "site_png_url": "https://pastelki.club/files/chusteczka-w-pudelku/chusteczka-w-pudelku-v2.png"
+    },
+    {
       "slug": "clock",
       "title": {
         "pl": "zegar",
@@ -3636,6 +3678,49 @@
       "site_png_url": "https://pastelki.club/files/kropla-miodu-na-lyzeczce/kropla-miodu-na-lyzeczce-v1.png"
     },
     {
+      "slug": "krzeselko-dla-dziecka",
+      "title": {
+        "pl": "krzesełko dla dziecka",
+        "en": "high chair",
+        "de": "Hochstuhl",
+        "fr": "chaise haute",
+        "es": "trona",
+        "it": "seggiolone",
+        "pt": "cadeira de bebé",
+        "nl": "kinderstoel",
+        "uk": "стільчик для годування",
+        "cs": "dětská židlička",
+        "sk": "detská stolička",
+        "sv": "barnstol",
+        "ro": "scaun înalt pentru copii",
+        "hu": "etetőszék",
+        "tr": "mama sandalyesi",
+        "ja": "ベビーチェア",
+        "zh": "儿童高脚椅"
+      },
+      "category": "dom",
+      "tags_pl": [
+        "krzesełko",
+        "dla dziecka",
+        "drewniane",
+        "meble",
+        "tacka",
+        "w domu"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-16T08:54:32.756071",
+      "license": "MIT",
+      "file": "svg/dom/krzeselko-dla-dziecka.svg",
+      "bytes": 1192,
+      "sha256": "8f45ecc47960e8dbd43f42996302bdb160244f019d9b61f2ab9836209aa10755",
+      "page_url": "https://pastelki.club/en/image/krzeselko-dla-dziecka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/krzeselko-dla-dziecka.svg",
+      "site_svg_url": "https://pastelki.club/files/krzeselko-dla-dziecka/krzeselko-dla-dziecka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/krzeselko-dla-dziecka/krzeselko-dla-dziecka-v1.png"
+    },
+    {
       "slug": "krzeslo",
       "title": {
         "pl": "krzesło",
@@ -3964,6 +4049,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/miseczka-z-woda.svg",
       "site_svg_url": "https://pastelki.club/files/miseczka-z-woda/miseczka-z-woda-v1.svg",
       "site_png_url": "https://pastelki.club/files/miseczka-z-woda/miseczka-z-woda-v1.png"
+    },
+    {
+      "slug": "mydelniczka-z-bankami",
+      "title": {
+        "pl": "mydelniczka z bańkami",
+        "en": "soap dish with bubbles",
+        "de": "Seifenschale mit Seifenblasen",
+        "fr": "porte-savon avec des bulles",
+        "es": "jabonera con burbujas",
+        "it": "portasapone con le bolle",
+        "pt": "saboneteira com bolhas",
+        "nl": "zeepbakje met bellen",
+        "uk": "мильниця з бульбашками",
+        "cs": "mýdlenka s bublinkami",
+        "sk": "mydelnička s bublinkami",
+        "sv": "tvålkopp med bubblor",
+        "ro": "săpunieră cu baloane de săpun",
+        "hu": "szappantartó buborékokkal",
+        "tr": "köpüklü sabunluk",
+        "ja": "せっけんおきとあわ",
+        "zh": "肥皂盒和泡泡"
+      },
+      "category": "dom",
+      "tags_pl": [
+        "mydelniczka",
+        "mydło",
+        "bańki",
+        "łazienka",
+        "mycie"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 2,
+      "updated_at": "2026-12-16T08:58:02.476496",
+      "license": "MIT",
+      "file": "svg/dom/mydelniczka-z-bankami.svg",
+      "bytes": 1397,
+      "sha256": "cb324d7c38f433c0435ee88f43a8c8e769a11596d1aac9aeb19acc9a03e8c8aa",
+      "page_url": "https://pastelki.club/en/image/mydelniczka-z-bankami",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/mydelniczka-z-bankami.svg",
+      "site_svg_url": "https://pastelki.club/files/mydelniczka-z-bankami/mydelniczka-z-bankami-v2.svg",
+      "site_png_url": "https://pastelki.club/files/mydelniczka-z-bankami/mydelniczka-z-bankami-v2.png"
     },
     {
       "slug": "nocnik",
@@ -6568,6 +6695,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/zegar-z-kukulka.svg",
       "site_svg_url": "https://pastelki.club/files/zegar-z-kukulka/zegar-z-kukulka-v1.svg",
       "site_png_url": "https://pastelki.club/files/zegar-z-kukulka/zegar-z-kukulka-v1.png"
+    },
+    {
+      "slug": "banka",
+      "title": {
+        "pl": "bańka",
+        "en": "soap bubble",
+        "de": "Seifenblase",
+        "fr": "bulle de savon",
+        "es": "pompa de jabón",
+        "it": "bolla di sapone",
+        "pt": "bolha de sabão",
+        "nl": "zeepbel",
+        "uk": "мильна бульбашка",
+        "cs": "mýdlová bublina",
+        "sk": "mydlová bublina",
+        "sv": "såpbubbla",
+        "ro": "balon de săpun",
+        "hu": "szappanbuborék",
+        "tr": "sabun köpüğü",
+        "ja": "シャボン玉",
+        "zh": "肥皂泡"
+      },
+      "category": "emocje",
+      "tags_pl": [
+        "bańka",
+        "mydło",
+        "kąpiel",
+        "zabawa",
+        "okrągła"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-16T08:54:55.594003",
+      "license": "MIT",
+      "file": "svg/emocje/banka.svg",
+      "bytes": 496,
+      "sha256": "14f5505af4179a823302ee1135551f1ebf00c22137007cd87246f2250e3c42b6",
+      "page_url": "https://pastelki.club/en/image/banka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/emocje/banka.svg",
+      "site_svg_url": "https://pastelki.club/files/banka/banka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/banka/banka-v1.png"
     },
     {
       "slug": "buzia-ze-lza-ze-szczescia",
@@ -16083,6 +16252,49 @@
       "site_png_url": "https://pastelki.club/files/krokus/krokus-v1.png"
     },
     {
+      "slug": "krokus-w-doniczce",
+      "title": {
+        "pl": "krokus w doniczce",
+        "en": "crocus in a pot",
+        "de": "Krokus im Topf",
+        "fr": "crocus en pot",
+        "es": "azafrán en una maceta",
+        "it": "croco in vaso",
+        "pt": "açafrão em vaso",
+        "nl": "krokus in een pot",
+        "uk": "крокус у горщику",
+        "cs": "krokus v květináči",
+        "sk": "krokus v kvetináči",
+        "sv": "krokus i kruka",
+        "ro": "brândușă în ghiveci",
+        "hu": "krókusz cserépben",
+        "tr": "safran çiçeği saksıda",
+        "ja": "植木鉢のクロッカス",
+        "zh": "花盆里的番红花"
+      },
+      "category": "natura",
+      "tags_pl": [
+        "krokus",
+        "kwiatek",
+        "doniczka",
+        "wiosna",
+        "fioletowy",
+        "roślina"
+      ],
+      "color": "purple",
+      "color_hex": "#9B6BC9",
+      "version": 1,
+      "updated_at": "2026-12-16T08:54:57.780808",
+      "license": "MIT",
+      "file": "svg/natura/krokus-w-doniczce.svg",
+      "bytes": 1039,
+      "sha256": "e35b321b6c1ffbf4404484e87453a4e51973a3c38282255fe5561a38e17cdd79",
+      "page_url": "https://pastelki.club/en/image/krokus-w-doniczce",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/natura/krokus-w-doniczce.svg",
+      "site_svg_url": "https://pastelki.club/files/krokus-w-doniczce/krokus-w-doniczce-v1.svg",
+      "site_png_url": "https://pastelki.club/files/krokus-w-doniczce/krokus-w-doniczce-v1.png"
+    },
+    {
       "slug": "kropla-nektaru",
       "title": {
         "pl": "kwiatek z kroplą nektaru",
@@ -20521,6 +20733,49 @@
       "site_png_url": "https://pastelki.club/files/statek-parowy/statek-parowy-v1.png"
     },
     {
+      "slug": "statek-wycieczkowy",
+      "title": {
+        "pl": "statek wycieczkowy",
+        "en": "cruise ship",
+        "de": "Kreuzfahrtschiff",
+        "fr": "bateau de croisière",
+        "es": "crucero",
+        "it": "nave da crociera",
+        "pt": "navio de cruzeiro",
+        "nl": "cruiseschip",
+        "uk": "круїзний лайнер",
+        "cs": "výletní loď",
+        "sk": "výletná loď",
+        "sv": "kryssningsfartyg",
+        "ro": "vas de croazieră",
+        "hu": "tengerjáró hajó",
+        "tr": "yolcu gemisi",
+        "ja": "客船",
+        "zh": "游轮"
+      },
+      "category": "pojazdy",
+      "tags_pl": [
+        "statek",
+        "wycieczkowy",
+        "morze",
+        "fale",
+        "komin",
+        "okrągłe okienka"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2026-12-16T08:54:30.555735",
+      "license": "MIT",
+      "file": "svg/pojazdy/statek-wycieczkowy.svg",
+      "bytes": 1023,
+      "sha256": "9a59aee3698282c26adab92fa941ee18954aed0a855c472b15a0fcc26a6640b3",
+      "page_url": "https://pastelki.club/en/image/statek-wycieczkowy",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/statek-wycieczkowy.svg",
+      "site_svg_url": "https://pastelki.club/files/statek-wycieczkowy/statek-wycieczkowy-v1.svg",
+      "site_png_url": "https://pastelki.club/files/statek-wycieczkowy/statek-wycieczkowy-v1.png"
+    },
+    {
       "slug": "szczeniak-w-lodce",
       "title": {
         "pl": "szczeniak w łódce",
@@ -21023,6 +21278,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/zolta-ciezarowka.svg",
       "site_svg_url": "https://pastelki.club/files/zolta-ciezarowka/zolta-ciezarowka-v1.svg",
       "site_png_url": "https://pastelki.club/files/zolta-ciezarowka/zolta-ciezarowka-v1.png"
+    },
+    {
+      "slug": "zolta-ciezarowka-z-klodami",
+      "title": {
+        "pl": "żółta ciężarówka z kłodami",
+        "en": "truck with logs",
+        "de": "Lastwagen mit Baumstämmen",
+        "fr": "camion de bûches",
+        "es": "camión con troncos",
+        "it": "camion con tronchi",
+        "pt": "caminhão com toras",
+        "nl": "vrachtwagen met boomstammen",
+        "uk": "вантажівка з колодами",
+        "cs": "náklaďák s klacky",
+        "sk": "nákladiak s guľatinou",
+        "sv": "lastbil med stockar",
+        "ro": "camion cu bușteni",
+        "hu": "teherautó farönkökkel",
+        "tr": "kütüklü kamyon",
+        "ja": "丸太を運ぶトラック",
+        "zh": "运木头的卡车"
+      },
+      "category": "pojazdy",
+      "tags_pl": [
+        "ciężarówka",
+        "kłody",
+        "drewno",
+        "pojazd",
+        "pomarańczowa"
+      ],
+      "color": "orange",
+      "color_hex": "#F28C38",
+      "version": 1,
+      "updated_at": "2026-12-16T08:54:28.631001",
+      "license": "MIT",
+      "file": "svg/pojazdy/zolta-ciezarowka-z-klodami.svg",
+      "bytes": 1154,
+      "sha256": "4487649aef26007f239db6176202bcc63ba783ef727c962b64b44b72691a3248",
+      "page_url": "https://pastelki.club/en/image/zolta-ciezarowka-z-klodami",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/zolta-ciezarowka-z-klodami.svg",
+      "site_svg_url": "https://pastelki.club/files/zolta-ciezarowka-z-klodami/zolta-ciezarowka-z-klodami-v1.svg",
+      "site_png_url": "https://pastelki.club/files/zolta-ciezarowka-z-klodami/zolta-ciezarowka-z-klodami-v1.png"
     },
     {
       "slug": "zolta-koparko-ladowarka",
@@ -27935,6 +28232,48 @@
       "site_png_url": "https://pastelki.club/files/zolty-kubeczek-z-kaczuszka/zolty-kubeczek-z-kaczuszka-v1.png"
     },
     {
+      "slug": "zolw-zabawka",
+      "title": {
+        "pl": "żółw zabawka",
+        "en": "plush turtle",
+        "de": "Kuschelschildkröte",
+        "fr": "tortue en peluche",
+        "es": "tortuga de peluche",
+        "it": "tartaruga di peluche",
+        "pt": "tartaruga de peluche",
+        "nl": "knuffelschildpad",
+        "uk": "плюшева черепашка",
+        "cs": "plyšová želvička",
+        "sk": "plyšová korytnačka",
+        "sv": "gosedjurssköldpadda",
+        "ro": "țestoasă de pluș",
+        "hu": "plüssteknős",
+        "tr": "peluş kaplumbağa",
+        "ja": "かめのぬいぐるみ",
+        "zh": "毛绒小乌龟"
+      },
+      "category": "zabawki",
+      "tags_pl": [
+        "żółw",
+        "pluszak",
+        "maskotka",
+        "zabawka",
+        "łatki"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 2,
+      "updated_at": "2026-12-16T08:58:04.659615",
+      "license": "MIT",
+      "file": "svg/zabawki/zolw-zabawka.svg",
+      "bytes": 2805,
+      "sha256": "cc3adc7dee532f91980bede406b54034a146b2e250bd2ae812fbef230be518d8",
+      "page_url": "https://pastelki.club/en/image/zolw-zabawka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/zolw-zabawka.svg",
+      "site_svg_url": "https://pastelki.club/files/zolw-zabawka/zolw-zabawka-v2.svg",
+      "site_png_url": "https://pastelki.club/files/zolw-zabawka/zolw-zabawka-v2.png"
+    },
+    {
       "slug": "alpaka",
       "title": {
         "pl": "alpaka",
@@ -31580,6 +31919,90 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/wrobel.svg",
       "site_svg_url": "https://pastelki.club/files/wrobel/wrobel-v2.svg",
       "site_png_url": "https://pastelki.club/files/wrobel/wrobel-v2.png"
+    },
+    {
+      "slug": "wrobel-na-jednej-nozce",
+      "title": {
+        "pl": "wróbel na jednej nóżce",
+        "en": "sparrow standing on one leg",
+        "de": "sparrow standing on one leg",
+        "fr": "sparrow standing on one leg",
+        "es": "sparrow standing on one leg",
+        "it": "sparrow standing on one leg",
+        "pt": "sparrow standing on one leg",
+        "nl": "sparrow standing on one leg",
+        "uk": "sparrow standing on one leg",
+        "cs": "sparrow standing on one leg",
+        "sk": "sparrow standing on one leg",
+        "sv": "sparrow standing on one leg",
+        "ro": "sparrow standing on one leg",
+        "hu": "sparrow standing on one leg",
+        "tr": "sparrow standing on one leg",
+        "ja": "sparrow standing on one leg",
+        "zh": "sparrow standing on one leg"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "wróbel",
+        "ptak",
+        "zima",
+        "nóżka",
+        "ogród"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-16T21:57:30.146947",
+      "license": "MIT",
+      "file": "svg/zwierzeta/wrobel-na-jednej-nozce.svg",
+      "bytes": 2353,
+      "sha256": "af54b68981ff0d776f26de47a20b0fee343b111af97e0993605c498eab7c0817",
+      "page_url": "https://pastelki.club/en/image/wrobel-na-jednej-nozce",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/wrobel-na-jednej-nozce.svg",
+      "site_svg_url": "https://pastelki.club/files/wrobel-na-jednej-nozce/wrobel-na-jednej-nozce-v1.svg",
+      "site_png_url": "https://pastelki.club/files/wrobel-na-jednej-nozce/wrobel-na-jednej-nozce-v1.png"
+    },
+    {
+      "slug": "wrobel-puszy-piorka",
+      "title": {
+        "pl": "wróbel puszy piórka",
+        "en": "fluffed-up sparrow",
+        "de": "fluffed-up sparrow",
+        "fr": "fluffed-up sparrow",
+        "es": "fluffed-up sparrow",
+        "it": "fluffed-up sparrow",
+        "pt": "fluffed-up sparrow",
+        "nl": "fluffed-up sparrow",
+        "uk": "fluffed-up sparrow",
+        "cs": "fluffed-up sparrow",
+        "sk": "fluffed-up sparrow",
+        "sv": "fluffed-up sparrow",
+        "ro": "fluffed-up sparrow",
+        "hu": "fluffed-up sparrow",
+        "tr": "fluffed-up sparrow",
+        "ja": "fluffed-up sparrow",
+        "zh": "fluffed-up sparrow"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "wróbel",
+        "ptak",
+        "zima",
+        "piórka",
+        "ogród"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-16T21:57:32.482110",
+      "license": "MIT",
+      "file": "svg/zwierzeta/wrobel-puszy-piorka.svg",
+      "bytes": 2203,
+      "sha256": "8f795a9e1ef0d4021d548bccb9f25b767d92817d1b2c75f8fbc9da59054e190a",
+      "page_url": "https://pastelki.club/en/image/wrobel-puszy-piorka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/wrobel-puszy-piorka.svg",
+      "site_svg_url": "https://pastelki.club/files/wrobel-puszy-piorka/wrobel-puszy-piorka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/wrobel-puszy-piorka/wrobel-puszy-piorka-v1.png"
     },
     {
       "slug": "zaba-z-wielkimi-oczami-2",
