@@ -142,17 +142,17 @@ python3 scripts/sync.py --check   # only report differences
 
 <!-- gallery:start -->
 
-**769 pictures in 18 categories.** Click a category for every picture with its name and download links.
+**784 pictures in 18 categories.** Click a category for every picture with its name and download links.
 
-**[Animals](gallery/zwierzeta.md)** · Zwierzęta · 100
+**[Animals](gallery/zwierzeta.md)** · Zwierzęta · 106
 
 <img src="svg/zwierzeta/alpaka.svg" width="64" alt="Alpaca"> <img src="svg/zwierzeta/bazancica-w-gniezdzie.svg" width="64" alt="Pheasant hen on her nest"> <img src="svg/zwierzeta/bazant.svg" width="64" alt="Pheasant"> <img src="svg/zwierzeta/bear.svg" width="64" alt="Bear"> <img src="svg/zwierzeta/bee.svg" width="64" alt="Bee"> <img src="svg/zwierzeta/bird.svg" width="64" alt="Little bird"> <img src="svg/zwierzeta/bobr.svg" width="64" alt="Beaver"> <img src="svg/zwierzeta/bocian.svg" width="64" alt="Stork">
 
-**[Baby animals](gallery/maluchy.md)** · Zwierzęce maluchy · 36
+**[Baby animals](gallery/maluchy.md)** · Zwierzęce maluchy · 37
 
 <img src="svg/maluchy/chick.svg" width="64" alt="Chick"> <img src="svg/maluchy/chomik.svg" width="64" alt="Hamster"> <img src="svg/maluchy/cielatko.svg" width="64" alt="Little calf"> <img src="svg/maluchy/duckling.svg" width="64" alt="Duckling"> <img src="svg/maluchy/dzik.svg" width="64" alt="Baby wild boar"> <img src="svg/maluchy/foczka.svg" width="64" alt="Little seal"> <img src="svg/maluchy/foka-maluch.svg" width="64" alt="Baby seal"> <img src="svg/maluchy/golabek-w-gniezdzie.svg" width="64" alt="Little pigeon in a nest">
 
-**[Animal faces](gallery/buzki.md)** · Zwierzęce buźki · 38
+**[Animal faces](gallery/buzki.md)** · Zwierzęce buźki · 39
 
 <img src="svg/buzki/buzka-dinozaura.svg" width="64" alt="Dinosaur face"> <img src="svg/buzki/buzka-hipopotama.svg" width="64" alt="Hippo face"> <img src="svg/buzki/buzka-jeza.svg" width="64" alt="Hedgehog face"> <img src="svg/buzki/buzka-kaczki.svg" width="64" alt="Duck face"> <img src="svg/buzki/buzka-koali.svg" width="64" alt="Koala face"> <img src="svg/buzki/buzka-konia.svg" width="64" alt="Horse face"> <img src="svg/buzki/buzka-kota.svg" width="64" alt="Cat face"> <img src="svg/buzki/buzka-kozki.svg" width="64" alt="Goat face">
 
@@ -164,9 +164,9 @@ python3 scripts/sync.py --check   # only report differences
 
 <img src="svg/natura/acorn.svg" width="64" alt="Acorn"> <img src="svg/natura/cebulka-tulipana.svg" width="64" alt="Tulip bulb"> <img src="svg/natura/cloud.svg" width="64" alt="Cloud"> <img src="svg/natura/dmuchawiec.svg" width="64" alt="Dandelion clock"> <img src="svg/natura/flower.svg" width="64" alt="Flower"> <img src="svg/natura/gajno-wiewiorki.svg" width="64" alt="Squirrel's drey"> <img src="svg/natura/galazka-jarzebiny.svg" width="64" alt="Rowan twig with berries"> <img src="svg/natura/iceberg.svg" width="64" alt="Iceberg">
 
-**[Houses & places](gallery/domki.md)** · Domki i miejsca · 38
+**[Houses & places](gallery/domki.md)** · Domki i miejsca · 39
 
-<img src="svg/domki/bacowka.svg" width="64" alt="Shepherd’s hut"> <img src="svg/domki/barn.svg" width="64" alt="Barn"> <img src="svg/domki/beehive.svg" width="64" alt="Beehive"> <img src="svg/domki/doghouse.svg" width="64" alt="Doghouse"> <img src="svg/domki/domek-dla-ptakow.svg" width="64" alt="Birdhouse"> <img src="svg/domki/domek-na-drzewie.svg" width="64" alt="Treehouse"> <img src="svg/domki/domek-z-kominem.svg" width="64" alt="Cottage with a chimney"> <img src="svg/domki/domek-z-soplami.svg" width="64" alt="House with icicles">
+<img src="svg/domki/bacowka.svg" width="64" alt="Shepherd’s hut"> <img src="svg/domki/barn.svg" width="64" alt="Barn"> <img src="svg/domki/beehive.svg" width="64" alt="Beehive"> <img src="svg/domki/blok.svg" width="64" alt="Block of flats"> <img src="svg/domki/doghouse.svg" width="64" alt="Doghouse"> <img src="svg/domki/domek-dla-ptakow.svg" width="64" alt="Birdhouse"> <img src="svg/domki/domek-na-drzewie.svg" width="64" alt="Treehouse"> <img src="svg/domki/domek-z-kominem.svg" width="64" alt="Cottage with a chimney">
 
 **[Vehicles](gallery/pojazdy.md)** · Pojazdy · 38
 
@@ -184,7 +184,7 @@ python3 scripts/sync.py --check   # only report differences
 
 <img src="svg/zabawki/autko-wyscigowe.svg" width="64" alt="Toy race car"> <img src="svg/zabawki/baczek.svg" width="64" alt="Spinning top"> <img src="svg/zabawki/ball.svg" width="64" alt="Ball"> <img src="svg/zabawki/balloon.svg" width="64" alt="Balloon"> <img src="svg/zabawki/block.svg" width="64" alt="Toy block"> <img src="svg/zabawki/bucket.svg" width="64" alt="Bucket"> <img src="svg/zabawki/ciuchcia-z-klockami.svg" width="64" alt="Toy train with blocks"> <img src="svg/zabawki/drum.svg" width="64" alt="Drum">
 
-**[Sea creatures](gallery/morze.md)** · Morskie stworzenia · 34
+**[Sea creatures](gallery/morze.md)** · Morskie stworzenia · 36
 
 <img src="svg/morze/delfinek-skaczacy.svg" width="64" alt="Jumping dolphin"> <img src="svg/morze/fala.svg" width="64" alt="Wave"> <img src="svg/morze/homar.svg" width="64" alt="Lobster"> <img src="svg/morze/kalamarnica.svg" width="64" alt="Squid"> <img src="svg/morze/kalamarnica-w-okularach.svg" width="64" alt="Squid with glasses"> <img src="svg/morze/konik-morski.svg" width="64" alt="Seahorse"> <img src="svg/morze/koralowiec.svg" width="64" alt="Coral"> <img src="svg/morze/kotwica.svg" width="64" alt="Anchor">
 
@@ -200,9 +200,9 @@ python3 scripts/sync.py --check   # only report differences
 
 <img src="svg/kosmos/astronauta.svg" width="64" alt="Astronaut"> <img src="svg/kosmos/astronauta-mis.svg" width="64" alt="Astronaut teddy bear"> <img src="svg/kosmos/gwiazda-kosmiczna-z-usmiechem.svg" width="64" alt="Smiling star"> <img src="svg/kosmos/gwiazda-polarna.svg" width="64" alt="Bright star"> <img src="svg/kosmos/gwiazda-spadajaca.svg" width="64" alt="Shooting star"> <img src="svg/kosmos/gwiazda-w-koronie.svg" width="64" alt="Star with a crown"> <img src="svg/kosmos/gwiazdozbior-wielkiego-wozu.svg" width="64" alt="Big dipper"> <img src="svg/kosmos/helm-astronauty.svg" width="64" alt="Space helmet">
 
-**[Music](gallery/muzyka.md)** · Muzyka · 35
+**[Music](gallery/muzyka.md)** · Muzyka · 36
 
-<img src="svg/muzyka/akordeon.svg" width="64" alt="Accordion"> <img src="svg/muzyka/beben-perkusyjny.svg" width="64" alt="Drum"> <img src="svg/muzyka/beben-z-wesolym-slonikiem.svg" width="64" alt="Drum with an elephant"> <img src="svg/muzyka/bebenek-marszowy.svg" width="64" alt="Drum"> <img src="svg/muzyka/bebenek-tamburyn.svg" width="64" alt="Tambourine"> <img src="svg/muzyka/bebenek-z-kokarda.svg" width="64" alt="Drum with a bow"> <img src="svg/muzyka/bebenek-z-paleczkami.svg" width="64" alt="Drum with sticks"> <img src="svg/muzyka/cymbalki.svg" width="64" alt="Xylophone">
+<img src="svg/muzyka/akordeon.svg" width="64" alt="Accordion"> <img src="svg/muzyka/banjo.svg" width="64" alt="Banjo"> <img src="svg/muzyka/beben-perkusyjny.svg" width="64" alt="Drum"> <img src="svg/muzyka/beben-z-wesolym-slonikiem.svg" width="64" alt="Drum with an elephant"> <img src="svg/muzyka/bebenek-marszowy.svg" width="64" alt="Drum"> <img src="svg/muzyka/bebenek-tamburyn.svg" width="64" alt="Tambourine"> <img src="svg/muzyka/bebenek-z-kokarda.svg" width="64" alt="Drum with a bow"> <img src="svg/muzyka/bebenek-z-paleczkami.svg" width="64" alt="Drum with sticks">
 
 **[Faces & feelings](gallery/emocje.md)** · Buzie i emocje · 16
 
@@ -212,8 +212,8 @@ python3 scripts/sync.py --check   # only report differences
 
 <img src="svg/swieta/adwentowy-lampion.svg" width="64" alt="Advent lantern"> <img src="svg/swieta/aniolek.svg" width="64" alt="Little angel"> <img src="svg/swieta/balon-z-usmiechem.svg" width="64" alt="Smiling balloon"> <img src="svg/swieta/balony.svg" width="64" alt="Balloons"> <img src="svg/swieta/balwanek-z-miotla.svg" width="64" alt="Snowman with a broom"> <img src="svg/swieta/choinka.svg" width="64" alt="Christmas tree"> <img src="svg/swieta/choinkowa-bombka.svg" width="64" alt="Christmas bauble"> <img src="svg/swieta/ciastko-w-ksztalcie-gwiazdki.svg" width="64" alt="Star cookie">
 
-**[Sports & play](gallery/sport.md)** · Sport i ruch · 36
+**[Sports & play](gallery/sport.md)** · Sport i ruch · 39
 
-<img src="svg/sport/balwan-na-lyzwach.svg" width="64" alt="Snowman ice skating"> <img src="svg/sport/banki-mydlane.svg" width="64" alt="Soap bubbles"> <img src="svg/sport/deskorolka.svg" width="64" alt="Skateboard"> <img src="svg/sport/dmuchane-kolko-do-plywania.svg" width="64" alt="Swim ring"> <img src="svg/sport/duza-czerwona-pilka.svg" width="64" alt="Big red ball"> <img src="svg/sport/dzwonek-rowerowy.svg" width="64" alt="Bicycle bell"> <img src="svg/sport/hulajnoga.svg" width="64" alt="Scooter"> <img src="svg/sport/hulajnoga-dla-misia.svg" width="64" alt="Teddy bear on a scooter">
+<img src="svg/sport/balwan-na-lyzwach.svg" width="64" alt="Snowman ice skating"> <img src="svg/sport/banki-mydlane.svg" width="64" alt="Soap bubbles"> <img src="svg/sport/deskorolka.svg" width="64" alt="Skateboard"> <img src="svg/sport/dmuchane-kolko-do-plywania.svg" width="64" alt="Swim ring"> <img src="svg/sport/duza-czerwona-pilka.svg" width="64" alt="Big red ball"> <img src="svg/sport/dzwonek-rowerowy.svg" width="64" alt="Bicycle bell"> <img src="svg/sport/hula-hop.svg" width="64" alt="Hula hoop"> <img src="svg/sport/hulajnoga.svg" width="64" alt="Scooter">
 
 <!-- gallery:end -->
