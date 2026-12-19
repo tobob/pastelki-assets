@@ -6,11 +6,11 @@
 |---|---|--:|
 | [Animals](zwierzeta.md) | Zwierzęta | 106 |
 | [Baby animals](maluchy.md) | Zwierzęce maluchy | 37 |
-| [Animal faces](buzki.md) | Zwierzęce buźki | 39 |
+| [Animal faces](buzki.md) | Zwierzęce buźki | 41 |
 | [Food](jedzenie.md) | Jedzenie | 53 |
 | [Nature & weather](natura.md) | Natura i pogoda | 65 |
-| [Houses & places](domki.md) | Domki i miejsca | 39 |
-| [Vehicles](pojazdy.md) | Pojazdy | 38 |
+| [Houses & places](domki.md) | Domki i miejsca | 41 |
+| [Vehicles](pojazdy.md) | Pojazdy | 40 |
 | [Clothes](ubrania.md) | Ubranka | 43 |
 | [At home](dom.md) | W domu | 54 |
 | [Toys](zabawki.md) | Zabawki | 41 |
@@ -18,7 +18,7 @@
 | [Bugs & insects](owady.md) | Owady i robaczki | 44 |
 | [Dinosaurs](dinozaury.md) | Dinozaury | 20 |
 | [Space](kosmos.md) | Kosmos | 34 |
-| [Music](muzyka.md) | Muzyka | 36 |
+| [Music](muzyka.md) | Muzyka | 38 |
 | [Faces & feelings](emocje.md) | Buzie i emocje | 16 |
 | [Celebrations](swieta.md) | Święta i przyjęcia | 44 |
-| [Sports & play](sport.md) | Sport i ruch | 39 |
+| [Sports & play](sport.md) | Sport i ruch | 40 |

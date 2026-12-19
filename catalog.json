@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 784,
+  "count": 793,
   "categories": [
     {
       "id": "zwierzeta",
@@ -97,7 +97,7 @@
         "ja": "どうぶつのかお",
         "zh": "动物脸蛋"
       },
-      "count": 39
+      "count": 41
     },
     {
       "id": "jedzenie",
@@ -166,7 +166,7 @@
         "ja": "おうち・まち",
         "zh": "房屋与场所"
       },
-      "count": 39
+      "count": 41
     },
     {
       "id": "pojazdy",
@@ -189,7 +189,7 @@
         "ja": "のりもの",
         "zh": "交通工具"
       },
-      "count": 38
+      "count": 40
     },
     {
       "id": "ubrania",
@@ -373,7 +373,7 @@
         "ja": "おんがく",
         "zh": "音乐"
       },
-      "count": 36
+      "count": 38
     },
     {
       "id": "emocje",
@@ -442,7 +442,7 @@
         "ja": "スポーツとあそび",
         "zh": "运动与游戏"
       },
-      "count": 39
+      "count": 40
     }
   ],
   "palette": [
@@ -879,6 +879,47 @@
       "site_png_url": "https://pastelki.club/files/buzka-krolika/buzka-krolika-v2.png"
     },
     {
+      "slug": "buzka-leniwca",
+      "title": {
+        "pl": "buźka leniwca",
+        "en": "sloth face",
+        "de": "Faultiergesicht",
+        "fr": "tête de paresseux",
+        "es": "carita de perezoso",
+        "it": "musetto di bradipo",
+        "pt": "carinha de preguiça",
+        "nl": "luiaardkopje",
+        "uk": "мордочка лінивця",
+        "cs": "hlava lenochoda",
+        "sk": "hlava leňochoda",
+        "sv": "sengångaransikte",
+        "ro": "față de leneș",
+        "hu": "lajhárarc",
+        "tr": "tembel hayvan yüzü",
+        "ja": "ナマケモノのかお",
+        "zh": "树懒的脸"
+      },
+      "category": "buzki",
+      "tags_pl": [
+        "leniwiec",
+        "buźka",
+        "zwierzęta",
+        "las tropikalny"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-18T07:50:16.873705",
+      "license": "MIT",
+      "file": "svg/buzki/buzka-leniwca.svg",
+      "bytes": 1569,
+      "sha256": "c99a79adec4932c7eb06979fb0e026435bbb0c69fad129a8fd7b45a317c116e9",
+      "page_url": "https://pastelki.club/en/image/buzka-leniwca",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-leniwca.svg",
+      "site_svg_url": "https://pastelki.club/files/buzka-leniwca/buzka-leniwca-v1.svg",
+      "site_png_url": "https://pastelki.club/files/buzka-leniwca/buzka-leniwca-v1.png"
+    },
+    {
       "slug": "buzka-misia",
       "title": {
         "pl": "buźka misia",
@@ -963,6 +1004,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-myszki.svg",
       "site_svg_url": "https://pastelki.club/files/buzka-myszki/buzka-myszki-v1.svg",
       "site_png_url": "https://pastelki.club/files/buzka-myszki/buzka-myszki-v1.png"
+    },
+    {
+      "slug": "buzka-osiolka",
+      "title": {
+        "pl": "buźka osiołka",
+        "en": "donkey face",
+        "de": "Eselgesicht",
+        "fr": "tête d'âne",
+        "es": "carita de burro",
+        "it": "musetto di asinello",
+        "pt": "carinha de burro",
+        "nl": "ezelsgezichtje",
+        "uk": "мордочка віслючка",
+        "cs": "hlava oslíka",
+        "sk": "hlava somárika",
+        "sv": "åsneansikte",
+        "ro": "chip de măgăruș",
+        "hu": "csacsi pofija",
+        "tr": "eşek yüzü",
+        "ja": "ロバさんのかお",
+        "zh": "小毛驴的脸"
+      },
+      "category": "buzki",
+      "tags_pl": [
+        "osiołek",
+        "osioł",
+        "buźka",
+        "zwierzę",
+        "gospodarstwo",
+        "uszy"
+      ],
+      "color": "grey",
+      "color_hex": "#A3A7AE",
+      "version": 1,
+      "updated_at": "2026-12-18T07:50:18.996090",
+      "license": "MIT",
+      "file": "svg/buzki/buzka-osiolka.svg",
+      "bytes": 1684,
+      "sha256": "bf1ac6358ff546973a0bab0d1b67947f96da4cd0cfd3de7b9f59af3e68e474d8",
+      "page_url": "https://pastelki.club/en/image/buzka-osiolka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-osiolka.svg",
+      "site_svg_url": "https://pastelki.club/files/buzka-osiolka/buzka-osiolka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/buzka-osiolka/buzka-osiolka-v1.png"
     },
     {
       "slug": "buzka-owieczki",
@@ -6358,6 +6442,48 @@
       "site_png_url": "https://pastelki.club/files/skrzynka-z-klockami/skrzynka-z-klockami-v1.png"
     },
     {
+      "slug": "stragan",
+      "title": {
+        "pl": "stragan",
+        "en": "market stall",
+        "de": "Marktstand",
+        "fr": "étal de marché",
+        "es": "puesto de mercado",
+        "it": "bancarella",
+        "pt": "banca de feira",
+        "nl": "marktkraam",
+        "uk": "ятка",
+        "cs": "stánek",
+        "sk": "stánok",
+        "sv": "marknadsstånd",
+        "ro": "tarabă",
+        "hu": "piaci stand",
+        "tr": "pazar tezgâhı",
+        "ja": "やたい",
+        "zh": "水果摊"
+      },
+      "category": "domki",
+      "tags_pl": [
+        "stragan",
+        "targ",
+        "owoce",
+        "daszek w paski",
+        "sklepik"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-18T07:50:23.336935",
+      "license": "MIT",
+      "file": "svg/domki/stragan.svg",
+      "bytes": 1820,
+      "sha256": "fab08b966ba94e755fa6bb8b3ea679d9d76157c8895a77bd53d2043338d3409c",
+      "page_url": "https://pastelki.club/en/image/stragan",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/stragan.svg",
+      "site_svg_url": "https://pastelki.club/files/stragan/stragan-v1.svg",
+      "site_png_url": "https://pastelki.club/files/stragan/stragan-v1.png"
+    },
+    {
       "slug": "studnia",
       "title": {
         "pl": "studnia",
@@ -6441,6 +6567,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/szklarnia.svg",
       "site_svg_url": "https://pastelki.club/files/szklarnia/szklarnia-v1.svg",
       "site_png_url": "https://pastelki.club/files/szklarnia/szklarnia-v1.png"
+    },
+    {
+      "slug": "szkola",
+      "title": {
+        "pl": "szkoła",
+        "en": "school",
+        "de": "Schule",
+        "fr": "école",
+        "es": "escuela",
+        "it": "scuola",
+        "pt": "escola",
+        "nl": "school",
+        "uk": "школа",
+        "cs": "škola",
+        "sk": "škola",
+        "sv": "skola",
+        "ro": "școală",
+        "hu": "iskola",
+        "tr": "okul",
+        "ja": "がっこう",
+        "zh": "学校"
+      },
+      "category": "domki",
+      "tags_pl": [
+        "szkoła",
+        "budynek",
+        "dzwonek",
+        "wieżyczka",
+        "miejsca"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-18T07:50:22.067208",
+      "license": "MIT",
+      "file": "svg/domki/szkola.svg",
+      "bytes": 1673,
+      "sha256": "6993f87d02be65b1b0d83e7489fdf7707d46ef34efb19d14be2adb5cc089da47",
+      "page_url": "https://pastelki.club/en/image/szkola",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/szkola.svg",
+      "site_svg_url": "https://pastelki.club/files/szkola/szkola-v1.svg",
+      "site_png_url": "https://pastelki.club/files/szkola/szkola-v1.png"
     },
     {
       "slug": "trojkatny-namiot-cyrkowy",
@@ -14635,6 +14803,47 @@
       "site_png_url": "https://pastelki.club/files/gitara-basowa/gitara-basowa-v1.png"
     },
     {
+      "slug": "gramofon",
+      "title": {
+        "pl": "gramofon",
+        "en": "gramophone",
+        "de": "Grammophon",
+        "fr": "gramophone",
+        "es": "gramófono",
+        "it": "grammofono",
+        "pt": "gramofone",
+        "nl": "grammofoon",
+        "uk": "грамофон",
+        "cs": "gramofon",
+        "sk": "gramofón",
+        "sv": "grammofon",
+        "ro": "gramofon",
+        "hu": "gramofon",
+        "tr": "gramofon",
+        "ja": "ちくおんき",
+        "zh": "留声机"
+      },
+      "category": "muzyka",
+      "tags_pl": [
+        "gramofon",
+        "muzyka",
+        "płyta",
+        "tuba"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-18T07:50:20.190400",
+      "license": "MIT",
+      "file": "svg/muzyka/gramofon.svg",
+      "bytes": 1303,
+      "sha256": "e805c6a2ad0660c65de20e95590f8c57710ffb668456c49e1ed138ff4b7c74b7",
+      "page_url": "https://pastelki.club/en/image/gramofon",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/gramofon.svg",
+      "site_svg_url": "https://pastelki.club/files/gramofon/gramofon-v1.svg",
+      "site_png_url": "https://pastelki.club/files/gramofon/gramofon-v1.png"
+    },
+    {
       "slug": "gwizdek",
       "title": {
         "pl": "gwizdek",
@@ -14758,6 +14967,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/harmonijka-ustna.svg",
       "site_svg_url": "https://pastelki.club/files/harmonijka-ustna/harmonijka-ustna-v1.svg",
       "site_png_url": "https://pastelki.club/files/harmonijka-ustna/harmonijka-ustna-v1.png"
+    },
+    {
+      "slug": "katarynka",
+      "title": {
+        "pl": "katarynka",
+        "en": "barrel organ",
+        "de": "Drehorgel",
+        "fr": "orgue de Barbarie",
+        "es": "organillo",
+        "it": "organetto di Barberia",
+        "pt": "realejo",
+        "nl": "draaiorgel",
+        "uk": "катеринка",
+        "cs": "flašinet",
+        "sk": "flašinet",
+        "sv": "positiv",
+        "ro": "flașnetă",
+        "hu": "verklis",
+        "tr": "positif org",
+        "ja": "手回しオルガン",
+        "zh": "手摇风琴"
+      },
+      "category": "muzyka",
+      "tags_pl": [
+        "katarynka",
+        "muzyka",
+        "szafa grająca uliczna",
+        "korba",
+        "koła",
+        "instrument"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 2,
+      "updated_at": "2026-12-18T07:52:19.051403",
+      "license": "MIT",
+      "file": "svg/muzyka/katarynka.svg",
+      "bytes": 1159,
+      "sha256": "28f875db1b0466830ed6cf7770b112b5c17dfa62326f39d7da306212970182aa",
+      "page_url": "https://pastelki.club/en/image/katarynka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/katarynka.svg",
+      "site_svg_url": "https://pastelki.club/files/katarynka/katarynka-v2.svg",
+      "site_png_url": "https://pastelki.club/files/katarynka/katarynka-v2.png"
     },
     {
       "slug": "marakasy",
@@ -20604,6 +20856,48 @@
       "site_png_url": "https://pastelki.club/files/karetka/karetka-v1.png"
     },
     {
+      "slug": "kolejka-linowa",
+      "title": {
+        "pl": "kolejka linowa",
+        "en": "cable car",
+        "de": "Seilbahn",
+        "fr": "téléphérique",
+        "es": "teleférico",
+        "it": "funivia",
+        "pt": "teleférico",
+        "nl": "kabelbaan",
+        "uk": "канатна дорога",
+        "cs": "lanovka",
+        "sk": "lanovka",
+        "sv": "linbana",
+        "ro": "telecabină",
+        "hu": "kabinos felvonó",
+        "tr": "teleferik",
+        "ja": "ロープウェイ",
+        "zh": "缆车"
+      },
+      "category": "pojazdy",
+      "tags_pl": [
+        "kolejka linowa",
+        "wagonik",
+        "góry",
+        "pojazd",
+        "lina"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-18T07:50:33.448555",
+      "license": "MIT",
+      "file": "svg/pojazdy/kolejka-linowa.svg",
+      "bytes": 1072,
+      "sha256": "5280c109e8866e9ccc845a844451fb857703321bffdc3d5ed565619c8888a73f",
+      "page_url": "https://pastelki.club/en/image/kolejka-linowa",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/kolejka-linowa.svg",
+      "site_svg_url": "https://pastelki.club/files/kolejka-linowa/kolejka-linowa-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kolejka-linowa/kolejka-linowa-v1.png"
+    },
+    {
       "slug": "koparka",
       "title": {
         "pl": "koparka",
@@ -20856,6 +21150,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/parowoz.svg",
       "site_svg_url": "https://pastelki.club/files/parowoz/parowoz-v1.svg",
       "site_png_url": "https://pastelki.club/files/parowoz/parowoz-v1.png"
+    },
+    {
+      "slug": "plug-sniezny",
+      "title": {
+        "pl": "pług śnieżny",
+        "en": "snowplough",
+        "de": "Schneepflug",
+        "fr": "chasse-neige",
+        "es": "quitanieves",
+        "it": "spazzaneve",
+        "pt": "limpa-neve",
+        "nl": "sneeuwschuiver",
+        "uk": "снігоприбиральна машина",
+        "cs": "sněžný pluh",
+        "sk": "snežný pluh",
+        "sv": "plogbil",
+        "ro": "plug de zăpadă",
+        "hu": "hókotró",
+        "tr": "kar küreme aracı",
+        "ja": "じょせつしゃ",
+        "zh": "扫雪车"
+      },
+      "category": "pojazdy",
+      "tags_pl": [
+        "pług śnieżny",
+        "ciężarówka",
+        "śnieg",
+        "zima",
+        "pojazd"
+      ],
+      "color": "orange",
+      "color_hex": "#F28C38",
+      "version": 1,
+      "updated_at": "2026-12-18T07:50:31.841608",
+      "license": "MIT",
+      "file": "svg/pojazdy/plug-sniezny.svg",
+      "bytes": 1346,
+      "sha256": "2f4866ef1e9ab34e508a0424cb5867324fb36cc50978a8cba6a2a8b7aeffa073",
+      "page_url": "https://pastelki.club/en/image/plug-sniezny",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/plug-sniezny.svg",
+      "site_svg_url": "https://pastelki.club/files/plug-sniezny/plug-sniezny-v1.svg",
+      "site_png_url": "https://pastelki.club/files/plug-sniezny/plug-sniezny-v1.png"
     },
     {
       "slug": "rakieta",
@@ -21744,6 +22080,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/banki-mydlane.svg",
       "site_svg_url": "https://pastelki.club/files/banki-mydlane/banki-mydlane-v3.svg",
       "site_png_url": "https://pastelki.club/files/banki-mydlane/banki-mydlane-v3.png"
+    },
+    {
+      "slug": "bramka-pilkarska",
+      "title": {
+        "pl": "bramka piłkarska",
+        "en": "football goal",
+        "de": "Fußballtor",
+        "fr": "but de football",
+        "es": "portería de fútbol",
+        "it": "porta da calcio",
+        "pt": "baliza de futebol",
+        "nl": "voetbaldoel",
+        "uk": "футбольні ворота",
+        "cs": "fotbalová branka",
+        "sk": "futbalová bránka",
+        "sv": "fotbollsmål",
+        "ro": "poartă de fotbal",
+        "hu": "focikapu",
+        "tr": "futbol kalesi",
+        "ja": "サッカーゴール",
+        "zh": "足球门"
+      },
+      "category": "sport",
+      "tags_pl": [
+        "bramka",
+        "piłka",
+        "piłka nożna",
+        "sport",
+        "siatka"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2026-12-18T07:50:30.006746",
+      "license": "MIT",
+      "file": "svg/sport/bramka-pilkarska.svg",
+      "bytes": 1437,
+      "sha256": "ee4b4208d3a1ac42715845eb31503188a3b1182e540e3fc14db3f50ade20555c",
+      "page_url": "https://pastelki.club/en/image/bramka-pilkarska",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/bramka-pilkarska.svg",
+      "site_svg_url": "https://pastelki.club/files/bramka-pilkarska/bramka-pilkarska-v1.svg",
+      "site_png_url": "https://pastelki.club/files/bramka-pilkarska/bramka-pilkarska-v1.png"
     },
     {
       "slug": "deskorolka",
