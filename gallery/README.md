@@ -7,17 +7,17 @@
 | [Animals](zwierzeta.md) | Zwierzęta | 109 |
 | [Baby animals](maluchy.md) | Zwierzęce maluchy | 40 |
 | [Animal faces](buzki.md) | Zwierzęce buźki | 41 |
-| [Food](jedzenie.md) | Jedzenie | 53 |
+| [Food](jedzenie.md) | Jedzenie | 56 |
 | [Nature & weather](natura.md) | Natura i pogoda | 67 |
 | [Houses & places](domki.md) | Domki i miejsca | 43 |
 | [Vehicles](pojazdy.md) | Pojazdy | 40 |
-| [Clothes](ubrania.md) | Ubranka | 43 |
-| [At home](dom.md) | W domu | 54 |
+| [Clothes](ubrania.md) | Ubranka | 46 |
+| [At home](dom.md) | W domu | 62 |
 | [Toys](zabawki.md) | Zabawki | 42 |
 | [Sea creatures](morze.md) | Morskie stworzenia | 37 |
 | [Bugs & insects](owady.md) | Owady i robaczki | 44 |
 | [Dinosaurs](dinozaury.md) | Dinozaury | 20 |
-| [Space](kosmos.md) | Kosmos | 35 |
+| [Space](kosmos.md) | Kosmos | 36 |
 | [Music](muzyka.md) | Muzyka | 38 |
 | [Faces & feelings](emocje.md) | Buzie i emocje | 16 |
 | [Celebrations](swieta.md) | Święta i przyjęcia | 44 |
