@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 978,
+  "count": 994,
   "categories": [
     {
       "id": "zwierzeta",
@@ -74,7 +74,7 @@
         "ja": "どうぶつの赤ちゃん",
         "zh": "动物宝宝"
       },
-      "count": 49
+      "count": 51
     },
     {
       "id": "buzki",
@@ -97,7 +97,7 @@
         "ja": "どうぶつのかお",
         "zh": "动物脸蛋"
       },
-      "count": 52
+      "count": 54
     },
     {
       "id": "jedzenie",
@@ -166,7 +166,7 @@
         "ja": "おうち・まち",
         "zh": "房屋与场所"
       },
-      "count": 52
+      "count": 54
     },
     {
       "id": "pojazdy",
@@ -189,7 +189,7 @@
         "ja": "のりもの",
         "zh": "交通工具"
       },
-      "count": 48
+      "count": 50
     },
     {
       "id": "ubrania",
@@ -212,7 +212,7 @@
         "ja": "ようふく",
         "zh": "衣服"
       },
-      "count": 51
+      "count": 53
     },
     {
       "id": "dom",
@@ -258,7 +258,7 @@
         "ja": "おもちゃ",
         "zh": "玩具"
       },
-      "count": 47
+      "count": 48
     },
     {
       "id": "morze",
@@ -281,7 +281,7 @@
         "ja": "うみのいきもの",
         "zh": "海洋动物"
       },
-      "count": 47
+      "count": 48
     },
     {
       "id": "owady",
@@ -304,7 +304,7 @@
         "ja": "むし",
         "zh": "昆虫与小虫"
       },
-      "count": 46
+      "count": 47
     },
     {
       "id": "dinozaury",
@@ -373,7 +373,7 @@
         "ja": "おんがく",
         "zh": "音乐"
       },
-      "count": 47
+      "count": 48
     },
     {
       "id": "emocje",
@@ -419,7 +419,7 @@
         "ja": "おいわい",
         "zh": "节日与庆祝"
       },
-      "count": 52
+      "count": 53
     },
     {
       "id": "sport",
@@ -442,7 +442,7 @@
         "ja": "スポーツとあそび",
         "zh": "运动与游戏"
       },
-      "count": 52
+      "count": 53
     }
   ],
   "palette": [
@@ -492,6 +492,48 @@
     }
   ],
   "items": [
+    {
+      "slug": "buzka-borsuka",
+      "title": {
+        "pl": "buźka borsuka",
+        "en": "badger face",
+        "de": "Dachsgesicht",
+        "fr": "tête de blaireau",
+        "es": "carita de tejón",
+        "it": "musetto di tasso",
+        "pt": "carinha de texugo",
+        "nl": "dassenkopje",
+        "uk": "мордочка борсука",
+        "cs": "hlava jezevce",
+        "sk": "hlava jazveca",
+        "sv": "grävlingansikte",
+        "ro": "față de bursuc",
+        "hu": "borzpofi",
+        "tr": "porsuk yüzü",
+        "ja": "アナグマのかお",
+        "zh": "獾的小脸"
+      },
+      "category": "buzki",
+      "tags_pl": [
+        "borsuk",
+        "buźka",
+        "zwierzęta",
+        "las",
+        "paski"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2026-12-24T00:05:56.287646",
+      "license": "MIT",
+      "file": "svg/buzki/buzka-borsuka.svg",
+      "bytes": 2076,
+      "sha256": "ea7d70d05b0136ab23f80d8c6a046f4a8614ef155d94861a867066a06c148aca",
+      "page_url": "https://pastelki.club/en/image/buzka-borsuka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-borsuka.svg",
+      "site_svg_url": "https://pastelki.club/files/buzka-borsuka/buzka-borsuka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/buzka-borsuka/buzka-borsuka-v1.png"
+    },
     {
       "slug": "buzka-chomika",
       "title": {
@@ -1475,6 +1517,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-pandy.svg",
       "site_svg_url": "https://pastelki.club/files/buzka-pandy/buzka-pandy-v2.svg",
       "site_png_url": "https://pastelki.club/files/buzka-pandy/buzka-pandy-v2.png"
+    },
+    {
+      "slug": "buzka-papugi",
+      "title": {
+        "pl": "buźka papugi",
+        "en": "parrot face",
+        "de": "Papageiengesicht",
+        "fr": "tête de perroquet",
+        "es": "carita de loro",
+        "it": "musetto di pappagallo",
+        "pt": "carinha de papagaio",
+        "nl": "papegaaienkopje",
+        "uk": "мордочка папуги",
+        "cs": "hlavička papouška",
+        "sk": "hlavička papagája",
+        "sv": "papegojansikte",
+        "ro": "față de papagal",
+        "hu": "papagájfej",
+        "tr": "papağan yüzü",
+        "ja": "オウムのかお",
+        "zh": "鹦鹉脸"
+      },
+      "category": "buzki",
+      "tags_pl": [
+        "papuga",
+        "buźka",
+        "ptak",
+        "dziób",
+        "czubek"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-23T08:45:45.884983",
+      "license": "MIT",
+      "file": "svg/buzki/buzka-papugi.svg",
+      "bytes": 1237,
+      "sha256": "c2dfb7e451b5199d0728517be09204afbcf9289a9249fdd0706422d83225356f",
+      "page_url": "https://pastelki.club/en/image/buzka-papugi",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-papugi.svg",
+      "site_svg_url": "https://pastelki.club/files/buzka-papugi/buzka-papugi-v1.svg",
+      "site_png_url": "https://pastelki.club/files/buzka-papugi/buzka-papugi-v1.png"
     },
     {
       "slug": "buzka-psa",
@@ -8623,6 +8707,48 @@
       "site_png_url": "https://pastelki.club/files/maly-domek-z-ogrodkiem/maly-domek-z-ogrodkiem-v1.png"
     },
     {
+      "slug": "mlyn-wodny",
+      "title": {
+        "pl": "młyn wodny",
+        "en": "watermill",
+        "de": "Wassermühle",
+        "fr": "moulin à eau",
+        "es": "molino de agua",
+        "it": "mulino ad acqua",
+        "pt": "moinho de água",
+        "nl": "watermolen",
+        "uk": "водяний млин",
+        "cs": "vodní mlýn",
+        "sk": "vodný mlyn",
+        "sv": "vattenkvarn",
+        "ro": "moară de apă",
+        "hu": "vízimalom",
+        "tr": "su değirmeni",
+        "ja": "すいしゃごや",
+        "zh": "水磨坊"
+      },
+      "category": "domki",
+      "tags_pl": [
+        "młyn",
+        "woda",
+        "koło",
+        "domek",
+        "wieś"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-24T00:05:42.656495",
+      "license": "MIT",
+      "file": "svg/domki/mlyn-wodny.svg",
+      "bytes": 1673,
+      "sha256": "40b8db02f207bdf542b499e79964144d137c11a83af7c742e56035ec06701fea",
+      "page_url": "https://pastelki.club/en/image/mlyn-wodny",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/mlyn-wodny.svg",
+      "site_svg_url": "https://pastelki.club/files/mlyn-wodny/mlyn-wodny-v1.svg",
+      "site_png_url": "https://pastelki.club/files/mlyn-wodny/mlyn-wodny-v1.png"
+    },
+    {
       "slug": "molo",
       "title": {
         "pl": "Molo",
@@ -8706,6 +8832,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/most.svg",
       "site_svg_url": "https://pastelki.club/files/most/most-v1.svg",
       "site_png_url": "https://pastelki.club/files/most/most-v1.png"
+    },
+    {
+      "slug": "mrowisko",
+      "title": {
+        "pl": "mrowisko",
+        "en": "anthill",
+        "de": "Ameisenhaufen",
+        "fr": "fourmilière",
+        "es": "hormiguero",
+        "it": "formicaio",
+        "pt": "formigueiro",
+        "nl": "mierenhoop",
+        "uk": "мурашник",
+        "cs": "mraveniště",
+        "sk": "mravenisko",
+        "sv": "myrstack",
+        "ro": "mușuroi",
+        "hu": "hangyaboly",
+        "tr": "karınca yuvası",
+        "ja": "ありづか",
+        "zh": "蚂蚁窝"
+      },
+      "category": "domki",
+      "tags_pl": [
+        "mrowisko",
+        "mrówka",
+        "las",
+        "domek",
+        "igiełki"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-24T00:05:40.943402",
+      "license": "MIT",
+      "file": "svg/domki/mrowisko.svg",
+      "bytes": 1568,
+      "sha256": "a9c9a932bb0ae875bf53e9dee87c49925c39d3b61b4c7e4eed93ee95e9b1af27",
+      "page_url": "https://pastelki.club/en/image/mrowisko",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/mrowisko.svg",
+      "site_svg_url": "https://pastelki.club/files/mrowisko/mrowisko-v1.svg",
+      "site_png_url": "https://pastelki.club/files/mrowisko/mrowisko-v1.png"
     },
     {
       "slug": "namiot",
@@ -16350,6 +16518,48 @@
       "site_png_url": "https://pastelki.club/files/niedzwiadek/niedzwiadek-v1.png"
     },
     {
+      "slug": "nosorozatko",
+      "title": {
+        "pl": "nosorożątko",
+        "en": "baby rhino",
+        "de": "Nashornbaby",
+        "fr": "bébé rhinocéros",
+        "es": "rinoceronte bebé",
+        "it": "cucciolo di rinoceronte",
+        "pt": "filhote de rinoceronte",
+        "nl": "babyneushoorn",
+        "uk": "носороженя",
+        "cs": "nosorožík",
+        "sk": "nosorožtek",
+        "sv": "noshörningsunge",
+        "ro": "pui de rinocer",
+        "hu": "orrszarvúbébi",
+        "tr": "yavru gergedan",
+        "ja": "あかちゃんサイ",
+        "zh": "小犀牛"
+      },
+      "category": "maluchy",
+      "tags_pl": [
+        "nosorożec",
+        "maluch",
+        "zwierzątko",
+        "różek",
+        "safari"
+      ],
+      "color": "grey",
+      "color_hex": "#A3A7AE",
+      "version": 1,
+      "updated_at": "2026-12-24T00:05:58.880964",
+      "license": "MIT",
+      "file": "svg/maluchy/nosorozatko.svg",
+      "bytes": 1680,
+      "sha256": "ae89c453a7ab02db2994763704e34dc289c21e16d3b3523247a6de46e3a57dab",
+      "page_url": "https://pastelki.club/en/image/nosorozatko",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/maluchy/nosorozatko.svg",
+      "site_svg_url": "https://pastelki.club/files/nosorozatko/nosorozatko-v1.svg",
+      "site_png_url": "https://pastelki.club/files/nosorozatko/nosorozatko-v1.png"
+    },
+    {
       "slug": "pluszowy-zajac",
       "title": {
         "pl": "pluszowy zając",
@@ -16648,6 +16858,48 @@
       "site_png_url": "https://pastelki.club/files/wiewiorczatko/wiewiorczatko-v1.png"
     },
     {
+      "slug": "wilczek",
+      "title": {
+        "pl": "wilczek",
+        "en": "wolf cub",
+        "de": "Wolfsjunges",
+        "fr": "louveteau",
+        "es": "lobezno",
+        "it": "lupetto",
+        "pt": "lobinho",
+        "nl": "wolfje",
+        "uk": "вовченя",
+        "cs": "vlče",
+        "sk": "vĺča",
+        "sv": "vargunge",
+        "ro": "pui de lup",
+        "hu": "farkaskölyök",
+        "tr": "kurt yavrusu",
+        "ja": "こどものオオカミ",
+        "zh": "小狼"
+      },
+      "category": "maluchy",
+      "tags_pl": [
+        "wilk",
+        "wilczek",
+        "maluch",
+        "las",
+        "zwierzątko"
+      ],
+      "color": "grey",
+      "color_hex": "#A3A7AE",
+      "version": 1,
+      "updated_at": "2026-12-23T08:45:39.143697",
+      "license": "MIT",
+      "file": "svg/maluchy/wilczek.svg",
+      "bytes": 2567,
+      "sha256": "802223fd4560675c77c434834621b09c4261208ce6ba03686b5fcf25cff642f6",
+      "page_url": "https://pastelki.club/en/image/wilczek",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/maluchy/wilczek.svg",
+      "site_svg_url": "https://pastelki.club/files/wilczek/wilczek-v1.svg",
+      "site_png_url": "https://pastelki.club/files/wilczek/wilczek-v1.png"
+    },
+    {
       "slug": "zolw-w-skorupie-z-kwiatkiem",
       "title": {
         "pl": "żółw w skorupie z kwiatkiem",
@@ -16773,6 +17025,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/maluchy/zyrafka-w-szaliku.svg",
       "site_svg_url": "https://pastelki.club/files/zyrafka-w-szaliku/zyrafka-w-szaliku-v2.svg",
       "site_png_url": "https://pastelki.club/files/zyrafka-w-szaliku/zyrafka-w-szaliku-v2.png"
+    },
+    {
+      "slug": "bialucha",
+      "title": {
+        "pl": "białucha",
+        "en": "beluga whale",
+        "de": "Belugawal",
+        "fr": "béluga",
+        "es": "beluga",
+        "it": "beluga",
+        "pt": "beluga",
+        "nl": "beloega",
+        "uk": "білуха",
+        "cs": "běluha",
+        "sk": "bieluha",
+        "sv": "vitval",
+        "ro": "balena beluga",
+        "hu": "beluga",
+        "tr": "beluga balinası",
+        "ja": "シロイルカ",
+        "zh": "白鲸"
+      },
+      "category": "morze",
+      "tags_pl": [
+        "białucha",
+        "wieloryb",
+        "morze",
+        "ocean",
+        "zwierzę morskie"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2026-12-23T08:45:36.690094",
+      "license": "MIT",
+      "file": "svg/morze/bialucha.svg",
+      "bytes": 1128,
+      "sha256": "e34e378ba9e493f3acfe813baee7c6dd51d1c59c2c180732b15c97b7669822e4",
+      "page_url": "https://pastelki.club/en/image/bialucha",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/morze/bialucha.svg",
+      "site_svg_url": "https://pastelki.club/files/bialucha/bialucha-v1.svg",
+      "site_png_url": "https://pastelki.club/files/bialucha/bialucha-v1.png"
     },
     {
       "slug": "butelka-z-listem",
@@ -19312,6 +19606,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/flet.svg",
       "site_svg_url": "https://pastelki.club/files/flet/flet-v1.svg",
       "site_png_url": "https://pastelki.club/files/flet/flet-v1.png"
+    },
+    {
+      "slug": "fletnia-pana",
+      "title": {
+        "pl": "fletnia pana",
+        "en": "pan flute",
+        "de": "Panflöte",
+        "fr": "flûte de Pan",
+        "es": "flauta de Pan",
+        "it": "flauto di Pan",
+        "pt": "flauta de Pã",
+        "nl": "panfluit",
+        "uk": "флейта Пана",
+        "cs": "Panova flétna",
+        "sk": "Panova flauta",
+        "sv": "panflöjt",
+        "ro": "nai",
+        "hu": "pánsíp",
+        "tr": "pan flüt",
+        "ja": "パンフルート",
+        "zh": "排箫"
+      },
+      "category": "muzyka",
+      "tags_pl": [
+        "fletnia pana",
+        "instrument",
+        "muzyka",
+        "rurki",
+        "wstążka"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-24T00:05:44.444266",
+      "license": "MIT",
+      "file": "svg/muzyka/fletnia-pana.svg",
+      "bytes": 1288,
+      "sha256": "fd9226ac16c37c432a5b78f5ab4f40225e205b25032db185dab3d943da024886",
+      "page_url": "https://pastelki.club/en/image/fletnia-pana",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/fletnia-pana.svg",
+      "site_svg_url": "https://pastelki.club/files/fletnia-pana/fletnia-pana-v1.svg",
+      "site_png_url": "https://pastelki.club/files/fletnia-pana/fletnia-pana-v1.png"
     },
     {
       "slug": "fortepian-dla-misia",
@@ -24372,6 +24708,48 @@
       "site_png_url": "https://pastelki.club/files/jajeczka-motyla-na-lisciu/jajeczka-motyla-na-lisciu-v2.png"
     },
     {
+      "slug": "jelonek-rogacz",
+      "title": {
+        "pl": "jelonek rogacz",
+        "en": "stag beetle",
+        "de": "Hirschkäfer",
+        "fr": "lucane",
+        "es": "ciervo volante",
+        "it": "cervo volante",
+        "pt": "vaca-loura",
+        "nl": "vliegend hert",
+        "uk": "жук-олень",
+        "cs": "roháč",
+        "sk": "roháč",
+        "sv": "ekoxe",
+        "ro": "rădașcă",
+        "hu": "szarvasbogár",
+        "tr": "geyik böceği",
+        "ja": "クワガタ",
+        "zh": "锹形虫"
+      },
+      "category": "owady",
+      "tags_pl": [
+        "jelonek rogacz",
+        "chrząszcz",
+        "owad",
+        "żuwaczki",
+        "las"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-23T08:45:44.640251",
+      "license": "MIT",
+      "file": "svg/owady/jelonek-rogacz.svg",
+      "bytes": 3192,
+      "sha256": "c72437f5a8daa9f48a56ec345cd979e845042d91f8eeef47cc935397f32115cf",
+      "page_url": "https://pastelki.club/en/image/jelonek-rogacz",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/owady/jelonek-rogacz.svg",
+      "site_svg_url": "https://pastelki.club/files/jelonek-rogacz/jelonek-rogacz-v1.svg",
+      "site_png_url": "https://pastelki.club/files/jelonek-rogacz/jelonek-rogacz-v1.png"
+    },
+    {
       "slug": "komar",
       "title": {
         "pl": "komar",
@@ -26975,6 +27353,48 @@
       "site_png_url": "https://pastelki.club/files/rakieta/rakieta-v1.png"
     },
     {
+      "slug": "skuter",
+      "title": {
+        "pl": "skuter",
+        "en": "moped",
+        "de": "Motorroller",
+        "fr": "scooter",
+        "es": "moto scooter",
+        "it": "motorino",
+        "pt": "lambreta",
+        "nl": "scooter",
+        "uk": "скутер",
+        "cs": "skútr",
+        "sk": "skúter",
+        "sv": "moped",
+        "ro": "scuter",
+        "hu": "robogó",
+        "tr": "skuter",
+        "ja": "スクーター",
+        "zh": "小摩托车"
+      },
+      "category": "pojazdy",
+      "tags_pl": [
+        "skuter",
+        "pojazd",
+        "dwa koła",
+        "miętowy",
+        "jazda"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-24T00:05:57.658641",
+      "license": "MIT",
+      "file": "svg/pojazdy/skuter.svg",
+      "bytes": 1210,
+      "sha256": "9861f316b6e089d416a29a60f2d54f1cb6c18ffe409d2d8f82c75d6dd1db0f7f",
+      "page_url": "https://pastelki.club/en/image/skuter",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/skuter.svg",
+      "site_svg_url": "https://pastelki.club/files/skuter/skuter-v1.svg",
+      "site_png_url": "https://pastelki.club/files/skuter/skuter-v1.png"
+    },
+    {
       "slug": "smieciarka",
       "title": {
         "pl": "śmieciarka",
@@ -27691,6 +28111,48 @@
       "site_png_url": "https://pastelki.club/files/woz-z-sianem/woz-z-sianem-v1.png"
     },
     {
+      "slug": "wozek-widlowy",
+      "title": {
+        "pl": "wózek widłowy",
+        "en": "forklift",
+        "de": "Gabelstapler",
+        "fr": "chariot élévateur",
+        "es": "carretilla elevadora",
+        "it": "muletto",
+        "pt": "empilhadora",
+        "nl": "heftruck",
+        "uk": "навантажувач",
+        "cs": "vysokozdvižný vozík",
+        "sk": "vysokozdvižný vozík",
+        "sv": "gaffeltruck",
+        "ro": "stivuitor",
+        "hu": "targonca",
+        "tr": "forklift",
+        "ja": "フォークリフト",
+        "zh": "叉车"
+      },
+      "category": "pojazdy",
+      "tags_pl": [
+        "wózek widłowy",
+        "pojazd",
+        "budowa",
+        "magazyn",
+        "maszyna"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-23T08:45:41.929329",
+      "license": "MIT",
+      "file": "svg/pojazdy/wozek-widlowy.svg",
+      "bytes": 1659,
+      "sha256": "311c94ad13b4989ac8885a01ec7170aec69b7371b0000af506108d03f99a299d",
+      "page_url": "https://pastelki.club/en/image/wozek-widlowy",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/wozek-widlowy.svg",
+      "site_svg_url": "https://pastelki.club/files/wozek-widlowy/wozek-widlowy-v1.svg",
+      "site_png_url": "https://pastelki.club/files/wozek-widlowy/wozek-widlowy-v1.png"
+    },
+    {
       "slug": "wywrotka",
       "title": {
         "pl": "wywrotka",
@@ -27988,6 +28450,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/banki-mydlane.svg",
       "site_svg_url": "https://pastelki.club/files/banki-mydlane/banki-mydlane-v3.svg",
       "site_png_url": "https://pastelki.club/files/banki-mydlane/banki-mydlane-v3.png"
+    },
+    {
+      "slug": "bidon",
+      "title": {
+        "pl": "bidon",
+        "en": "water bottle",
+        "de": "Trinkflasche",
+        "fr": "gourde",
+        "es": "botella de agua",
+        "it": "borraccia",
+        "pt": "garrafinha de água",
+        "nl": "bidon",
+        "uk": "пляшечка для води",
+        "cs": "láhev na pití",
+        "sk": "fľaša na pitie",
+        "sv": "vattenflaska",
+        "ro": "sticlă de apă",
+        "hu": "kulacs",
+        "tr": "suluk",
+        "ja": "すいとう",
+        "zh": "水壶"
+      },
+      "category": "sport",
+      "tags_pl": [
+        "bidon",
+        "picie",
+        "woda",
+        "sport",
+        "rower"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-23T08:45:43.003941",
+      "license": "MIT",
+      "file": "svg/sport/bidon.svg",
+      "bytes": 865,
+      "sha256": "6b918ac7173aec56eb6baa1d6643d2afb2355aa8353fbe6fe0f620f0e37bc28c",
+      "page_url": "https://pastelki.club/en/image/bidon",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/bidon.svg",
+      "site_svg_url": "https://pastelki.club/files/bidon/bidon-v1.svg",
+      "site_png_url": "https://pastelki.club/files/bidon/bidon-v1.png"
     },
     {
       "slug": "bramka-pilkarska",
@@ -31299,6 +31803,48 @@
       "site_png_url": "https://pastelki.club/files/lampion/lampion-v1.png"
     },
     {
+      "slug": "maska-karnawalowa",
+      "title": {
+        "pl": "maska karnawałowa",
+        "en": "carnival mask",
+        "de": "Faschingsmaske",
+        "fr": "masque de carnaval",
+        "es": "antifaz de carnaval",
+        "it": "maschera di carnevale",
+        "pt": "máscara de carnaval",
+        "nl": "carnavalsmasker",
+        "uk": "карнавальна маска",
+        "cs": "karnevalová maska",
+        "sk": "karnevalová maska",
+        "sv": "karnevalsmask",
+        "ro": "mască de carnaval",
+        "hu": "farsangi álarc",
+        "tr": "karnaval maskesi",
+        "ja": "カーニバルのおめん",
+        "zh": "狂欢节面具"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "maska",
+        "karnawał",
+        "bal",
+        "piórka",
+        "przebranie"
+      ],
+      "color": "purple",
+      "color_hex": "#9B6BC9",
+      "version": 1,
+      "updated_at": "2026-12-24T00:05:51.037699",
+      "license": "MIT",
+      "file": "svg/swieta/maska-karnawalowa.svg",
+      "bytes": 1155,
+      "sha256": "b40dc05b999b01c33f4540dabd1a9d46bedce446b76f81f0486a646ea3906237",
+      "page_url": "https://pastelki.club/en/image/maska-karnawalowa",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/maska-karnawalowa.svg",
+      "site_svg_url": "https://pastelki.club/files/maska-karnawalowa/maska-karnawalowa-v1.svg",
+      "site_png_url": "https://pastelki.club/files/maska-karnawalowa/maska-karnawalowa-v1.png"
+    },
+    {
       "slug": "mikolaj",
       "title": {
         "pl": "mikołaj",
@@ -33667,6 +34213,48 @@
       "site_png_url": "https://pastelki.club/files/mitten/mitten-v1.png"
     },
     {
+      "slug": "nauszniki",
+      "title": {
+        "pl": "nauszniki",
+        "en": "earmuffs",
+        "de": "Ohrenwärmer",
+        "fr": "cache-oreilles",
+        "es": "orejeras",
+        "it": "paraorecchie",
+        "pt": "protetores de orelhas",
+        "nl": "oorwarmers",
+        "uk": "навушники від холоду",
+        "cs": "klapky na uši",
+        "sk": "klapky na uši",
+        "sv": "öronvärmare",
+        "ro": "apărători de urechi",
+        "hu": "fülmelegítő",
+        "tr": "kulaklık (kışlık)",
+        "ja": "イヤーマフ",
+        "zh": "耳罩"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "nauszniki",
+        "zima",
+        "ubranka",
+        "ciepło",
+        "puszyste"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-12-23T08:45:40.191429",
+      "license": "MIT",
+      "file": "svg/ubrania/nauszniki.svg",
+      "bytes": 1287,
+      "sha256": "bbb72a9f62bfa2d696017a2d2bfffaf1914581f462810e394958678a694781e7",
+      "page_url": "https://pastelki.club/en/image/nauszniki",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/nauszniki.svg",
+      "site_svg_url": "https://pastelki.club/files/nauszniki/nauszniki-v1.svg",
+      "site_png_url": "https://pastelki.club/files/nauszniki/nauszniki-v1.png"
+    },
+    {
       "slug": "ogrodniczki",
       "title": {
         "pl": "ogrodniczki",
@@ -33921,6 +34509,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/pomaranczowy-lis-zima-w-szaliku.svg",
       "site_svg_url": "https://pastelki.club/files/pomaranczowy-lis-zima-w-szaliku/pomaranczowy-lis-zima-w-szaliku-v1.svg",
       "site_png_url": "https://pastelki.club/files/pomaranczowy-lis-zima-w-szaliku/pomaranczowy-lis-zima-w-szaliku-v1.png"
+    },
+    {
+      "slug": "sandalek",
+      "title": {
+        "pl": "sandałek",
+        "en": "sandal",
+        "de": "Sandale",
+        "fr": "sandale",
+        "es": "sandalia",
+        "it": "sandalo",
+        "pt": "sandália",
+        "nl": "sandaal",
+        "uk": "сандалик",
+        "cs": "sandálek",
+        "sk": "sandálik",
+        "sv": "sandal",
+        "ro": "sandăluță",
+        "hu": "szandál",
+        "tr": "sandalet",
+        "ja": "サンダル",
+        "zh": "小凉鞋"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "sandałek",
+        "but",
+        "lato",
+        "ubranka",
+        "miętowy"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-24T00:05:55.269335",
+      "license": "MIT",
+      "file": "svg/ubrania/sandalek.svg",
+      "bytes": 874,
+      "sha256": "646b7bccc386c3d743fc0e7255cb5e74d9f41866ed150846498848a526518862",
+      "page_url": "https://pastelki.club/en/image/sandalek",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/sandalek.svg",
+      "site_svg_url": "https://pastelki.club/files/sandalek/sandalek-v1.svg",
+      "site_png_url": "https://pastelki.club/files/sandalek/sandalek-v1.png"
     },
     {
       "slug": "scarf",
@@ -35330,6 +35960,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/koparka-zabawka-z-wiaderkiem.svg",
       "site_svg_url": "https://pastelki.club/files/koparka-zabawka-z-wiaderkiem/koparka-zabawka-z-wiaderkiem-v1.svg",
       "site_png_url": "https://pastelki.club/files/koparka-zabawka-z-wiaderkiem/koparka-zabawka-z-wiaderkiem-v1.png"
+    },
+    {
+      "slug": "lalka",
+      "title": {
+        "pl": "lalka",
+        "en": "doll",
+        "de": "Puppe",
+        "fr": "poupée",
+        "es": "muñeca",
+        "it": "bambola",
+        "pt": "boneca",
+        "nl": "pop",
+        "uk": "лялька",
+        "cs": "panenka",
+        "sk": "bábika",
+        "sv": "docka",
+        "ro": "păpușă",
+        "hu": "baba",
+        "tr": "oyuncak bebek",
+        "ja": "おにんぎょう",
+        "zh": "布娃娃"
+      },
+      "category": "zabawki",
+      "tags_pl": [
+        "lalka",
+        "szmacianka",
+        "zabawka",
+        "warkoczyki",
+        "sukienka"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-12-23T08:45:40.978812",
+      "license": "MIT",
+      "file": "svg/zabawki/lalka.svg",
+      "bytes": 2830,
+      "sha256": "cd00f6bffdfaef10cb79b07ae66c697e678ecbc963165a87845046564fa89167",
+      "page_url": "https://pastelki.club/en/image/lalka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/lalka.svg",
+      "site_svg_url": "https://pastelki.club/files/lalka/lalka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/lalka/lalka-v1.png"
     },
     {
       "slug": "latawiec-w-ksztalcie-rombu",
