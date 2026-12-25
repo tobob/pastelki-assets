@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 994,
+  "count": 1000,
   "categories": [
     {
       "id": "zwierzeta",
@@ -51,7 +51,7 @@
         "ja": "どうぶつ",
         "zh": "动物"
       },
-      "count": 118
+      "count": 119
     },
     {
       "id": "maluchy",
@@ -350,7 +350,7 @@
         "ja": "うちゅう",
         "zh": "太空"
       },
-      "count": 47
+      "count": 49
     },
     {
       "id": "muzyka",
@@ -443,6 +443,29 @@
         "zh": "运动与游戏"
       },
       "count": 53
+    },
+    {
+      "id": "przedmioty",
+      "names": {
+        "pl": "przedmioty",
+        "en": "przedmioty",
+        "de": "przedmioty",
+        "fr": "przedmioty",
+        "es": "przedmioty",
+        "it": "przedmioty",
+        "pt": "przedmioty",
+        "nl": "przedmioty",
+        "uk": "przedmioty",
+        "cs": "przedmioty",
+        "sk": "przedmioty",
+        "sv": "przedmioty",
+        "ro": "przedmioty",
+        "hu": "przedmioty",
+        "tr": "przedmioty",
+        "ja": "przedmioty",
+        "zh": "przedmioty"
+      },
+      "count": 3
     }
   ],
   "palette": [
@@ -14294,6 +14317,48 @@
       "site_png_url": "https://pastelki.club/files/meteoryt/meteoryt-v1.png"
     },
     {
+      "slug": "mis-jan",
+      "title": {
+        "pl": "miś Jan",
+        "en": "Jan the space bear",
+        "de": "Weltraumbär Jan",
+        "fr": "Jan l'ours de l'espace",
+        "es": "el osito espacial Jan",
+        "it": "l'orsetto spaziale Jan",
+        "pt": "o ursinho espacial Jan",
+        "nl": "ruimtebeer Jan",
+        "uk": "ведмедик Ян",
+        "cs": "medvídek Jan",
+        "sk": "macko Jan",
+        "sv": "rymdbjörnen Jan",
+        "ro": "ursulețul spațial Jan",
+        "hu": "Jan, az űrmaci",
+        "tr": "uzay ayısı Jan",
+        "ja": "うちゅうぐまのヤン",
+        "zh": "太空熊扬"
+      },
+      "category": "kosmos",
+      "tags_pl": [
+        "miś",
+        "kosmonauta",
+        "kosmos",
+        "hełm",
+        "gwiazdka"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 2,
+      "updated_at": "2026-12-24T15:28:34.911602",
+      "license": "MIT",
+      "file": "svg/kosmos/mis-jan.svg",
+      "bytes": 2438,
+      "sha256": "dd56fd508fcf5643c7b7631df0498910f5e662773c9ad4d1ba526513e10fbd02",
+      "page_url": "https://pastelki.club/en/image/mis-jan",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/kosmos/mis-jan.svg",
+      "site_svg_url": "https://pastelki.club/files/mis-jan/mis-jan-v2.svg",
+      "site_png_url": "https://pastelki.club/files/mis-jan/mis-jan-v2.png"
+    },
+    {
       "slug": "oblok-mglawicy",
       "title": {
         "pl": "obłok mgławicy",
@@ -14334,6 +14399,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/kosmos/oblok-mglawicy.svg",
       "site_svg_url": "https://pastelki.club/files/oblok-mglawicy/oblok-mglawicy-v1.svg",
       "site_png_url": "https://pastelki.club/files/oblok-mglawicy/oblok-mglawicy-v1.png"
+    },
+    {
+      "slug": "obserwatorium",
+      "title": {
+        "pl": "obserwatorium",
+        "en": "observatory",
+        "de": "Sternwarte",
+        "fr": "observatoire",
+        "es": "observatorio",
+        "it": "osservatorio",
+        "pt": "observatório",
+        "nl": "sterrenwacht",
+        "uk": "обсерваторія",
+        "cs": "hvězdárna",
+        "sk": "hvezdáreň",
+        "sv": "observatorium",
+        "ro": "observator",
+        "hu": "csillagvizsgáló",
+        "tr": "gözlemevi",
+        "ja": "てんもんだい",
+        "zh": "天文台"
+      },
+      "category": "kosmos",
+      "tags_pl": [
+        "obserwatorium",
+        "teleskop",
+        "kopuła",
+        "kosmos",
+        "gwiazdka"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 2,
+      "updated_at": "2026-12-24T08:49:53.276053",
+      "license": "MIT",
+      "file": "svg/kosmos/obserwatorium.svg",
+      "bytes": 1589,
+      "sha256": "5c9f99734185434b2040bf4e70de939f84d6a45307059c84e9b6a737d7687f63",
+      "page_url": "https://pastelki.club/en/image/obserwatorium",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/kosmos/obserwatorium.svg",
+      "site_svg_url": "https://pastelki.club/files/obserwatorium/obserwatorium-v2.svg",
+      "site_png_url": "https://pastelki.club/files/obserwatorium/obserwatorium-v2.png"
     },
     {
       "slug": "planeta-z-pierscieniem",
@@ -28366,6 +28473,126 @@
       "site_png_url": "https://pastelki.club/files/zolta-lodz-podwodna/zolta-lodz-podwodna-v1.png"
     },
     {
+      "slug": "kamera-filmowa-na-statywie",
+      "title": {
+        "pl": "kamera filmowa na statywie",
+        "en": "film camera on a tripod",
+        "de": "film camera on a tripod",
+        "fr": "film camera on a tripod",
+        "es": "film camera on a tripod",
+        "it": "film camera on a tripod",
+        "pt": "film camera on a tripod",
+        "nl": "film camera on a tripod",
+        "uk": "film camera on a tripod",
+        "cs": "film camera on a tripod",
+        "sk": "film camera on a tripod",
+        "sv": "film camera on a tripod",
+        "ro": "film camera on a tripod",
+        "hu": "film camera on a tripod",
+        "tr": "film camera on a tripod",
+        "ja": "film camera on a tripod",
+        "zh": "film camera on a tripod"
+      },
+      "category": "przedmioty",
+      "tags_pl": [
+        "kamera",
+        "film",
+        "statyw"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-24T13:48:16.747239",
+      "license": "MIT",
+      "file": "svg/przedmioty/kamera-filmowa-na-statywie.svg",
+      "bytes": 790,
+      "sha256": "b09c310c368c7f5db57ba94162e9042483b8daeb9c9dc8dab0d9d00018215c88",
+      "page_url": "https://pastelki.club/en/image/kamera-filmowa-na-statywie",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/przedmioty/kamera-filmowa-na-statywie.svg",
+      "site_svg_url": "https://pastelki.club/files/kamera-filmowa-na-statywie/kamera-filmowa-na-statywie-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kamera-filmowa-na-statywie/kamera-filmowa-na-statywie-v1.png"
+    },
+    {
+      "slug": "klaps-filmowy",
+      "title": {
+        "pl": "klaps filmowy",
+        "en": "clapperboard",
+        "de": "clapperboard",
+        "fr": "clapperboard",
+        "es": "clapperboard",
+        "it": "clapperboard",
+        "pt": "clapperboard",
+        "nl": "clapperboard",
+        "uk": "clapperboard",
+        "cs": "clapperboard",
+        "sk": "clapperboard",
+        "sv": "clapperboard",
+        "ro": "clapperboard",
+        "hu": "clapperboard",
+        "tr": "clapperboard",
+        "ja": "clapperboard",
+        "zh": "clapperboard"
+      },
+      "category": "przedmioty",
+      "tags_pl": [
+        "klaps",
+        "film",
+        "kino"
+      ],
+      "color": "black",
+      "color_hex": "#3A3A44",
+      "version": 1,
+      "updated_at": "2026-12-24T13:48:18.934634",
+      "license": "MIT",
+      "file": "svg/przedmioty/klaps-filmowy.svg",
+      "bytes": 589,
+      "sha256": "5f72b048959a68f68b81d2056a6479a4d13e4263feb0d370e969a1a69b19ff17",
+      "page_url": "https://pastelki.club/en/image/klaps-filmowy",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/przedmioty/klaps-filmowy.svg",
+      "site_svg_url": "https://pastelki.club/files/klaps-filmowy/klaps-filmowy-v1.svg",
+      "site_png_url": "https://pastelki.club/files/klaps-filmowy/klaps-filmowy-v1.png"
+    },
+    {
+      "slug": "krzeslo-rezysera",
+      "title": {
+        "pl": "krzesło reżysera",
+        "en": "director's chair",
+        "de": "director's chair",
+        "fr": "director's chair",
+        "es": "director's chair",
+        "it": "director's chair",
+        "pt": "director's chair",
+        "nl": "director's chair",
+        "uk": "director's chair",
+        "cs": "director's chair",
+        "sk": "director's chair",
+        "sv": "director's chair",
+        "ro": "director's chair",
+        "hu": "director's chair",
+        "tr": "director's chair",
+        "ja": "director's chair",
+        "zh": "director's chair"
+      },
+      "category": "przedmioty",
+      "tags_pl": [
+        "krzesło",
+        "reżyser",
+        "film"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-12-24T13:48:17.764600",
+      "license": "MIT",
+      "file": "svg/przedmioty/krzeslo-rezysera.svg",
+      "bytes": 695,
+      "sha256": "f1594f773e09975f0d1eb24cce8116631bb9bfb65e246f30dfa5b635b144047f",
+      "page_url": "https://pastelki.club/en/image/krzeslo-rezysera",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/przedmioty/krzeslo-rezysera.svg",
+      "site_svg_url": "https://pastelki.club/files/krzeslo-rezysera/krzeslo-rezysera-v1.svg",
+      "site_png_url": "https://pastelki.club/files/krzeslo-rezysera/krzeslo-rezysera-v1.png"
+    },
+    {
       "slug": "balwan-na-lyzwach",
       "title": {
         "pl": "bałwan na łyżwach",
@@ -40743,6 +40970,46 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/pingwinek-z-kokardka.svg",
       "site_svg_url": "https://pastelki.club/files/pingwinek-z-kokardka/pingwinek-z-kokardka-v8.svg",
       "site_png_url": "https://pastelki.club/files/pingwinek-z-kokardka/pingwinek-z-kokardka-v8.png"
+    },
+    {
+      "slug": "piorko-bazanta",
+      "title": {
+        "pl": "piórko bażanta",
+        "en": "pheasant feather",
+        "de": "pheasant feather",
+        "fr": "pheasant feather",
+        "es": "pheasant feather",
+        "it": "pheasant feather",
+        "pt": "pheasant feather",
+        "nl": "pheasant feather",
+        "uk": "pheasant feather",
+        "cs": "pheasant feather",
+        "sk": "pheasant feather",
+        "sv": "pheasant feather",
+        "ro": "pheasant feather",
+        "hu": "pheasant feather",
+        "tr": "pheasant feather",
+        "ja": "pheasant feather",
+        "zh": "pheasant feather"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "piórko",
+        "pióro",
+        "bażant"
+      ],
+      "color": "orange",
+      "color_hex": "#F28C38",
+      "version": 1,
+      "updated_at": "2026-12-24T13:48:20.032572",
+      "license": "MIT",
+      "file": "svg/zwierzeta/piorko-bazanta.svg",
+      "bytes": 445,
+      "sha256": "54bf3aebe9fe7998022c49bcafd1fb5cf16cda6d17da3c00c8d3862161ab5271",
+      "page_url": "https://pastelki.club/en/image/piorko-bazanta",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/piorko-bazanta.svg",
+      "site_svg_url": "https://pastelki.club/files/piorko-bazanta/piorko-bazanta-v1.svg",
+      "site_png_url": "https://pastelki.club/files/piorko-bazanta/piorko-bazanta-v1.png"
     },
     {
       "slug": "rabbit",

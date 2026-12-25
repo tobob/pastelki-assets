@@ -142,9 +142,9 @@ python3 scripts/sync.py --check   # only report differences
 
 <!-- gallery:start -->
 
-**994 pictures in 18 categories.** Click a category for every picture with its name and download links.
+**1000 pictures in 19 categories.** Click a category for every picture with its name and download links.
 
-**[Animals](gallery/zwierzeta.md)** · Zwierzęta · 118
+**[Animals](gallery/zwierzeta.md)** · Zwierzęta · 119
 
 <img src="svg/zwierzeta/alpaka.svg" width="64" alt="Alpaca"> <img src="svg/zwierzeta/bazancica-w-gniezdzie.svg" width="64" alt="Pheasant hen on her nest"> <img src="svg/zwierzeta/bazant.svg" width="64" alt="Pheasant"> <img src="svg/zwierzeta/bear.svg" width="64" alt="Bear"> <img src="svg/zwierzeta/bee.svg" width="64" alt="Bee"> <img src="svg/zwierzeta/bird.svg" width="64" alt="Little bird"> <img src="svg/zwierzeta/bobr.svg" width="64" alt="Beaver"> <img src="svg/zwierzeta/bocian.svg" width="64" alt="Stork">
 
@@ -196,7 +196,7 @@ python3 scripts/sync.py --check   # only report differences
 
 <img src="svg/dinozaury/ankylozaur.svg" width="64" alt="Little ankylosaurus"> <img src="svg/dinozaury/ankylozaurek-maluch.svg" width="64" alt="Baby ankylosaurus"> <img src="svg/dinozaury/dimetrodon.svg" width="64" alt="Dimetrodon"> <img src="svg/dinozaury/dinozaur-z-dluga-szyja.svg" width="64" alt="Long-neck dinosaur"> <img src="svg/dinozaury/dinozaurek-w-czapce.svg" width="64" alt="Little dinosaur in a hat"> <img src="svg/dinozaury/dinozaurek-w-skorupce.svg" width="64" alt="Baby dinosaur in an egg"> <img src="svg/dinozaury/dinozaurek-w-szaliku.svg" width="64" alt="Little dinosaur in a scarf"> <img src="svg/dinozaury/dinozaurek-z-balonikiem.svg" width="64" alt="Little dinosaur with a balloon">
 
-**[Space](gallery/kosmos.md)** · Kosmos · 47
+**[Space](gallery/kosmos.md)** · Kosmos · 49
 
 <img src="svg/kosmos/astronauta.svg" width="64" alt="Astronaut"> <img src="svg/kosmos/astronauta-mis.svg" width="64" alt="Astronaut teddy bear"> <img src="svg/kosmos/but-astronauty.svg" width="64" alt="Astronaut boot"> <img src="svg/kosmos/galaktyka.svg" width="64" alt="Galaxy"> <img src="svg/kosmos/gwiazda-kosmiczna-z-usmiechem.svg" width="64" alt="Smiling star"> <img src="svg/kosmos/gwiazda-polarna.svg" width="64" alt="Bright star"> <img src="svg/kosmos/gwiazda-spadajaca.svg" width="64" alt="Shooting star"> <img src="svg/kosmos/gwiazda-w-koronie.svg" width="64" alt="Star with a crown">
 
@@ -215,5 +215,9 @@ python3 scripts/sync.py --check   # only report differences
 **[Sports & play](gallery/sport.md)** · Sport i ruch · 53
 
 <img src="svg/sport/balwan-na-lyzwach.svg" width="64" alt="Snowman ice skating"> <img src="svg/sport/banki-mydlane.svg" width="64" alt="Soap bubbles"> <img src="svg/sport/bidon.svg" width="64" alt="Water bottle"> <img src="svg/sport/bramka-pilkarska.svg" width="64" alt="Football goal"> <img src="svg/sport/deska-surfingowa.svg" width="64" alt="Surfboard"> <img src="svg/sport/deskorolka.svg" width="64" alt="Skateboard"> <img src="svg/sport/dmuchane-kolko-do-plywania.svg" width="64" alt="Swim ring"> <img src="svg/sport/drabinka-do-wspinania.svg" width="64" alt="Climbing frame">
+
+**[przedmioty](gallery/przedmioty.md)** · przedmioty · 3
+
+<img src="svg/przedmioty/kamera-filmowa-na-statywie.svg" width="64" alt="Film camera on a tripod"> <img src="svg/przedmioty/klaps-filmowy.svg" width="64" alt="Clapperboard"> <img src="svg/przedmioty/krzeslo-rezysera.svg" width="64" alt="Director's chair">
 
 <!-- gallery:end -->

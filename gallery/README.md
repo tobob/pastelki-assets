@@ -4,7 +4,7 @@
 
 | Category | | Pictures |
 |---|---|--:|
-| [Animals](zwierzeta.md) | Zwierzęta | 118 |
+| [Animals](zwierzeta.md) | Zwierzęta | 119 |
 | [Baby animals](maluchy.md) | Zwierzęce maluchy | 51 |
 | [Animal faces](buzki.md) | Zwierzęce buźki | 54 |
 | [Food](jedzenie.md) | Jedzenie | 60 |
@@ -17,8 +17,9 @@
 | [Sea creatures](morze.md) | Morskie stworzenia | 48 |
 | [Bugs & insects](owady.md) | Owady i robaczki | 47 |
 | [Dinosaurs](dinozaury.md) | Dinozaury | 30 |
-| [Space](kosmos.md) | Kosmos | 47 |
+| [Space](kosmos.md) | Kosmos | 49 |
 | [Music](muzyka.md) | Muzyka | 48 |
 | [Faces & feelings](emocje.md) | Buzie i emocje | 16 |
 | [Celebrations](swieta.md) | Święta i przyjęcia | 53 |
 | [Sports & play](sport.md) | Sport i ruch | 53 |
+| [przedmioty](przedmioty.md) | przedmioty | 3 |
