@@ -11,15 +11,15 @@
 | [Nature & weather](natura.md) | Natura i pogoda | 78 |
 | [Houses & places](domki.md) | Domki i miejsca | 54 |
 | [Vehicles](pojazdy.md) | Pojazdy | 50 |
-| [Clothes](ubrania.md) | Ubranka | 53 |
+| [Clothes](ubrania.md) | Ubranka | 54 |
 | [At home](dom.md) | W domu | 86 |
-| [Toys](zabawki.md) | Zabawki | 48 |
-| [Sea creatures](morze.md) | Morskie stworzenia | 48 |
+| [Toys](zabawki.md) | Zabawki | 51 |
+| [Sea creatures](morze.md) | Morskie stworzenia | 49 |
 | [Bugs & insects](owady.md) | Owady i robaczki | 47 |
 | [Dinosaurs](dinozaury.md) | Dinozaury | 30 |
-| [Space](kosmos.md) | Kosmos | 49 |
+| [Space](kosmos.md) | Kosmos | 50 |
 | [Music](muzyka.md) | Muzyka | 48 |
 | [Faces & feelings](emocje.md) | Buzie i emocje | 16 |
-| [Celebrations](swieta.md) | Święta i przyjęcia | 53 |
-| [Sports & play](sport.md) | Sport i ruch | 53 |
+| [Celebrations](swieta.md) | Święta i przyjęcia | 54 |
+| [Sports & play](sport.md) | Sport i ruch | 55 |
 | [przedmioty](przedmioty.md) | przedmioty | 3 |

@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 1000,
+  "count": 1009,
   "categories": [
     {
       "id": "zwierzeta",
@@ -212,7 +212,7 @@
         "ja": "ようふく",
         "zh": "衣服"
       },
-      "count": 53
+      "count": 54
     },
     {
       "id": "dom",
@@ -258,7 +258,7 @@
         "ja": "おもちゃ",
         "zh": "玩具"
       },
-      "count": 48
+      "count": 51
     },
     {
       "id": "morze",
@@ -281,7 +281,7 @@
         "ja": "うみのいきもの",
         "zh": "海洋动物"
       },
-      "count": 48
+      "count": 49
     },
     {
       "id": "owady",
@@ -350,7 +350,7 @@
         "ja": "うちゅう",
         "zh": "太空"
       },
-      "count": 49
+      "count": 50
     },
     {
       "id": "muzyka",
@@ -419,7 +419,7 @@
         "ja": "おいわい",
         "zh": "节日与庆祝"
       },
-      "count": 53
+      "count": 54
     },
     {
       "id": "sport",
@@ -442,7 +442,7 @@
         "ja": "スポーツとあそび",
         "zh": "运动与游戏"
       },
-      "count": 53
+      "count": 55
     },
     {
       "id": "przedmioty",
@@ -13047,6 +13047,47 @@
       "site_png_url": "https://pastelki.club/files/but-astronauty/but-astronauty-v1.png"
     },
     {
+      "slug": "flaga-na-ksiezycu",
+      "title": {
+        "pl": "flaga na księżycu",
+        "en": "Flag on the moon",
+        "de": "Fahne auf dem Mond",
+        "fr": "Drapeau sur la Lune",
+        "es": "Bandera en la Luna",
+        "it": "Bandiera sulla Luna",
+        "pt": "Bandeira na Lua",
+        "nl": "Vlag op de maan",
+        "uk": "Прапор на Місяці",
+        "cs": "Vlajka na Měsíci",
+        "sk": "Vlajka na Mesiaci",
+        "sv": "Flagga på månen",
+        "ro": "Steag pe Lună",
+        "hu": "Zászló a Holdon",
+        "tr": "Ay'da bayrak",
+        "ja": "つきのはた",
+        "zh": "月球上的旗子"
+      },
+      "category": "kosmos",
+      "tags_pl": [
+        "flaga",
+        "księżyc",
+        "kosmos",
+        "kratery"
+      ],
+      "color": "grey",
+      "color_hex": "#A3A7AE",
+      "version": 1,
+      "updated_at": "2026-12-25T07:55:19.164565",
+      "license": "MIT",
+      "file": "svg/kosmos/flaga-na-ksiezycu.svg",
+      "bytes": 1013,
+      "sha256": "5247b63c5028aa1992b8e5d1929b2840f675dcda3f09974478c5dcb2d129c182",
+      "page_url": "https://pastelki.club/en/image/flaga-na-ksiezycu",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/kosmos/flaga-na-ksiezycu.svg",
+      "site_svg_url": "https://pastelki.club/files/flaga-na-ksiezycu/flaga-na-ksiezycu-v1.svg",
+      "site_png_url": "https://pastelki.club/files/flaga-na-ksiezycu/flaga-na-ksiezycu-v1.png"
+    },
+    {
       "slug": "galaktyka",
       "title": {
         "pl": "galaktyka",
@@ -18868,6 +18909,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/morze/statek.svg",
       "site_svg_url": "https://pastelki.club/files/statek/statek-v2.svg",
       "site_png_url": "https://pastelki.club/files/statek/statek-v2.png"
+    },
+    {
+      "slug": "ster",
+      "title": {
+        "pl": "ster",
+        "en": "ship's wheel",
+        "de": "Steuerrad",
+        "fr": "gouvernail",
+        "es": "timón",
+        "it": "timone",
+        "pt": "leme",
+        "nl": "stuurwiel",
+        "uk": "штурвал",
+        "cs": "kormidlo",
+        "sk": "kormidlo",
+        "sv": "skeppsratt",
+        "ro": "timonă",
+        "hu": "kormánykerék",
+        "tr": "dümen",
+        "ja": "かじ",
+        "zh": "船舵"
+      },
+      "category": "morze",
+      "tags_pl": [
+        "ster",
+        "koło sterowe",
+        "statek",
+        "morze",
+        "żeglarstwo"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-25T07:55:17.664872",
+      "license": "MIT",
+      "file": "svg/morze/ster.svg",
+      "bytes": 1724,
+      "sha256": "c254db03775b70f5262eb9f77af6cf9922d939ae255bc109f521b7c734c05459",
+      "page_url": "https://pastelki.club/en/image/ster",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/morze/ster.svg",
+      "site_svg_url": "https://pastelki.club/files/ster/ster-v1.svg",
+      "site_png_url": "https://pastelki.club/files/ster/ster-v1.png"
     },
     {
       "slug": "syrenka",
@@ -29018,6 +29101,48 @@
       "site_png_url": "https://pastelki.club/files/dzwonek-rowerowy/dzwonek-rowerowy-v2.png"
     },
     {
+      "slug": "frisbee",
+      "title": {
+        "pl": "frisbee",
+        "en": "frisbee",
+        "de": "Frisbee",
+        "fr": "frisbee",
+        "es": "frisbee",
+        "it": "frisbee",
+        "pt": "frisbee",
+        "nl": "frisbee",
+        "uk": "фрисбі",
+        "cs": "frisbee",
+        "sk": "frisbee",
+        "sv": "frisbee",
+        "ro": "frisbee",
+        "hu": "frizbi",
+        "tr": "frizbi",
+        "ja": "フリスビー",
+        "zh": "飞盘"
+      },
+      "category": "sport",
+      "tags_pl": [
+        "frisbee",
+        "latający talerz",
+        "sport",
+        "zabawa na dworze",
+        "rzucanie"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-25T07:55:13.260972",
+      "license": "MIT",
+      "file": "svg/sport/frisbee.svg",
+      "bytes": 965,
+      "sha256": "e4ffa4bec900cbd52f9f06da72968e80ab631ba9c254b931c22dfafaeb72f34d",
+      "page_url": "https://pastelki.club/en/image/frisbee",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/frisbee.svg",
+      "site_svg_url": "https://pastelki.club/files/frisbee/frisbee-v1.svg",
+      "site_png_url": "https://pastelki.club/files/frisbee/frisbee-v1.png"
+    },
+    {
       "slug": "hantle",
       "title": {
         "pl": "hantle",
@@ -30630,6 +30755,48 @@
       "site_png_url": "https://pastelki.club/files/trampolina/trampolina-v1.png"
     },
     {
+      "slug": "tunel-do-zabawy",
+      "title": {
+        "pl": "tunel do zabawy",
+        "en": "play tunnel",
+        "de": "Krabbeltunnel",
+        "fr": "tunnel de jeu",
+        "es": "túnel de juego",
+        "it": "tunnel gioco",
+        "pt": "túnel de brincar",
+        "nl": "speeltunnel",
+        "uk": "ігровий тунель",
+        "cs": "prolézací tunel",
+        "sk": "preliezací tunel",
+        "sv": "lektunnel",
+        "ro": "tunel de joacă",
+        "hu": "játékalagút",
+        "tr": "oyun tüneli",
+        "ja": "あそびトンネル",
+        "zh": "游戏隧道"
+      },
+      "category": "sport",
+      "tags_pl": [
+        "tunel",
+        "zabawa",
+        "zabawka",
+        "ruch",
+        "plac zabaw"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-25T07:55:14.829784",
+      "license": "MIT",
+      "file": "svg/sport/tunel-do-zabawy.svg",
+      "bytes": 1150,
+      "sha256": "5d1e465b8c0179afdffb7d7f6cbf3a5f8cb44f8bdef16b94c945f9d5e7415978",
+      "page_url": "https://pastelki.club/en/image/tunel-do-zabawy",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/tunel-do-zabawy.svg",
+      "site_svg_url": "https://pastelki.club/files/tunel-do-zabawy/tunel-do-zabawy-v1.svg",
+      "site_png_url": "https://pastelki.club/files/tunel-do-zabawy/tunel-do-zabawy-v1.png"
+    },
+    {
       "slug": "wrotki",
       "title": {
         "pl": "wrotki",
@@ -31729,6 +31896,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/gwiazdka-zimowa.svg",
       "site_svg_url": "https://pastelki.club/files/gwiazdka-zimowa/gwiazdka-zimowa-v1.svg",
       "site_png_url": "https://pastelki.club/files/gwiazdka-zimowa/gwiazdka-zimowa-v1.png"
+    },
+    {
+      "slug": "jemiola",
+      "title": {
+        "pl": "jemioła",
+        "en": "mistletoe",
+        "de": "Mistelzweig",
+        "fr": "gui",
+        "es": "muérdago",
+        "it": "vischio",
+        "pt": "visco",
+        "nl": "maretak",
+        "uk": "омела",
+        "cs": "jmelí",
+        "sk": "imelo",
+        "sv": "mistel",
+        "ro": "vâsc",
+        "hu": "fagyöngy",
+        "tr": "ökse otu",
+        "ja": "ヤドリギ",
+        "zh": "槲寄生"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "jemioła",
+        "święta",
+        "Boże Narodzenie",
+        "kokarda",
+        "roślina"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-25T07:55:16.063135",
+      "license": "MIT",
+      "file": "svg/swieta/jemiola.svg",
+      "bytes": 1466,
+      "sha256": "8f5c69c14b81e90abd8b90eed017d0ebf35322d0f668d4158b94d0b239e1b90b",
+      "page_url": "https://pastelki.club/en/image/jemiola",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/jemiola.svg",
+      "site_svg_url": "https://pastelki.club/files/jemiola/jemiola-v1.svg",
+      "site_png_url": "https://pastelki.club/files/jemiola/jemiola-v1.png"
     },
     {
       "slug": "kalendarz-adwentowy",
@@ -35220,6 +35429,48 @@
       "site_png_url": "https://pastelki.club/files/sweterek-z-guzikami/sweterek-z-guzikami-v1.png"
     },
     {
+      "slug": "szlafrok",
+      "title": {
+        "pl": "szlafrok",
+        "en": "bathrobe",
+        "de": "Bademantel",
+        "fr": "peignoir",
+        "es": "albornoz",
+        "it": "accappatoio",
+        "pt": "roupão",
+        "nl": "badjas",
+        "uk": "халат",
+        "cs": "župan",
+        "sk": "župan",
+        "sv": "morgonrock",
+        "ro": "halat de baie",
+        "hu": "fürdőköpeny",
+        "tr": "bornoz",
+        "ja": "バスローブ",
+        "zh": "浴袍"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "szlafrok",
+        "ubranka",
+        "kąpiel",
+        "piżama",
+        "pasek"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-25T07:55:20.512378",
+      "license": "MIT",
+      "file": "svg/ubrania/szlafrok.svg",
+      "bytes": 1225,
+      "sha256": "b0a0531f26d6acf9d5f5a8ed05a2bafd9bce7157f9fd2e4da1492b6a62eda81f",
+      "page_url": "https://pastelki.club/en/image/szlafrok",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/szlafrok.svg",
+      "site_svg_url": "https://pastelki.club/files/szlafrok/szlafrok-v1.svg",
+      "site_png_url": "https://pastelki.club/files/szlafrok/szlafrok-v1.png"
+    },
+    {
       "slug": "sztormiak-zolty-z-kapturem",
       "title": {
         "pl": "sztormiak żółty z kapturem",
@@ -36401,6 +36652,48 @@
       "site_png_url": "https://pastelki.club/files/misio-w-czapce/misio-w-czapce-v1.png"
     },
     {
+      "slug": "pacynka",
+      "title": {
+        "pl": "pacynka",
+        "en": "hand puppet",
+        "de": "Handpuppe",
+        "fr": "marionnette à main",
+        "es": "títere de mano",
+        "it": "burattino",
+        "pt": "fantoche",
+        "nl": "handpop",
+        "uk": "лялька-рукавичка",
+        "cs": "maňásek",
+        "sk": "maňuška",
+        "sv": "handdocka",
+        "ro": "păpușă de mână",
+        "hu": "kesztyűbáb",
+        "tr": "el kuklası",
+        "ja": "パペット",
+        "zh": "手偶"
+      },
+      "category": "zabawki",
+      "tags_pl": [
+        "pacynka",
+        "zabawka",
+        "teatrzyk",
+        "lalka na rękę",
+        "miętowy"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-25T07:55:10.749478",
+      "license": "MIT",
+      "file": "svg/zabawki/pacynka.svg",
+      "bytes": 1423,
+      "sha256": "4c8e8269caa67041a6477aa6ec55357f1e64f4a9791c476f781433a5e51b53d1",
+      "page_url": "https://pastelki.club/en/image/pacynka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/pacynka.svg",
+      "site_svg_url": "https://pastelki.club/files/pacynka/pacynka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/pacynka/pacynka-v1.png"
+    },
+    {
       "slug": "party-hat",
       "title": {
         "pl": "czapeczka urodzinowa",
@@ -36441,6 +36734,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/party-hat.svg",
       "site_svg_url": "https://pastelki.club/files/party-hat/party-hat-v2.svg",
       "site_png_url": "https://pastelki.club/files/party-hat/party-hat-v2.png"
+    },
+    {
+      "slug": "piramidka-z-kolek",
+      "title": {
+        "pl": "piramidka z kółek",
+        "en": "stacking rings",
+        "de": "Stapelringe",
+        "fr": "anneaux à empiler",
+        "es": "aros apilables",
+        "it": "torre di anelli",
+        "pt": "argolas de empilhar",
+        "nl": "stapelringen",
+        "uk": "пірамідка з кілець",
+        "cs": "pyramida z kroužků",
+        "sk": "pyramída z krúžkov",
+        "sv": "stapelringar",
+        "ro": "piramidă cu inele",
+        "hu": "gyűrűpiramis",
+        "tr": "halka kulesi",
+        "ja": "わっかタワー",
+        "zh": "叠叠圈"
+      },
+      "category": "zabawki",
+      "tags_pl": [
+        "piramidka",
+        "kółka",
+        "zabawka",
+        "układanka",
+        "kolory"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-12-25T07:55:09.206944",
+      "license": "MIT",
+      "file": "svg/zabawki/piramidka-z-kolek.svg",
+      "bytes": 731,
+      "sha256": "1d52aed05922fc9b463854e67ffdc6669477c575a7a53f3acf6d08cca3fb822b",
+      "page_url": "https://pastelki.club/en/image/piramidka-z-kolek",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/piramidka-z-kolek.svg",
+      "site_svg_url": "https://pastelki.club/files/piramidka-z-kolek/piramidka-z-kolek-v1.svg",
+      "site_png_url": "https://pastelki.club/files/piramidka-z-kolek/piramidka-z-kolek-v1.png"
     },
     {
       "slug": "pluszowa-zyrafa",
@@ -36696,6 +37031,47 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/pluszowy-slon.svg",
       "site_svg_url": "https://pastelki.club/files/pluszowy-slon/pluszowy-slon-v1.svg",
       "site_png_url": "https://pastelki.club/files/pluszowy-slon/pluszowy-slon-v1.png"
+    },
+    {
+      "slug": "puzzel",
+      "title": {
+        "pl": "puzzel",
+        "en": "puzzle piece",
+        "de": "Puzzleteil",
+        "fr": "pièce de puzzle",
+        "es": "pieza de puzle",
+        "it": "pezzo di puzzle",
+        "pt": "peça de puzzle",
+        "nl": "puzzelstukje",
+        "uk": "пазл",
+        "cs": "dílek puzzle",
+        "sk": "dielik puzzle",
+        "sv": "pusselbit",
+        "ro": "piesă de puzzle",
+        "hu": "puzzle-darab",
+        "tr": "yapboz parçası",
+        "ja": "パズルのピース",
+        "zh": "拼图块"
+      },
+      "category": "zabawki",
+      "tags_pl": [
+        "puzzel",
+        "układanka",
+        "zabawka",
+        "klocek układanki"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-25T07:55:12.007461",
+      "license": "MIT",
+      "file": "svg/zabawki/puzzel.svg",
+      "bytes": 1110,
+      "sha256": "8be2a63c0b2f3fc79e3a76ea5fb0aed1a070e728b083a707f5a5a72732399769",
+      "page_url": "https://pastelki.club/en/image/puzzel",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/puzzel.svg",
+      "site_svg_url": "https://pastelki.club/files/puzzel/puzzel-v1.svg",
+      "site_png_url": "https://pastelki.club/files/puzzel/puzzel-v1.png"
     },
     {
       "slug": "rakieta-zabawka",
