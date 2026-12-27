@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 1009,
+  "count": 1018,
   "categories": [
     {
       "id": "zwierzeta",
@@ -74,7 +74,7 @@
         "ja": "どうぶつの赤ちゃん",
         "zh": "动物宝宝"
       },
-      "count": 51
+      "count": 52
     },
     {
       "id": "buzki",
@@ -97,7 +97,7 @@
         "ja": "どうぶつのかお",
         "zh": "动物脸蛋"
       },
-      "count": 54
+      "count": 55
     },
     {
       "id": "jedzenie",
@@ -166,7 +166,7 @@
         "ja": "おうち・まち",
         "zh": "房屋与场所"
       },
-      "count": 54
+      "count": 55
     },
     {
       "id": "pojazdy",
@@ -189,7 +189,7 @@
         "ja": "のりもの",
         "zh": "交通工具"
       },
-      "count": 50
+      "count": 51
     },
     {
       "id": "ubrania",
@@ -281,7 +281,7 @@
         "ja": "うみのいきもの",
         "zh": "海洋动物"
       },
-      "count": 49
+      "count": 50
     },
     {
       "id": "owady",
@@ -350,7 +350,7 @@
         "ja": "うちゅう",
         "zh": "太空"
       },
-      "count": 50
+      "count": 52
     },
     {
       "id": "muzyka",
@@ -373,7 +373,7 @@
         "ja": "おんがく",
         "zh": "音乐"
       },
-      "count": 48
+      "count": 49
     },
     {
       "id": "emocje",
@@ -419,7 +419,7 @@
         "ja": "おいわい",
         "zh": "节日与庆祝"
       },
-      "count": 54
+      "count": 55
     },
     {
       "id": "sport",
@@ -1922,6 +1922,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-tygrysiatka.svg",
       "site_svg_url": "https://pastelki.club/files/buzka-tygrysiatka/buzka-tygrysiatka-v2.svg",
       "site_png_url": "https://pastelki.club/files/buzka-tygrysiatka/buzka-tygrysiatka-v2.png"
+    },
+    {
+      "slug": "buzka-wielblada",
+      "title": {
+        "pl": "buźka wielbłąda",
+        "en": "camel face",
+        "de": "Kamelgesicht",
+        "fr": "tête de chameau",
+        "es": "carita de camello",
+        "it": "musetto di cammello",
+        "pt": "carinha de camelo",
+        "nl": "kamelenkopje",
+        "uk": "мордочка верблюда",
+        "cs": "hlava velblouda",
+        "sk": "hlava ťavy",
+        "sv": "kamelansikte",
+        "ro": "față de cămilă",
+        "hu": "tevearc",
+        "tr": "deve yüzü",
+        "ja": "ラクダのかお",
+        "zh": "骆驼脸"
+      },
+      "category": "buzki",
+      "tags_pl": [
+        "wielbłąd",
+        "buźka",
+        "zwierzęta",
+        "pustynia",
+        "rzęsy"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-26T19:02:38.918280",
+      "license": "MIT",
+      "file": "svg/buzki/buzka-wielblada.svg",
+      "bytes": 2244,
+      "sha256": "a382736872bb6179e2037ffb1a0e628a81848b001679267d5b44b2827c3036c1",
+      "page_url": "https://pastelki.club/en/image/buzka-wielblada",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-wielblada.svg",
+      "site_svg_url": "https://pastelki.club/files/buzka-wielblada/buzka-wielblada-v1.svg",
+      "site_png_url": "https://pastelki.club/files/buzka-wielblada/buzka-wielblada-v1.png"
     },
     {
       "slug": "buzka-wiewiorki",
@@ -9104,6 +9146,49 @@
       "site_png_url": "https://pastelki.club/files/ptaszek-w-gniezdzie/ptaszek-w-gniezdzie-v1.png"
     },
     {
+      "slug": "remiza-strazacka",
+      "title": {
+        "pl": "remiza strażacka",
+        "en": "fire station",
+        "de": "Feuerwache",
+        "fr": "caserne de pompiers",
+        "es": "parque de bomberos",
+        "it": "caserma dei pompieri",
+        "pt": "quartel dos bombeiros",
+        "nl": "brandweerkazerne",
+        "uk": "пожежна частина",
+        "cs": "hasičská zbrojnice",
+        "sk": "hasičská zbrojnica",
+        "sv": "brandstation",
+        "ro": "stația de pompieri",
+        "hu": "tűzoltóállomás",
+        "tr": "itfaiye binası",
+        "ja": "しょうぼうしょ",
+        "zh": "消防站"
+      },
+      "category": "domki",
+      "tags_pl": [
+        "remiza",
+        "straż pożarna",
+        "budynek",
+        "brama",
+        "dzwonek",
+        "wieża"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-26T19:02:40.755347",
+      "license": "MIT",
+      "file": "svg/domki/remiza-strazacka.svg",
+      "bytes": 922,
+      "sha256": "cdbebb3f48d50c5de1550f99cc50c5885aed3629a6fb6785eaee48fff9c3c266",
+      "page_url": "https://pastelki.club/en/image/remiza-strazacka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/remiza-strazacka.svg",
+      "site_svg_url": "https://pastelki.club/files/remiza-strazacka/remiza-strazacka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/remiza-strazacka/remiza-strazacka-v1.png"
+    },
+    {
       "slug": "sklep",
       "title": {
         "pl": "sklep",
@@ -14610,6 +14695,89 @@
       "site_png_url": "https://pastelki.club/files/pomaranczowa-planeta-z-ksiezycem/pomaranczowa-planeta-z-ksiezycem-v1.png"
     },
     {
+      "slug": "prom-kosmiczny",
+      "title": {
+        "pl": "prom kosmiczny",
+        "en": "space shuttle",
+        "de": "Spaceshuttle",
+        "fr": "navette spatiale",
+        "es": "transbordador espacial",
+        "it": "navetta spaziale",
+        "pt": "vaivém espacial",
+        "nl": "spaceshuttle",
+        "uk": "космічний шатл",
+        "cs": "raketoplán",
+        "sk": "raketoplán",
+        "sv": "rymdfärja",
+        "ro": "naveta spațială",
+        "hu": "űrrepülőgép",
+        "tr": "uzay mekiği",
+        "ja": "スペースシャトル",
+        "zh": "航天飞机"
+      },
+      "category": "kosmos",
+      "tags_pl": [
+        "prom kosmiczny",
+        "kosmos",
+        "pojazd",
+        "lot",
+        "statek kosmiczny"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2026-12-26T19:02:20.703881",
+      "license": "MIT",
+      "file": "svg/kosmos/prom-kosmiczny.svg",
+      "bytes": 1369,
+      "sha256": "415b4c90705e2e1ee466c0bf1ddca650df2a53629cfa28f21ab64a61ac25a2aa",
+      "page_url": "https://pastelki.club/en/image/prom-kosmiczny",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/kosmos/prom-kosmiczny.svg",
+      "site_svg_url": "https://pastelki.club/files/prom-kosmiczny/prom-kosmiczny-v1.svg",
+      "site_png_url": "https://pastelki.club/files/prom-kosmiczny/prom-kosmiczny-v1.png"
+    },
+    {
+      "slug": "rekawica-astronauty",
+      "title": {
+        "pl": "rękawica astronauty",
+        "en": "astronaut glove",
+        "de": "Astronautenhandschuh",
+        "fr": "gant d'astronaute",
+        "es": "guante de astronauta",
+        "it": "guanto da astronauta",
+        "pt": "luva de astronauta",
+        "nl": "astronautenhandschoen",
+        "uk": "рукавиця космонавта",
+        "cs": "rukavice astronauta",
+        "sk": "rukavica astronauta",
+        "sv": "astronauthandske",
+        "ro": "mănușă de astronaut",
+        "hu": "űrhajóskesztyű",
+        "tr": "astronot eldiveni",
+        "ja": "うちゅうひこうしの てぶくろ",
+        "zh": "宇航员手套"
+      },
+      "category": "kosmos",
+      "tags_pl": [
+        "kosmos",
+        "astronauta",
+        "rękawica",
+        "skafander"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2026-12-26T19:02:46.345718",
+      "license": "MIT",
+      "file": "svg/kosmos/rekawica-astronauty.svg",
+      "bytes": 1874,
+      "sha256": "c159a7e4394a68fbee7481cdb0adf0e43c3f55674b7d16956b6674769ff03991",
+      "page_url": "https://pastelki.club/en/image/rekawica-astronauty",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/kosmos/rekawica-astronauty.svg",
+      "site_svg_url": "https://pastelki.club/files/rekawica-astronauty/rekawica-astronauty-v1.svg",
+      "site_png_url": "https://pastelki.club/files/rekawica-astronauty/rekawica-astronauty-v1.png"
+    },
+    {
       "slug": "satelita",
       "title": {
         "pl": "satelita",
@@ -16070,6 +16238,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/maluchy/lamb.svg",
       "site_svg_url": "https://pastelki.club/files/lamb/lamb-v3.svg",
       "site_png_url": "https://pastelki.club/files/lamb/lamb-v3.png"
+    },
+    {
+      "slug": "leniwiec-maluch",
+      "title": {
+        "pl": "leniwiec maluch",
+        "en": "Baby sloth",
+        "de": "Faultierbaby",
+        "fr": "Bébé paresseux",
+        "es": "Bebé perezoso",
+        "it": "Cucciolo di bradipo",
+        "pt": "Bebé preguiça",
+        "nl": "Babyluiaard",
+        "uk": "Малюк лінивця",
+        "cs": "Mládě lenochoda",
+        "sk": "Mláďa leňochoda",
+        "sv": "Sengångarunge",
+        "ro": "Pui de leneș",
+        "hu": "Lajhárbébi",
+        "tr": "Yavru tembel hayvan",
+        "ja": "なまけものの あかちゃん",
+        "zh": "树懒宝宝"
+      },
+      "category": "maluchy",
+      "tags_pl": [
+        "leniwiec",
+        "maluch",
+        "zwierzątko",
+        "pazurki",
+        "las tropikalny"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-26T19:02:32.710757",
+      "license": "MIT",
+      "file": "svg/maluchy/leniwiec-maluch.svg",
+      "bytes": 3079,
+      "sha256": "6f887b8f819affbf29bc81537f2a4ca3b29e94202b296d50daab8000e194f960",
+      "page_url": "https://pastelki.club/en/image/leniwiec-maluch",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/maluchy/leniwiec-maluch.svg",
+      "site_svg_url": "https://pastelki.club/files/leniwiec-maluch/leniwiec-maluch-v1.svg",
+      "site_png_url": "https://pastelki.club/files/leniwiec-maluch/leniwiec-maluch-v1.png"
     },
     {
       "slug": "losiatko",
@@ -18698,6 +18908,48 @@
       "site_png_url": "https://pastelki.club/files/ryba-morska/ryba-morska-v1.png"
     },
     {
+      "slug": "ryba-pila",
+      "title": {
+        "pl": "ryba piła",
+        "en": "sawfish",
+        "de": "Sägefisch",
+        "fr": "poisson-scie",
+        "es": "pez sierra",
+        "it": "pesce sega",
+        "pt": "peixe-serra",
+        "nl": "zaagvis",
+        "uk": "риба-пилка",
+        "cs": "piloun",
+        "sk": "piliar",
+        "sv": "sågfisk",
+        "ro": "pește-fierăstrău",
+        "hu": "fűrészhal",
+        "tr": "testere balığı",
+        "ja": "ノコギリエイ",
+        "zh": "锯鳐"
+      },
+      "category": "morze",
+      "tags_pl": [
+        "ryba piła",
+        "ryba",
+        "morze",
+        "ocean",
+        "ząbki"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-26T19:02:32.053744",
+      "license": "MIT",
+      "file": "svg/morze/ryba-pila.svg",
+      "bytes": 2018,
+      "sha256": "9f5d8be1f2bf1979296f832c5e395f5859fc96563ac248758c9c366879ea5ea6",
+      "page_url": "https://pastelki.club/en/image/ryba-pila",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/morze/ryba-pila.svg",
+      "site_svg_url": "https://pastelki.club/files/ryba-pila/ryba-pila-v1.svg",
+      "site_png_url": "https://pastelki.club/files/ryba-pila/ryba-pila-v1.png"
+    },
+    {
       "slug": "rybka-blazenek",
       "title": {
         "pl": "rybka błazenek",
@@ -20468,6 +20720,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/nutka.svg",
       "site_svg_url": "https://pastelki.club/files/nutka/nutka-v1.svg",
       "site_png_url": "https://pastelki.club/files/nutka/nutka-v1.png"
+    },
+    {
+      "slug": "organy",
+      "title": {
+        "pl": "organy",
+        "en": "organ",
+        "de": "Orgel",
+        "fr": "orgue",
+        "es": "órgano",
+        "it": "organo",
+        "pt": "órgão",
+        "nl": "orgel",
+        "uk": "орган",
+        "cs": "varhany",
+        "sk": "organ",
+        "sv": "orgel",
+        "ro": "orgă",
+        "hu": "orgona",
+        "tr": "org",
+        "ja": "オルガン",
+        "zh": "管风琴"
+      },
+      "category": "muzyka",
+      "tags_pl": [
+        "organy",
+        "instrument",
+        "muzyka",
+        "piszczałki",
+        "klawisze"
+      ],
+      "color": "purple",
+      "color_hex": "#9B6BC9",
+      "version": 1,
+      "updated_at": "2026-12-26T19:02:22.118254",
+      "license": "MIT",
+      "file": "svg/muzyka/organy.svg",
+      "bytes": 1310,
+      "sha256": "9ac86427d7bf3e235b620ba502e312d874983da83f8a2f2885c72851868e9841",
+      "page_url": "https://pastelki.club/en/image/organy",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/organy.svg",
+      "site_svg_url": "https://pastelki.club/files/organy/organy-v1.svg",
+      "site_png_url": "https://pastelki.club/files/organy/organy-v1.png"
     },
     {
       "slug": "pianino",
@@ -28385,6 +28679,48 @@
       "site_png_url": "https://pastelki.club/files/wywrotka/wywrotka-v1.png"
     },
     {
+      "slug": "zamiatarka",
+      "title": {
+        "pl": "zamiatarka",
+        "en": "street sweeper",
+        "de": "Kehrmaschine",
+        "fr": "balayeuse",
+        "es": "barredora",
+        "it": "spazzatrice",
+        "pt": "varredora",
+        "nl": "veegwagen",
+        "uk": "підмітальна машина",
+        "cs": "zametací vůz",
+        "sk": "zametacie auto",
+        "sv": "sopmaskin",
+        "ro": "mașină de măturat",
+        "hu": "seprőgép",
+        "tr": "süpürme aracı",
+        "ja": "どうろそうじしゃ",
+        "zh": "扫地车"
+      },
+      "category": "pojazdy",
+      "tags_pl": [
+        "zamiatarka",
+        "pojazd",
+        "szczotka",
+        "ulica",
+        "sprzątanie"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-26T19:02:42.287953",
+      "license": "MIT",
+      "file": "svg/pojazdy/zamiatarka.svg",
+      "bytes": 1825,
+      "sha256": "70efe7bf323145da86c67f3b019adbb638165a1fefe71937eb0f7fa6ad2f8a5a",
+      "page_url": "https://pastelki.club/en/image/zamiatarka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/zamiatarka.svg",
+      "site_svg_url": "https://pastelki.club/files/zamiatarka/zamiatarka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/zamiatarka/zamiatarka-v1.png"
+    },
+    {
       "slug": "zolta-ciezarowka",
       "title": {
         "pl": "żółta ciężarówka",
@@ -32023,6 +32359,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/kapelusz-czarodzieja.svg",
       "site_svg_url": "https://pastelki.club/files/kapelusz-czarodzieja/kapelusz-czarodzieja-v1.svg",
       "site_png_url": "https://pastelki.club/files/kapelusz-czarodzieja/kapelusz-czarodzieja-v1.png"
+    },
+    {
+      "slug": "kokarda",
+      "title": {
+        "pl": "kokarda",
+        "en": "bow",
+        "de": "Schleife",
+        "fr": "nœud",
+        "es": "lazo",
+        "it": "fiocco",
+        "pt": "laço",
+        "nl": "strik",
+        "uk": "бантик",
+        "cs": "mašle",
+        "sk": "mašľa",
+        "sv": "rosett",
+        "ro": "fundă",
+        "hu": "masni",
+        "tr": "fiyonk",
+        "ja": "リボン",
+        "zh": "蝴蝶结"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "kokarda",
+        "wstążka",
+        "ozdoba",
+        "prezent",
+        "przyjęcie"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-12-26T19:02:43.481869",
+      "license": "MIT",
+      "file": "svg/swieta/kokarda.svg",
+      "bytes": 876,
+      "sha256": "56522f3997c5cd5c4382c2ed86c67d31153a9f813650753d02b9d267e9f805fe",
+      "page_url": "https://pastelki.club/en/image/kokarda",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/kokarda.svg",
+      "site_svg_url": "https://pastelki.club/files/kokarda/kokarda-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kokarda/kokarda-v1.png"
     },
     {
       "slug": "kolorowy-baner-z-choragiewkami",
