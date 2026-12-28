@@ -4,19 +4,19 @@
 
 | Category | | Pictures |
 |---|---|--:|
-| [Animals](zwierzeta.md) | Zwierzęta | 119 |
-| [Baby animals](maluchy.md) | Zwierzęce maluchy | 52 |
-| [Animal faces](buzki.md) | Zwierzęce buźki | 55 |
+| [Animals](zwierzeta.md) | Zwierzęta | 123 |
+| [Baby animals](maluchy.md) | Zwierzęce maluchy | 53 |
+| [Animal faces](buzki.md) | Zwierzęce buźki | 56 |
 | [Food](jedzenie.md) | Jedzenie | 60 |
-| [Nature & weather](natura.md) | Natura i pogoda | 78 |
-| [Houses & places](domki.md) | Domki i miejsca | 55 |
-| [Vehicles](pojazdy.md) | Pojazdy | 51 |
-| [Clothes](ubrania.md) | Ubranka | 54 |
-| [At home](dom.md) | W domu | 86 |
-| [Toys](zabawki.md) | Zabawki | 51 |
-| [Sea creatures](morze.md) | Morskie stworzenia | 50 |
+| [Nature & weather](natura.md) | Natura i pogoda | 88 |
+| [Houses & places](domki.md) | Domki i miejsca | 56 |
+| [Vehicles](pojazdy.md) | Pojazdy | 54 |
+| [Clothes](ubrania.md) | Ubranka | 55 |
+| [At home](dom.md) | W domu | 88 |
+| [Toys](zabawki.md) | Zabawki | 52 |
+| [Sea creatures](morze.md) | Morskie stworzenia | 51 |
 | [Bugs & insects](owady.md) | Owady i robaczki | 47 |
-| [Dinosaurs](dinozaury.md) | Dinozaury | 30 |
+| [Dinosaurs](dinozaury.md) | Dinozaury | 31 |
 | [Space](kosmos.md) | Kosmos | 52 |
 | [Music](muzyka.md) | Muzyka | 49 |
 | [Faces & feelings](emocje.md) | Buzie i emocje | 16 |

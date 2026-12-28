@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 1018,
+  "count": 1044,
   "categories": [
     {
       "id": "zwierzeta",
@@ -51,7 +51,7 @@
         "ja": "どうぶつ",
         "zh": "动物"
       },
-      "count": 119
+      "count": 123
     },
     {
       "id": "maluchy",
@@ -74,7 +74,7 @@
         "ja": "どうぶつの赤ちゃん",
         "zh": "动物宝宝"
       },
-      "count": 52
+      "count": 53
     },
     {
       "id": "buzki",
@@ -97,7 +97,7 @@
         "ja": "どうぶつのかお",
         "zh": "动物脸蛋"
       },
-      "count": 55
+      "count": 56
     },
     {
       "id": "jedzenie",
@@ -143,7 +143,7 @@
         "ja": "しぜん・てんき",
         "zh": "自然与天气"
       },
-      "count": 78
+      "count": 88
     },
     {
       "id": "domki",
@@ -166,7 +166,7 @@
         "ja": "おうち・まち",
         "zh": "房屋与场所"
       },
-      "count": 55
+      "count": 56
     },
     {
       "id": "pojazdy",
@@ -189,7 +189,7 @@
         "ja": "のりもの",
         "zh": "交通工具"
       },
-      "count": 51
+      "count": 54
     },
     {
       "id": "ubrania",
@@ -212,7 +212,7 @@
         "ja": "ようふく",
         "zh": "衣服"
       },
-      "count": 54
+      "count": 55
     },
     {
       "id": "dom",
@@ -235,7 +235,7 @@
         "ja": "おうちのなか",
         "zh": "家里"
       },
-      "count": 86
+      "count": 88
     },
     {
       "id": "zabawki",
@@ -258,7 +258,7 @@
         "ja": "おもちゃ",
         "zh": "玩具"
       },
-      "count": 51
+      "count": 52
     },
     {
       "id": "morze",
@@ -281,7 +281,7 @@
         "ja": "うみのいきもの",
         "zh": "海洋动物"
       },
-      "count": 50
+      "count": 51
     },
     {
       "id": "owady",
@@ -327,7 +327,7 @@
         "ja": "きょうりゅう",
         "zh": "恐龙"
       },
-      "count": 30
+      "count": 31
     },
     {
       "id": "kosmos",
@@ -726,6 +726,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-hipopotama.svg",
       "site_svg_url": "https://pastelki.club/files/buzka-hipopotama/buzka-hipopotama-v1.svg",
       "site_png_url": "https://pastelki.club/files/buzka-hipopotama/buzka-hipopotama-v1.png"
+    },
+    {
+      "slug": "buzka-jednorozca",
+      "title": {
+        "pl": "buźka jednorożca",
+        "en": "unicorn face",
+        "de": "Einhorngesicht",
+        "fr": "tête de licorne",
+        "es": "carita de unicornio",
+        "it": "musetto di unicorno",
+        "pt": "carinha de unicórnio",
+        "nl": "eenhoornkopje",
+        "uk": "мордочка єдинорога",
+        "cs": "hlava jednorožce",
+        "sk": "hlava jednorožca",
+        "sv": "enhörningsansikte",
+        "ro": "față de unicorn",
+        "hu": "unikornisfej",
+        "tr": "tek boynuzlu at yüzü",
+        "ja": "ユニコーンのかお",
+        "zh": "独角兽的脸"
+      },
+      "category": "buzki",
+      "tags_pl": [
+        "jednorożec",
+        "buźka",
+        "róg",
+        "tęczowa grzywa",
+        "bajkowe zwierzę"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2026-12-27T15:19:46.012226",
+      "license": "MIT",
+      "file": "svg/buzki/buzka-jednorozca.svg",
+      "bytes": 2479,
+      "sha256": "78cf26adb7ed9f1c4217c4f6da54c4645af82c946194f51418d6cce912424b0a",
+      "page_url": "https://pastelki.club/en/image/buzka-jednorozca",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-jednorozca.svg",
+      "site_svg_url": "https://pastelki.club/files/buzka-jednorozca/buzka-jednorozca-v1.svg",
+      "site_png_url": "https://pastelki.club/files/buzka-jednorozca/buzka-jednorozca-v1.png"
     },
     {
       "slug": "buzka-jeza",
@@ -3918,6 +3960,48 @@
       "site_png_url": "https://pastelki.club/files/stegozaur/stegozaur-v2.png"
     },
     {
+      "slug": "styrakozaur",
+      "title": {
+        "pl": "styrakozaur",
+        "en": "styracosaurus",
+        "de": "Styracosaurus",
+        "fr": "styracosaure",
+        "es": "estiracosaurio",
+        "it": "stiracosauro",
+        "pt": "estiracossauro",
+        "nl": "styracosaurus",
+        "uk": "стиракозавр",
+        "cs": "styrakosaurus",
+        "sk": "styrakosaurus",
+        "sv": "styrakosaurus",
+        "ro": "styracosaurus",
+        "hu": "sztirakoszaurusz",
+        "tr": "stirakozor",
+        "ja": "スティラコサウルス",
+        "zh": "戟龙"
+      },
+      "category": "dinozaury",
+      "tags_pl": [
+        "styrakozaur",
+        "dinozaur",
+        "kryza",
+        "róg",
+        "kolce"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-27T15:19:38.449994",
+      "license": "MIT",
+      "file": "svg/dinozaury/styrakozaur.svg",
+      "bytes": 1684,
+      "sha256": "347c6e9c66b84d987a37a26e73511a8b14d6a356f27f232aa164d801470534cd",
+      "page_url": "https://pastelki.club/en/image/styrakozaur",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dinozaury/styrakozaur.svg",
+      "site_svg_url": "https://pastelki.club/files/styrakozaur/styrakozaur-v1.svg",
+      "site_png_url": "https://pastelki.club/files/styrakozaur/styrakozaur-v1.png"
+    },
+    {
       "slug": "triceratops",
       "title": {
         "pl": "triceratops",
@@ -5819,6 +5903,47 @@
       "site_png_url": "https://pastelki.club/files/miseczka-z-woda/miseczka-z-woda-v1.png"
     },
     {
+      "slug": "miska-z-woda-i-lyzeczka",
+      "title": {
+        "pl": "miska z wodą i łyżeczką",
+        "en": "a bowl of water with a spoon",
+        "de": "a bowl of water with a spoon",
+        "fr": "a bowl of water with a spoon",
+        "es": "a bowl of water with a spoon",
+        "it": "a bowl of water with a spoon",
+        "pt": "a bowl of water with a spoon",
+        "nl": "a bowl of water with a spoon",
+        "uk": "a bowl of water with a spoon",
+        "cs": "a bowl of water with a spoon",
+        "sk": "a bowl of water with a spoon",
+        "sv": "a bowl of water with a spoon",
+        "ro": "a bowl of water with a spoon",
+        "hu": "a bowl of water with a spoon",
+        "tr": "a bowl of water with a spoon",
+        "ja": "a bowl of water with a spoon",
+        "zh": "a bowl of water with a spoon"
+      },
+      "category": "dom",
+      "tags_pl": [
+        "miska",
+        "woda",
+        "łyżeczka",
+        "doświadczenie"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-27T15:20:20.383567",
+      "license": "MIT",
+      "file": "svg/dom/miska-z-woda-i-lyzeczka.svg",
+      "bytes": 766,
+      "sha256": "9f117782944e4a502b14e56675ac5cb9cf34ef30650dabb8494895e3af4c2aa3",
+      "page_url": "https://pastelki.club/en/image/miska-z-woda-i-lyzeczka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/miska-z-woda-i-lyzeczka.svg",
+      "site_svg_url": "https://pastelki.club/files/miska-z-woda-i-lyzeczka/miska-z-woda-i-lyzeczka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/miska-z-woda-i-lyzeczka/miska-z-woda-i-lyzeczka-v1.png"
+    },
+    {
       "slug": "mydelniczka-z-bankami",
       "title": {
         "pl": "mydelniczka z bańkami",
@@ -5945,6 +6070,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/nozyczki.svg",
       "site_svg_url": "https://pastelki.club/files/nozyczki/nozyczki-v1.svg",
       "site_png_url": "https://pastelki.club/files/nozyczki/nozyczki-v1.png"
+    },
+    {
+      "slug": "okno-z-ksiezycem",
+      "title": {
+        "pl": "okno z księżycem",
+        "en": "window with the moon",
+        "de": "Fenster mit Mond",
+        "fr": "fenêtre avec la lune",
+        "es": "ventana con luna",
+        "it": "finestra con la luna",
+        "pt": "janela com a lua",
+        "nl": "raam met de maan",
+        "uk": "вікно з місяцем",
+        "cs": "okno s měsícem",
+        "sk": "okno s mesiacom",
+        "sv": "fönster med måne",
+        "ro": "fereastră cu lună",
+        "hu": "ablak holddal",
+        "tr": "aylı pencere",
+        "ja": "おつきさまのまど",
+        "zh": "月亮窗户"
+      },
+      "category": "dom",
+      "tags_pl": [
+        "okno",
+        "księżyc",
+        "noc",
+        "gwiazdka",
+        "firanki",
+        "dom"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 2,
+      "updated_at": "2026-12-27T17:35:55.688126",
+      "license": "MIT",
+      "file": "svg/dom/okno-z-ksiezycem.svg",
+      "bytes": 1593,
+      "sha256": "9e9ad7d49ae75a0a46bd96f7d42038ecf7ddb2c781c6a6455b621dee38aaa7e3",
+      "page_url": "https://pastelki.club/en/image/okno-z-ksiezycem",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/okno-z-ksiezycem.svg",
+      "site_svg_url": "https://pastelki.club/files/okno-z-ksiezycem/okno-z-ksiezycem-v2.svg",
+      "site_png_url": "https://pastelki.club/files/okno-z-ksiezycem/okno-z-ksiezycem-v2.png"
     },
     {
       "slug": "okno-zima",
@@ -8345,6 +8513,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/iglo.svg",
       "site_svg_url": "https://pastelki.club/files/iglo/iglo-v1.svg",
       "site_png_url": "https://pastelki.club/files/iglo/iglo-v1.png"
+    },
+    {
+      "slug": "jaskinia",
+      "title": {
+        "pl": "jaskinia",
+        "en": "cave",
+        "de": "Höhle",
+        "fr": "grotte",
+        "es": "cueva",
+        "it": "grotta",
+        "pt": "caverna",
+        "nl": "grot",
+        "uk": "печера",
+        "cs": "jeskyně",
+        "sk": "jaskyňa",
+        "sv": "grotta",
+        "ro": "peșteră",
+        "hu": "barlang",
+        "tr": "mağara",
+        "ja": "どうくつ",
+        "zh": "山洞"
+      },
+      "category": "domki",
+      "tags_pl": [
+        "jaskinia",
+        "skała",
+        "grota",
+        "góry",
+        "kryjówka"
+      ],
+      "color": "grey",
+      "color_hex": "#A3A7AE",
+      "version": 1,
+      "updated_at": "2026-12-27T15:19:42.056422",
+      "license": "MIT",
+      "file": "svg/domki/jaskinia.svg",
+      "bytes": 911,
+      "sha256": "b76e40a0d74529cdb20cf409af02e540a50535751a9290cf868672a4d46ebc00",
+      "page_url": "https://pastelki.club/en/image/jaskinia",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/jaskinia.svg",
+      "site_svg_url": "https://pastelki.club/files/jaskinia/jaskinia-v1.svg",
+      "site_png_url": "https://pastelki.club/files/jaskinia/jaskinia-v1.png"
     },
     {
       "slug": "kapliczka",
@@ -16918,6 +17128,48 @@
       "site_png_url": "https://pastelki.club/files/nosorozatko/nosorozatko-v1.png"
     },
     {
+      "slug": "osiolek-maluch",
+      "title": {
+        "pl": "osiołek maluch",
+        "en": "Baby donkey",
+        "de": "Eselchen",
+        "fr": "Ânon",
+        "es": "Burrito",
+        "it": "Asinello",
+        "pt": "Burrinho",
+        "nl": "Ezeltje",
+        "uk": "Віслючок",
+        "cs": "Oslík",
+        "sk": "Oslík",
+        "sv": "Åsneföl",
+        "ro": "Măgăruș",
+        "hu": "Kiscsacsi",
+        "tr": "Sıpa",
+        "ja": "ロバの赤ちゃん",
+        "zh": "小毛驴"
+      },
+      "category": "maluchy",
+      "tags_pl": [
+        "osiołek",
+        "maluch",
+        "zwierzęta",
+        "uszy",
+        "gospodarstwo"
+      ],
+      "color": "grey",
+      "color_hex": "#A3A7AE",
+      "version": 1,
+      "updated_at": "2026-12-27T15:19:53.578144",
+      "license": "MIT",
+      "file": "svg/maluchy/osiolek-maluch.svg",
+      "bytes": 2520,
+      "sha256": "f277f85caed40d96fbc2e45f7634ae7ec768caca32002914f0fc6b466ddb4d69",
+      "page_url": "https://pastelki.club/en/image/osiolek-maluch",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/maluchy/osiolek-maluch.svg",
+      "site_svg_url": "https://pastelki.club/files/osiolek-maluch/osiolek-maluch-v1.svg",
+      "site_png_url": "https://pastelki.club/files/osiolek-maluch/osiolek-maluch-v1.png"
+    },
+    {
       "slug": "pluszowy-zajac",
       "title": {
         "pl": "pluszowy zając",
@@ -17553,6 +17805,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/morze/fala.svg",
       "site_svg_url": "https://pastelki.club/files/fala/fala-v1.svg",
       "site_png_url": "https://pastelki.club/files/fala/fala-v1.png"
+    },
+    {
+      "slug": "fladra",
+      "title": {
+        "pl": "flądra",
+        "en": "flounder",
+        "de": "Flunder",
+        "fr": "flet",
+        "es": "platija",
+        "it": "passera di mare",
+        "pt": "solha",
+        "nl": "bot",
+        "uk": "камбала",
+        "cs": "platýs",
+        "sk": "platesa",
+        "sv": "flundra",
+        "ro": "cambulă",
+        "hu": "lepényhal",
+        "tr": "pisi balığı",
+        "ja": "カレイ",
+        "zh": "比目鱼"
+      },
+      "category": "morze",
+      "tags_pl": [
+        "flądra",
+        "ryba",
+        "morze",
+        "płetwy",
+        "kropki"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-27T15:19:39.538188",
+      "license": "MIT",
+      "file": "svg/morze/fladra.svg",
+      "bytes": 1881,
+      "sha256": "7a368ca96299fe6d0a13cc3fb8739f1873292f86fb49193b52a541b4240b7da4",
+      "page_url": "https://pastelki.club/en/image/fladra",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/morze/fladra.svg",
+      "site_svg_url": "https://pastelki.club/files/fladra/fladra-v1.svg",
+      "site_png_url": "https://pastelki.club/files/fladra/fladra-v1.png"
     },
     {
       "slug": "gwiazdka-morska-z-usmiechem",
@@ -21968,6 +22262,48 @@
       "site_png_url": "https://pastelki.club/files/galazka-jarzebiny/galazka-jarzebiny-v1.png"
     },
     {
+      "slug": "galazka-swierku",
+      "title": {
+        "pl": "gałązka świerku",
+        "en": "spruce twig",
+        "de": "spruce twig",
+        "fr": "spruce twig",
+        "es": "spruce twig",
+        "it": "spruce twig",
+        "pt": "spruce twig",
+        "nl": "spruce twig",
+        "uk": "spruce twig",
+        "cs": "spruce twig",
+        "sk": "spruce twig",
+        "sv": "spruce twig",
+        "ro": "spruce twig",
+        "hu": "spruce twig",
+        "tr": "spruce twig",
+        "ja": "spruce twig",
+        "zh": "spruce twig"
+      },
+      "category": "natura",
+      "tags_pl": [
+        "świerk",
+        "igły",
+        "choinka",
+        "las",
+        "zima"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-27T15:19:57.517489",
+      "license": "MIT",
+      "file": "svg/natura/galazka-swierku.svg",
+      "bytes": 3417,
+      "sha256": "562f3bf740b1f792ed14676aa1a566f958cfd316047ba02b2dc897139ac1c15c",
+      "page_url": "https://pastelki.club/en/image/galazka-swierku",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/natura/galazka-swierku.svg",
+      "site_svg_url": "https://pastelki.club/files/galazka-swierku/galazka-swierku-v1.svg",
+      "site_png_url": "https://pastelki.club/files/galazka-swierku/galazka-swierku-v1.png"
+    },
+    {
       "slug": "grazel",
       "title": {
         "pl": "Grążel",
@@ -22679,6 +23015,48 @@
       "site_png_url": "https://pastelki.club/files/kielek/kielek-v1.png"
     },
     {
+      "slug": "kloda-drewna",
+      "title": {
+        "pl": "kłoda drewna",
+        "en": "wooden log",
+        "de": "wooden log",
+        "fr": "wooden log",
+        "es": "wooden log",
+        "it": "wooden log",
+        "pt": "wooden log",
+        "nl": "wooden log",
+        "uk": "wooden log",
+        "cs": "wooden log",
+        "sk": "wooden log",
+        "sv": "wooden log",
+        "ro": "wooden log",
+        "hu": "wooden log",
+        "tr": "wooden log",
+        "ja": "wooden log",
+        "zh": "wooden log"
+      },
+      "category": "natura",
+      "tags_pl": [
+        "kłoda",
+        "drewno",
+        "las",
+        "pień",
+        "natura"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-27T15:20:17.867013",
+      "license": "MIT",
+      "file": "svg/natura/kloda-drewna.svg",
+      "bytes": 628,
+      "sha256": "1550095e661f69b792e2eafc2bf37670a361f190bccaa582cd11933e0ec5c025",
+      "page_url": "https://pastelki.club/en/image/kloda-drewna",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/natura/kloda-drewna.svg",
+      "site_svg_url": "https://pastelki.club/files/kloda-drewna/kloda-drewna-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kloda-drewna/kloda-drewna-v1.png"
+    },
+    {
       "slug": "klosy-pszenicy",
       "title": {
         "pl": "kłosy pszenicy",
@@ -22849,6 +23227,48 @@
       "site_png_url": "https://pastelki.club/files/kropla-nektaru/kropla-nektaru-v1.png"
     },
     {
+      "slug": "krysztalek-lodu",
+      "title": {
+        "pl": "kryształek lodu",
+        "en": "ice crystal",
+        "de": "ice crystal",
+        "fr": "ice crystal",
+        "es": "ice crystal",
+        "it": "ice crystal",
+        "pt": "ice crystal",
+        "nl": "ice crystal",
+        "uk": "ice crystal",
+        "cs": "ice crystal",
+        "sk": "ice crystal",
+        "sv": "ice crystal",
+        "ro": "ice crystal",
+        "hu": "ice crystal",
+        "tr": "ice crystal",
+        "ja": "ice crystal",
+        "zh": "ice crystal"
+      },
+      "category": "natura",
+      "tags_pl": [
+        "lód",
+        "kryształek",
+        "śnieg",
+        "zima",
+        "mróz"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-27T15:19:37.153666",
+      "license": "MIT",
+      "file": "svg/natura/krysztalek-lodu.svg",
+      "bytes": 607,
+      "sha256": "26d67c178d4a083c18c2e39d07259c224642ee82fa0cddd7def9f2ca4ae51130",
+      "page_url": "https://pastelki.club/en/image/krysztalek-lodu",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/natura/krysztalek-lodu.svg",
+      "site_svg_url": "https://pastelki.club/files/krysztalek-lodu/krysztalek-lodu-v1.svg",
+      "site_png_url": "https://pastelki.club/files/krysztalek-lodu/krysztalek-lodu-v1.png"
+    },
+    {
       "slug": "krzak-z-czerwonymi-owocami",
       "title": {
         "pl": "krzak z czerwonymi owocami",
@@ -22931,6 +23351,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/natura/kupka-lisci.svg",
       "site_svg_url": "https://pastelki.club/files/kupka-lisci/kupka-lisci-v1.svg",
       "site_png_url": "https://pastelki.club/files/kupka-lisci/kupka-lisci-v1.png"
+    },
+    {
+      "slug": "kuznia-dzieciola",
+      "title": {
+        "pl": "szyszka w szparze drzewa",
+        "en": "pine cone in a tree",
+        "de": "Zapfen im Baum",
+        "fr": "pomme de pin dans un arbre",
+        "es": "piña en el árbol",
+        "it": "pigna nell'albero",
+        "pt": "pinha na árvore",
+        "nl": "dennenappel in de boom",
+        "uk": "шишка в дереві",
+        "cs": "šiška ve stromě",
+        "sk": "šiška v strome",
+        "sv": "kotte i trädet",
+        "ro": "con de brad în copac",
+        "hu": "toboz a fában",
+        "tr": "ağaçtaki kozalak",
+        "ja": "きにはさまった まつぼっくり",
+        "zh": "树缝里的松果"
+      },
+      "category": "natura",
+      "tags_pl": [
+        "szyszka",
+        "drzewo",
+        "las",
+        "przyroda",
+        "dziupla"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 2,
+      "updated_at": "2026-12-27T17:35:54.147280",
+      "license": "MIT",
+      "file": "svg/natura/kuznia-dzieciola.svg",
+      "bytes": 2116,
+      "sha256": "10d62069e12fd681991a1bfc12eb04fbdec5779a538b5b2e2786f82a37e8159b",
+      "page_url": "https://pastelki.club/en/image/kuznia-dzieciola",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/natura/kuznia-dzieciola.svg",
+      "site_svg_url": "https://pastelki.club/files/kuznia-dzieciola/kuznia-dzieciola-v2.svg",
+      "site_png_url": "https://pastelki.club/files/kuznia-dzieciola/kuznia-dzieciola-v2.png"
     },
     {
       "slug": "kwiat-jabloni",
@@ -23419,6 +23881,48 @@
       "site_png_url": "https://pastelki.club/files/muszelka/muszelka-v1.png"
     },
     {
+      "slug": "muszla-z-wieczkiem",
+      "title": {
+        "pl": "muszla z wieczkiem",
+        "en": "snail shell with a lid",
+        "de": "snail shell with a lid",
+        "fr": "snail shell with a lid",
+        "es": "snail shell with a lid",
+        "it": "snail shell with a lid",
+        "pt": "snail shell with a lid",
+        "nl": "snail shell with a lid",
+        "uk": "snail shell with a lid",
+        "cs": "snail shell with a lid",
+        "sk": "snail shell with a lid",
+        "sv": "snail shell with a lid",
+        "ro": "snail shell with a lid",
+        "hu": "snail shell with a lid",
+        "tr": "snail shell with a lid",
+        "ja": "snail shell with a lid",
+        "zh": "snail shell with a lid"
+      },
+      "category": "natura",
+      "tags_pl": [
+        "ślimak",
+        "muszla",
+        "winniczek",
+        "zima",
+        "natura"
+      ],
+      "color": "orange",
+      "color_hex": "#F28C38",
+      "version": 1,
+      "updated_at": "2026-12-27T15:20:23.057232",
+      "license": "MIT",
+      "file": "svg/natura/muszla-z-wieczkiem.svg",
+      "bytes": 1167,
+      "sha256": "6111f2c2642d8ddac40fb3e906155e17778a9691450803cbd332816b8a6d25f7",
+      "page_url": "https://pastelki.club/en/image/muszla-z-wieczkiem",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/natura/muszla-z-wieczkiem.svg",
+      "site_svg_url": "https://pastelki.club/files/muszla-z-wieczkiem/muszla-z-wieczkiem-v1.svg",
+      "site_png_url": "https://pastelki.club/files/muszla-z-wieczkiem/muszla-z-wieczkiem-v1.png"
+    },
+    {
       "slug": "nasionko",
       "title": {
         "pl": "nasionko",
@@ -23504,6 +24008,47 @@
       "site_png_url": "https://pastelki.club/files/neptun/neptun-v1.png"
     },
     {
+      "slug": "nozka-dzieciola",
+      "title": {
+        "pl": "nóżka dzięcioła na korze",
+        "en": "woodpecker's foot on bark",
+        "de": "woodpecker's foot on bark",
+        "fr": "woodpecker's foot on bark",
+        "es": "woodpecker's foot on bark",
+        "it": "woodpecker's foot on bark",
+        "pt": "woodpecker's foot on bark",
+        "nl": "woodpecker's foot on bark",
+        "uk": "woodpecker's foot on bark",
+        "cs": "woodpecker's foot on bark",
+        "sk": "woodpecker's foot on bark",
+        "sv": "woodpecker's foot on bark",
+        "ro": "woodpecker's foot on bark",
+        "hu": "woodpecker's foot on bark",
+        "tr": "woodpecker's foot on bark",
+        "ja": "woodpecker's foot on bark",
+        "zh": "woodpecker's foot on bark"
+      },
+      "category": "natura",
+      "tags_pl": [
+        "dzięcioł",
+        "pazurki",
+        "ptak",
+        "kora"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-27T15:19:34.702500",
+      "license": "MIT",
+      "file": "svg/natura/nozka-dzieciola.svg",
+      "bytes": 2565,
+      "sha256": "9a2079eb296a5bc19ec16cb8ab0355622a39af8bc76778ba9a0ff2df744bff54",
+      "page_url": "https://pastelki.club/en/image/nozka-dzieciola",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/natura/nozka-dzieciola.svg",
+      "site_svg_url": "https://pastelki.club/files/nozka-dzieciola/nozka-dzieciola-v1.svg",
+      "site_png_url": "https://pastelki.club/files/nozka-dzieciola/nozka-dzieciola-v1.png"
+    },
+    {
       "slug": "osniezony-szczyt",
       "title": {
         "pl": "ośnieżony szczyt",
@@ -23543,6 +24088,47 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/natura/osniezony-szczyt.svg",
       "site_svg_url": "https://pastelki.club/files/osniezony-szczyt/osniezony-szczyt-v1.svg",
       "site_png_url": "https://pastelki.club/files/osniezony-szczyt/osniezony-szczyt-v1.png"
+    },
+    {
+      "slug": "paczek-na-galazce",
+      "title": {
+        "pl": "pączek na gałązce",
+        "en": "leaf bud on a twig",
+        "de": "leaf bud on a twig",
+        "fr": "leaf bud on a twig",
+        "es": "leaf bud on a twig",
+        "it": "leaf bud on a twig",
+        "pt": "leaf bud on a twig",
+        "nl": "leaf bud on a twig",
+        "uk": "leaf bud on a twig",
+        "cs": "leaf bud on a twig",
+        "sk": "leaf bud on a twig",
+        "sv": "leaf bud on a twig",
+        "ro": "leaf bud on a twig",
+        "hu": "leaf bud on a twig",
+        "tr": "leaf bud on a twig",
+        "ja": "leaf bud on a twig",
+        "zh": "leaf bud on a twig"
+      },
+      "category": "natura",
+      "tags_pl": [
+        "pąk",
+        "drzewo",
+        "wiosna",
+        "listek"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-27T15:19:59.701508",
+      "license": "MIT",
+      "file": "svg/natura/paczek-na-galazce.svg",
+      "bytes": 751,
+      "sha256": "50b55a8da4f4c0ab3627a305b62194243d342bfb34dbd8af1f14cd13e8863621",
+      "page_url": "https://pastelki.club/en/image/paczek-na-galazce",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/natura/paczek-na-galazce.svg",
+      "site_svg_url": "https://pastelki.club/files/paczek-na-galazce/paczek-na-galazce-v1.svg",
+      "site_png_url": "https://pastelki.club/files/paczek-na-galazce/paczek-na-galazce-v1.png"
     },
     {
       "slug": "paproc",
@@ -23901,6 +24487,48 @@
       "site_png_url": "https://pastelki.club/files/sea/sea-v3.png"
     },
     {
+      "slug": "skrzek-zaby",
+      "title": {
+        "pl": "skrzek żaby",
+        "en": "frogspawn",
+        "de": "Froschlaich",
+        "fr": "œufs de grenouille",
+        "es": "huevos de rana",
+        "it": "uova di rana",
+        "pt": "ovos de rã",
+        "nl": "kikkerdril",
+        "uk": "жаб'яча ікра",
+        "cs": "žabí vajíčka",
+        "sk": "žabie vajíčka",
+        "sv": "grodrom",
+        "ro": "ouă de broască",
+        "hu": "békapete",
+        "tr": "kurbağa yumurtaları",
+        "ja": "カエルのたまご",
+        "zh": "青蛙卵"
+      },
+      "category": "natura",
+      "tags_pl": [
+        "skrzek",
+        "żaba",
+        "jajeczka",
+        "staw",
+        "przyroda"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 2,
+      "updated_at": "2026-12-27T17:36:01.554721",
+      "license": "MIT",
+      "file": "svg/natura/skrzek-zaby.svg",
+      "bytes": 1182,
+      "sha256": "fc008057768acb0098b9fae1d65e92aa64eca20258da457a49b991debaa63051",
+      "page_url": "https://pastelki.club/en/image/skrzek-zaby",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/natura/skrzek-zaby.svg",
+      "site_svg_url": "https://pastelki.club/files/skrzek-zaby/skrzek-zaby-v2.svg",
+      "site_png_url": "https://pastelki.club/files/skrzek-zaby/skrzek-zaby-v2.png"
+    },
+    {
       "slug": "slady-kota",
       "title": {
         "pl": "ślady kota",
@@ -24117,6 +24745,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/natura/slady-zajaca.svg",
       "site_svg_url": "https://pastelki.club/files/slady-zajaca/slady-zajaca-v1.svg",
       "site_png_url": "https://pastelki.club/files/slady-zajaca/slady-zajaca-v1.png"
+    },
+    {
+      "slug": "slonce-nad-chmura",
+      "title": {
+        "pl": "słońce nad chmurą deszczową",
+        "en": "sun above a rain cloud",
+        "de": "Sonne über der Regenwolke",
+        "fr": "soleil au-dessus du nuage de pluie",
+        "es": "sol sobre una nube de lluvia",
+        "it": "sole sopra la nuvola di pioggia",
+        "pt": "sol sobre a nuvem de chuva",
+        "nl": "zon boven een regenwolk",
+        "uk": "сонечко над дощовою хмаркою",
+        "cs": "sluníčko nad dešťovým mrakem",
+        "sk": "slniečko nad dažďovým mrakom",
+        "sv": "sol över ett regnmoln",
+        "ro": "soarele deasupra norului de ploaie",
+        "hu": "napocska az esőfelhő fölött",
+        "tr": "yağmur bulutunun üstünde güneş",
+        "ja": "あまぐもの うえの おひさま",
+        "zh": "雨云上的太阳"
+      },
+      "category": "natura",
+      "tags_pl": [
+        "słońce",
+        "chmura",
+        "deszcz",
+        "pogoda",
+        "krople"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 2,
+      "updated_at": "2026-12-27T17:35:59.496644",
+      "license": "MIT",
+      "file": "svg/natura/slonce-nad-chmura.svg",
+      "bytes": 1765,
+      "sha256": "00315295c3845b7ea8a21e0918cfd32d4885bd257a9b10add45725cd350ac436",
+      "page_url": "https://pastelki.club/en/image/slonce-nad-chmura",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/natura/slonce-nad-chmura.svg",
+      "site_svg_url": "https://pastelki.club/files/slonce-nad-chmura/slonce-nad-chmura-v2.svg",
+      "site_png_url": "https://pastelki.club/files/slonce-nad-chmura/slonce-nad-chmura-v2.png"
     },
     {
       "slug": "slonecznik",
@@ -24478,6 +25148,49 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/natura/swierk.svg",
       "site_svg_url": "https://pastelki.club/files/swierk/swierk-v1.svg",
       "site_png_url": "https://pastelki.club/files/swierk/swierk-v1.png"
+    },
+    {
+      "slug": "szyszka-sosnowa",
+      "title": {
+        "pl": "szyszka",
+        "en": "pine cone",
+        "de": "Tannenzapfen",
+        "fr": "pomme de pin",
+        "es": "piña de pino",
+        "it": "pigna",
+        "pt": "pinha",
+        "nl": "dennenappel",
+        "uk": "шишка",
+        "cs": "šiška",
+        "sk": "šiška",
+        "sv": "kotte",
+        "ro": "con de brad",
+        "hu": "toboz",
+        "tr": "kozalak",
+        "ja": "まつぼっくり",
+        "zh": "松果"
+      },
+      "category": "natura",
+      "tags_pl": [
+        "szyszka",
+        "sosna",
+        "las",
+        "drzewo",
+        "jesień",
+        "przyroda"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 2,
+      "updated_at": "2026-12-27T15:21:39.436768",
+      "license": "MIT",
+      "file": "svg/natura/szyszka-sosnowa.svg",
+      "bytes": 2501,
+      "sha256": "d51b618683ae2207af79ffab3a325d61c4c135c39e32184408bd4562d8b1d46c",
+      "page_url": "https://pastelki.club/en/image/szyszka-sosnowa",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/natura/szyszka-sosnowa.svg",
+      "site_svg_url": "https://pastelki.club/files/szyszka-sosnowa/szyszka-sosnowa-v2.svg",
+      "site_png_url": "https://pastelki.club/files/szyszka-sosnowa/szyszka-sosnowa-v2.png"
     },
     {
       "slug": "tree",
@@ -26997,6 +27710,48 @@
       "site_png_url": "https://pastelki.club/files/boat/boat-v1.png"
     },
     {
+      "slug": "bryczka",
+      "title": {
+        "pl": "bryczka",
+        "en": "carriage",
+        "de": "Kutsche",
+        "fr": "calèche",
+        "es": "calesa",
+        "it": "calesse",
+        "pt": "charrete",
+        "nl": "koets",
+        "uk": "бричка",
+        "cs": "bryčka",
+        "sk": "bryčka",
+        "sv": "hästvagn",
+        "ro": "trăsură",
+        "hu": "hintó",
+        "tr": "fayton",
+        "ja": "ばしゃ",
+        "zh": "马车"
+      },
+      "category": "pojazdy",
+      "tags_pl": [
+        "bryczka",
+        "powóz",
+        "pojazd",
+        "koła",
+        "wieś"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-27T15:19:41.109089",
+      "license": "MIT",
+      "file": "svg/pojazdy/bryczka.svg",
+      "bytes": 2004,
+      "sha256": "0cee6348c0cedd7ca14a19d23870838da00741897705acda25a2cba416cb5d76",
+      "page_url": "https://pastelki.club/en/image/bryczka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/bryczka.svg",
+      "site_svg_url": "https://pastelki.club/files/bryczka/bryczka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/bryczka/bryczka-v1.png"
+    },
+    {
       "slug": "car",
       "title": {
         "pl": "samochód",
@@ -27795,6 +28550,48 @@
       "site_png_url": "https://pastelki.club/files/prom/prom-v1.png"
     },
     {
+      "slug": "quad",
+      "title": {
+        "pl": "quad",
+        "en": "quad bike",
+        "de": "Quad",
+        "fr": "quad",
+        "es": "quad",
+        "it": "quad",
+        "pt": "moto-quatro",
+        "nl": "quad",
+        "uk": "квадроцикл",
+        "cs": "čtyřkolka",
+        "sk": "štvorkolka",
+        "sv": "fyrhjuling",
+        "ro": "ATV",
+        "hu": "quad",
+        "tr": "ATV",
+        "ja": "バギー",
+        "zh": "沙滩车"
+      },
+      "category": "pojazdy",
+      "tags_pl": [
+        "quad",
+        "pojazd",
+        "koła",
+        "kierownica",
+        "czterokołowiec"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-27T15:19:55.577224",
+      "license": "MIT",
+      "file": "svg/pojazdy/quad.svg",
+      "bytes": 1367,
+      "sha256": "d9fbf2f49c75805f6b468401e5472cea0512c585d9f2e5657c23c8cf2fe77dcd",
+      "page_url": "https://pastelki.club/en/image/quad",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/quad.svg",
+      "site_svg_url": "https://pastelki.club/files/quad/quad-v1.svg",
+      "site_png_url": "https://pastelki.club/files/quad/quad-v1.png"
+    },
+    {
       "slug": "rakieta",
       "title": {
         "pl": "rakieta",
@@ -28253,6 +29050,47 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/traktor.svg",
       "site_svg_url": "https://pastelki.club/files/traktor/traktor-v1.svg",
       "site_png_url": "https://pastelki.club/files/traktor/traktor-v1.png"
+    },
+    {
+      "slug": "traktor-zielony",
+      "title": {
+        "pl": "zielony traktor",
+        "en": "green tractor",
+        "de": "green tractor",
+        "fr": "green tractor",
+        "es": "green tractor",
+        "it": "green tractor",
+        "pt": "green tractor",
+        "nl": "green tractor",
+        "uk": "green tractor",
+        "cs": "green tractor",
+        "sk": "green tractor",
+        "sv": "green tractor",
+        "ro": "green tractor",
+        "hu": "green tractor",
+        "tr": "green tractor",
+        "ja": "green tractor",
+        "zh": "green tractor"
+      },
+      "category": "pojazdy",
+      "tags_pl": [
+        "traktor",
+        "wieś",
+        "pojazd",
+        "koła"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-27T15:20:01.045563",
+      "license": "MIT",
+      "file": "svg/pojazdy/traktor-zielony.svg",
+      "bytes": 1092,
+      "sha256": "166d26d56ec4e4baaa16c1efef44596278c9d28829a6e5d57bb3ec06cd3cf42a",
+      "page_url": "https://pastelki.club/en/image/traktor-zielony",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/traktor-zielony.svg",
+      "site_svg_url": "https://pastelki.club/files/traktor-zielony/traktor-zielony-v1.svg",
+      "site_png_url": "https://pastelki.club/files/traktor-zielony/traktor-zielony-v1.png"
     },
     {
       "slug": "tramwaj",
@@ -35325,6 +36163,48 @@
       "site_png_url": "https://pastelki.club/files/pomaranczowy-lis-zima-w-szaliku/pomaranczowy-lis-zima-w-szaliku-v1.png"
     },
     {
+      "slug": "rajstopy",
+      "title": {
+        "pl": "rajstopy",
+        "en": "tights",
+        "de": "Strumpfhose",
+        "fr": "collants",
+        "es": "leotardos",
+        "it": "calzamaglia",
+        "pt": "meia-calça",
+        "nl": "maillot",
+        "uk": "колготки",
+        "cs": "punčocháče",
+        "sk": "pančušky",
+        "sv": "strumpbyxor",
+        "ro": "ciorapi cu chilot",
+        "hu": "harisnyanadrág",
+        "tr": "külotlu çorap",
+        "ja": "タイツ",
+        "zh": "连裤袜"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "rajstopy",
+        "ubranka",
+        "paski",
+        "nóżki",
+        "dla dziecka"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-12-27T15:19:43.184450",
+      "license": "MIT",
+      "file": "svg/ubrania/rajstopy.svg",
+      "bytes": 1638,
+      "sha256": "34336043f430d3b3d54ae065c6e3bbf636c9676275364876c4ac295faa338a40",
+      "page_url": "https://pastelki.club/en/image/rajstopy",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/rajstopy.svg",
+      "site_svg_url": "https://pastelki.club/files/rajstopy/rajstopy-v1.svg",
+      "site_png_url": "https://pastelki.club/files/rajstopy/rajstopy-v1.png"
+    },
+    {
       "slug": "sandalek",
       "title": {
         "pl": "sandałek",
@@ -36482,6 +37362,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/hustawka-rownowazna.svg",
       "site_svg_url": "https://pastelki.club/files/hustawka-rownowazna/hustawka-rownowazna-v1.svg",
       "site_png_url": "https://pastelki.club/files/hustawka-rownowazna/hustawka-rownowazna-v1.png"
+    },
+    {
+      "slug": "jojo",
+      "title": {
+        "pl": "jojo",
+        "en": "yo-yo",
+        "de": "Jo-Jo",
+        "fr": "yo-yo",
+        "es": "yoyó",
+        "it": "yo-yo",
+        "pt": "ioiô",
+        "nl": "jojo",
+        "uk": "йо-йо",
+        "cs": "jojo",
+        "sk": "jojo",
+        "sv": "jojo",
+        "ro": "yo-yo",
+        "hu": "jojó",
+        "tr": "yoyo",
+        "ja": "ヨーヨー",
+        "zh": "悠悠球"
+      },
+      "category": "zabawki",
+      "tags_pl": [
+        "jojo",
+        "zabawka",
+        "sznurek",
+        "pętelka",
+        "kółko"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-27T15:19:44.602905",
+      "license": "MIT",
+      "file": "svg/zabawki/jojo.svg",
+      "bytes": 851,
+      "sha256": "69c15cf8b18ec7518227e4f2584455d0b9cc346589d8739868bb3e0f217b93f8",
+      "page_url": "https://pastelki.club/en/image/jojo",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/jojo.svg",
+      "site_svg_url": "https://pastelki.club/files/jojo/jojo-v1.svg",
+      "site_png_url": "https://pastelki.club/files/jojo/jojo-v1.png"
     },
     {
       "slug": "kaczka-na-kolkach-do-ciagniecia",
@@ -40193,6 +41115,48 @@
       "site_png_url": "https://pastelki.club/files/kot-idzie/kot-idzie-v2.png"
     },
     {
+      "slug": "kot-pod-kocykiem",
+      "title": {
+        "pl": "kot pod kocykiem",
+        "en": "cat under a blanket",
+        "de": "Katze unter der Decke",
+        "fr": "chat sous la couverture",
+        "es": "gato bajo la mantita",
+        "it": "gatto sotto la copertina",
+        "pt": "gato debaixo da mantinha",
+        "nl": "poes onder een dekentje",
+        "uk": "котик під ковдрою",
+        "cs": "kočka pod dečkou",
+        "sk": "mačka pod dekou",
+        "sv": "katt under filten",
+        "ro": "pisica sub păturică",
+        "hu": "cica a takaró alatt",
+        "tr": "battaniyenin altındaki kedi",
+        "ja": "もうふに かくれた ねこ",
+        "zh": "毯子下的小猫"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "kot",
+        "kocyk",
+        "kotek",
+        "drzemka",
+        "zwierzęta"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 2,
+      "updated_at": "2026-12-27T17:35:57.217178",
+      "license": "MIT",
+      "file": "svg/zwierzeta/kot-pod-kocykiem.svg",
+      "bytes": 2704,
+      "sha256": "7c6dc1842659e33f5b4484c5693b013cdd39645932188e431fdfb2041b8520d3",
+      "page_url": "https://pastelki.club/en/image/kot-pod-kocykiem",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/kot-pod-kocykiem.svg",
+      "site_svg_url": "https://pastelki.club/files/kot-pod-kocykiem/kot-pod-kocykiem-v2.svg",
+      "site_png_url": "https://pastelki.club/files/kot-pod-kocykiem/kot-pod-kocykiem-v2.png"
+    },
+    {
       "slug": "kozica",
       "title": {
         "pl": "Kozica",
@@ -40948,6 +41912,47 @@
       "site_png_url": "https://pastelki.club/files/myszka-polna/myszka-polna-v1.png"
     },
     {
+      "slug": "niedzwiedz-polarny-z-boku",
+      "title": {
+        "pl": "niedźwiedź polarny z boku",
+        "en": "a polar bear walking",
+        "de": "a polar bear walking",
+        "fr": "a polar bear walking",
+        "es": "a polar bear walking",
+        "it": "a polar bear walking",
+        "pt": "a polar bear walking",
+        "nl": "a polar bear walking",
+        "uk": "a polar bear walking",
+        "cs": "a polar bear walking",
+        "sk": "a polar bear walking",
+        "sv": "a polar bear walking",
+        "ro": "a polar bear walking",
+        "hu": "a polar bear walking",
+        "tr": "a polar bear walking",
+        "ja": "a polar bear walking",
+        "zh": "a polar bear walking"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "niedźwiedź polarny",
+        "zima",
+        "śnieg",
+        "Arktyka"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2026-12-27T15:20:31.600167",
+      "license": "MIT",
+      "file": "svg/zwierzeta/niedzwiedz-polarny-z-boku.svg",
+      "bytes": 1733,
+      "sha256": "6a44b7d15a72507ed8e2aa06c8a1a5c0fdc4a4f6b989147d29478f64bc871194",
+      "page_url": "https://pastelki.club/en/image/niedzwiedz-polarny-z-boku",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/niedzwiedz-polarny-z-boku.svg",
+      "site_svg_url": "https://pastelki.club/files/niedzwiedz-polarny-z-boku/niedzwiedz-polarny-z-boku-v1.svg",
+      "site_png_url": "https://pastelki.club/files/niedzwiedz-polarny-z-boku/niedzwiedz-polarny-z-boku-v1.png"
+    },
+    {
       "slug": "niedzwiedzica-polarna-z-maluszkiem",
       "title": {
         "pl": "niedźwiedzica polarna z maluszkiem",
@@ -41640,6 +42645,47 @@
       "site_png_url": "https://pastelki.club/files/pig/pig-v5.png"
     },
     {
+      "slug": "pingwin-na-pietach",
+      "title": {
+        "pl": "pingwin na piętach",
+        "en": "a penguin standing on its heels",
+        "de": "a penguin standing on its heels",
+        "fr": "a penguin standing on its heels",
+        "es": "a penguin standing on its heels",
+        "it": "a penguin standing on its heels",
+        "pt": "a penguin standing on its heels",
+        "nl": "a penguin standing on its heels",
+        "uk": "a penguin standing on its heels",
+        "cs": "a penguin standing on its heels",
+        "sk": "a penguin standing on its heels",
+        "sv": "a penguin standing on its heels",
+        "ro": "a penguin standing on its heels",
+        "hu": "a penguin standing on its heels",
+        "tr": "a penguin standing on its heels",
+        "ja": "a penguin standing on its heels",
+        "zh": "a penguin standing on its heels"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "pingwin",
+        "zima",
+        "lód",
+        "Antarktyda"
+      ],
+      "color": "grey",
+      "color_hex": "#A3A7AE",
+      "version": 1,
+      "updated_at": "2026-12-27T15:20:26.462174",
+      "license": "MIT",
+      "file": "svg/zwierzeta/pingwin-na-pietach.svg",
+      "bytes": 1418,
+      "sha256": "197fa5c514164c55f8ce21940faddee9b670c8a1f322d310da84ca683606cb80",
+      "page_url": "https://pastelki.club/en/image/pingwin-na-pietach",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/pingwin-na-pietach.svg",
+      "site_svg_url": "https://pastelki.club/files/pingwin-na-pietach/pingwin-na-pietach-v1.svg",
+      "site_png_url": "https://pastelki.club/files/pingwin-na-pietach/pingwin-na-pietach-v1.png"
+    },
+    {
       "slug": "pingwinek-na-lodzie",
       "title": {
         "pl": "pingwinek na lodzie",
@@ -42082,6 +43128,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/sowa-sniezna.svg",
       "site_svg_url": "https://pastelki.club/files/sowa-sniezna/sowa-sniezna-v1.svg",
       "site_png_url": "https://pastelki.club/files/sowa-sniezna/sowa-sniezna-v1.png"
+    },
+    {
+      "slug": "sowa-z-odwrocona-glowa",
+      "title": {
+        "pl": "sowa z odwróconą głową",
+        "en": "owl looking behind",
+        "de": "owl looking behind",
+        "fr": "owl looking behind",
+        "es": "owl looking behind",
+        "it": "owl looking behind",
+        "pt": "owl looking behind",
+        "nl": "owl looking behind",
+        "uk": "owl looking behind",
+        "cs": "owl looking behind",
+        "sk": "owl looking behind",
+        "sv": "owl looking behind",
+        "ro": "owl looking behind",
+        "hu": "owl looking behind",
+        "tr": "owl looking behind",
+        "ja": "owl looking behind",
+        "zh": "owl looking behind"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "sowa",
+        "ptak",
+        "gałąź",
+        "głowa",
+        "natura"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-27T15:20:28.494604",
+      "license": "MIT",
+      "file": "svg/zwierzeta/sowa-z-odwrocona-glowa.svg",
+      "bytes": 2024,
+      "sha256": "819039ad12cdcbc6c9abb3c86c6624bbb45deefb47a13056cdf63f6ed8bf2dad",
+      "page_url": "https://pastelki.club/en/image/sowa-z-odwrocona-glowa",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/sowa-z-odwrocona-glowa.svg",
+      "site_svg_url": "https://pastelki.club/files/sowa-z-odwrocona-glowa/sowa-z-odwrocona-glowa-v1.svg",
+      "site_png_url": "https://pastelki.club/files/sowa-z-odwrocona-glowa/sowa-z-odwrocona-glowa-v1.png"
     },
     {
       "slug": "squirrel",

@@ -142,57 +142,57 @@ python3 scripts/sync.py --check   # only report differences
 
 <!-- gallery:start -->
 
-**1018 pictures in 19 categories.** Click a category for every picture with its name and download links.
+**1044 pictures in 19 categories.** Click a category for every picture with its name and download links.
 
-**[Animals](gallery/zwierzeta.md)** · Zwierzęta · 119
+**[Animals](gallery/zwierzeta.md)** · Zwierzęta · 123
 
 <img src="svg/zwierzeta/alpaka.svg" width="64" alt="Alpaca"> <img src="svg/zwierzeta/bazancica-w-gniezdzie.svg" width="64" alt="Pheasant hen on her nest"> <img src="svg/zwierzeta/bazant.svg" width="64" alt="Pheasant"> <img src="svg/zwierzeta/bear.svg" width="64" alt="Bear"> <img src="svg/zwierzeta/bee.svg" width="64" alt="Bee"> <img src="svg/zwierzeta/bird.svg" width="64" alt="Little bird"> <img src="svg/zwierzeta/bobr.svg" width="64" alt="Beaver"> <img src="svg/zwierzeta/bocian.svg" width="64" alt="Stork">
 
-**[Baby animals](gallery/maluchy.md)** · Zwierzęce maluchy · 52
+**[Baby animals](gallery/maluchy.md)** · Zwierzęce maluchy · 53
 
 <img src="svg/maluchy/alpaka-maluch.svg" width="64" alt="Baby alpaca"> <img src="svg/maluchy/chick.svg" width="64" alt="Chick"> <img src="svg/maluchy/chomik.svg" width="64" alt="Hamster"> <img src="svg/maluchy/cielatko.svg" width="64" alt="Little calf"> <img src="svg/maluchy/duckling.svg" width="64" alt="Duckling"> <img src="svg/maluchy/dzik.svg" width="64" alt="Baby wild boar"> <img src="svg/maluchy/foczka.svg" width="64" alt="Little seal"> <img src="svg/maluchy/foka-maluch.svg" width="64" alt="Baby seal">
 
-**[Animal faces](gallery/buzki.md)** · Zwierzęce buźki · 55
+**[Animal faces](gallery/buzki.md)** · Zwierzęce buźki · 56
 
-<img src="svg/buzki/buzka-borsuka.svg" width="64" alt="Badger face"> <img src="svg/buzki/buzka-chomika.svg" width="64" alt="Hamster face"> <img src="svg/buzki/buzka-dinozaura.svg" width="64" alt="Dinosaur face"> <img src="svg/buzki/buzka-foki.svg" width="64" alt="Seal face"> <img src="svg/buzki/buzka-hipopotama.svg" width="64" alt="Hippo face"> <img src="svg/buzki/buzka-jeza.svg" width="64" alt="Hedgehog face"> <img src="svg/buzki/buzka-kaczki.svg" width="64" alt="Duck face"> <img src="svg/buzki/buzka-kangura.svg" width="64" alt="Kangaroo face">
+<img src="svg/buzki/buzka-borsuka.svg" width="64" alt="Badger face"> <img src="svg/buzki/buzka-chomika.svg" width="64" alt="Hamster face"> <img src="svg/buzki/buzka-dinozaura.svg" width="64" alt="Dinosaur face"> <img src="svg/buzki/buzka-foki.svg" width="64" alt="Seal face"> <img src="svg/buzki/buzka-hipopotama.svg" width="64" alt="Hippo face"> <img src="svg/buzki/buzka-jednorozca.svg" width="64" alt="Unicorn face"> <img src="svg/buzki/buzka-jeza.svg" width="64" alt="Hedgehog face"> <img src="svg/buzki/buzka-kaczki.svg" width="64" alt="Duck face">
 
 **[Food](gallery/jedzenie.md)** · Jedzenie · 60
 
 <img src="svg/jedzenie/ananas.svg" width="64" alt="Pineapple"> <img src="svg/jedzenie/ananas-w-okularach.svg" width="64" alt="Pineapple with sunglasses"> <img src="svg/jedzenie/apple.svg" width="64" alt="Apple"> <img src="svg/jedzenie/babeczka-z-truskawka.svg" width="64" alt="Strawberry cupcake"> <img src="svg/jedzenie/bagietka.svg" width="64" alt="Baguette"> <img src="svg/jedzenie/banana.svg" width="64" alt="Banana"> <img src="svg/jedzenie/blueberries.svg" width="64" alt="Blueberries"> <img src="svg/jedzenie/bone.svg" width="64" alt="Bone">
 
-**[Nature & weather](gallery/natura.md)** · Natura i pogoda · 78
+**[Nature & weather](gallery/natura.md)** · Natura i pogoda · 88
 
 <img src="svg/natura/acorn.svg" width="64" alt="Acorn"> <img src="svg/natura/amonit.svg" width="64" alt="Ammonite"> <img src="svg/natura/cebulka-tulipana.svg" width="64" alt="Tulip bulb"> <img src="svg/natura/chaber.svg" width="64" alt="Cornflower"> <img src="svg/natura/cloud.svg" width="64" alt="Cloud"> <img src="svg/natura/dmuchawiec.svg" width="64" alt="Dandelion clock"> <img src="svg/natura/flower.svg" width="64" alt="Flower"> <img src="svg/natura/gajno-wiewiorki.svg" width="64" alt="Squirrel's drey">
 
-**[Houses & places](gallery/domki.md)** · Domki i miejsca · 55
+**[Houses & places](gallery/domki.md)** · Domki i miejsca · 56
 
 <img src="svg/domki/altanka.svg" width="64" alt="Gazebo"> <img src="svg/domki/bacowka.svg" width="64" alt="Shepherd’s hut"> <img src="svg/domki/barn.svg" width="64" alt="Barn"> <img src="svg/domki/beehive.svg" width="64" alt="Beehive"> <img src="svg/domki/blok.svg" width="64" alt="Block of flats"> <img src="svg/domki/boja.svg" width="64" alt="Buoy"> <img src="svg/domki/doghouse.svg" width="64" alt="Doghouse"> <img src="svg/domki/domek-dla-ptakow.svg" width="64" alt="Birdhouse">
 
-**[Vehicles](gallery/pojazdy.md)** · Pojazdy · 51
+**[Vehicles](gallery/pojazdy.md)** · Pojazdy · 54
 
-<img src="svg/pojazdy/airplane.svg" width="64" alt="Airplane"> <img src="svg/pojazdy/autobus.svg" width="64" alt="Bus"> <img src="svg/pojazdy/balon-na-gorace-powietrze.svg" width="64" alt="Hot air balloon"> <img src="svg/pojazdy/betoniarka.svg" width="64" alt="Cement mixer"> <img src="svg/pojazdy/bicycle.svg" width="64" alt="Bicycle"> <img src="svg/pojazdy/boat.svg" width="64" alt="Boat"> <img src="svg/pojazdy/car.svg" width="64" alt="Car"> <img src="svg/pojazdy/czerwony-autobus-pietrowy.svg" width="64" alt="Double-decker bus">
+<img src="svg/pojazdy/airplane.svg" width="64" alt="Airplane"> <img src="svg/pojazdy/autobus.svg" width="64" alt="Bus"> <img src="svg/pojazdy/balon-na-gorace-powietrze.svg" width="64" alt="Hot air balloon"> <img src="svg/pojazdy/betoniarka.svg" width="64" alt="Cement mixer"> <img src="svg/pojazdy/bicycle.svg" width="64" alt="Bicycle"> <img src="svg/pojazdy/boat.svg" width="64" alt="Boat"> <img src="svg/pojazdy/bryczka.svg" width="64" alt="Carriage"> <img src="svg/pojazdy/car.svg" width="64" alt="Car">
 
-**[Clothes](gallery/ubrania.md)** · Ubranka · 54
+**[Clothes](gallery/ubrania.md)** · Ubranka · 55
 
 <img src="svg/ubrania/baca.svg" width="64" alt="Shepherd"> <img src="svg/ubrania/bluza-z-kapturem.svg" width="64" alt="Hoodie"> <img src="svg/ubrania/bluzka-w-kwiatki.svg" width="64" alt="Flowered blouse"> <img src="svg/ubrania/boot.svg" width="64" alt="Rain boot"> <img src="svg/ubrania/ciepla-czapka-dla-misia.svg" width="64" alt="Teddy bear's winter hat"> <img src="svg/ubrania/cieply-szalik-w-paski.svg" width="64" alt="Striped scarf"> <img src="svg/ubrania/czapka-z-daszkiem.svg" width="64" alt="Baseball cap"> <img src="svg/ubrania/czapka-z-daszkiem-do-tylu.svg" width="64" alt="Baseball cap">
 
-**[At home](gallery/dom.md)** · W domu · 86
+**[At home](gallery/dom.md)** · W domu · 88
 
 <img src="svg/dom/akwarium-z-rybkami.svg" width="64" alt="Aquarium with fish"> <img src="svg/dom/banka-na-mleko.svg" width="64" alt="Milk churn"> <img src="svg/dom/bed.svg" width="64" alt="Bed"> <img src="svg/dom/book.svg" width="64" alt="Book"> <img src="svg/dom/chusteczka.svg" width="64" alt="Tissue"> <img src="svg/dom/chusteczka-w-pudelku.svg" width="64" alt="Tissue box"> <img src="svg/dom/clock.svg" width="64" alt="Clock"> <img src="svg/dom/crayon.svg" width="64" alt="Crayon">
 
-**[Toys](gallery/zabawki.md)** · Zabawki · 51
+**[Toys](gallery/zabawki.md)** · Zabawki · 52
 
 <img src="svg/zabawki/autko-wyscigowe.svg" width="64" alt="Toy race car"> <img src="svg/zabawki/baczek.svg" width="64" alt="Spinning top"> <img src="svg/zabawki/ball.svg" width="64" alt="Ball"> <img src="svg/zabawki/balloon.svg" width="64" alt="Balloon"> <img src="svg/zabawki/balon-z-cyfra-trzy.svg" width="64" alt="Number three balloon"> <img src="svg/zabawki/block.svg" width="64" alt="Toy block"> <img src="svg/zabawki/bucket.svg" width="64" alt="Bucket"> <img src="svg/zabawki/ciuchcia-z-klockami.svg" width="64" alt="Toy train with blocks">
 
-**[Sea creatures](gallery/morze.md)** · Morskie stworzenia · 50
+**[Sea creatures](gallery/morze.md)** · Morskie stworzenia · 51
 
-<img src="svg/morze/bialucha.svg" width="64" alt="Beluga whale"> <img src="svg/morze/butelka-z-listem.svg" width="64" alt="Message in a bottle"> <img src="svg/morze/delfinek-skaczacy.svg" width="64" alt="Jumping dolphin"> <img src="svg/morze/fala.svg" width="64" alt="Wave"> <img src="svg/morze/gwiazdka-morska-z-usmiechem.svg" width="64" alt="Smiling sea star"> <img src="svg/morze/homar.svg" width="64" alt="Lobster"> <img src="svg/morze/jezowiec.svg" width="64" alt="Sea urchin"> <img src="svg/morze/kalamarnica.svg" width="64" alt="Squid">
+<img src="svg/morze/bialucha.svg" width="64" alt="Beluga whale"> <img src="svg/morze/butelka-z-listem.svg" width="64" alt="Message in a bottle"> <img src="svg/morze/delfinek-skaczacy.svg" width="64" alt="Jumping dolphin"> <img src="svg/morze/fala.svg" width="64" alt="Wave"> <img src="svg/morze/fladra.svg" width="64" alt="Flounder"> <img src="svg/morze/gwiazdka-morska-z-usmiechem.svg" width="64" alt="Smiling sea star"> <img src="svg/morze/homar.svg" width="64" alt="Lobster"> <img src="svg/morze/jezowiec.svg" width="64" alt="Sea urchin">
 
 **[Bugs & insects](gallery/owady.md)** · Owady i robaczki · 47
 
 <img src="svg/owady/biedronka-na-lisciu.svg" width="64" alt="Ladybug on a leaf"> <img src="svg/owady/biedronka-na-palcu.svg" width="64" alt="Ladybird on a finger"> <img src="svg/owady/bielinek.svg" width="64" alt="Cabbage white butterfly"> <img src="svg/owady/cykada-na-lisciu.svg" width="64" alt="Cicada on a leaf"> <img src="svg/owady/cytrynek.svg" width="64" alt="Brimstone butterfly"> <img src="svg/owady/gasienica.svg" width="64" alt="Caterpillar"> <img src="svg/owady/gasienica-na-galazce.svg" width="64" alt="Caterpillar on a twig"> <img src="svg/owady/gasienica-pawika.svg" width="64" alt="Caterpillar on a leaf">
 
-**[Dinosaurs](gallery/dinozaury.md)** · Dinozaury · 30
+**[Dinosaurs](gallery/dinozaury.md)** · Dinozaury · 31
 
 <img src="svg/dinozaury/ankylozaur.svg" width="64" alt="Little ankylosaurus"> <img src="svg/dinozaury/ankylozaurek-maluch.svg" width="64" alt="Baby ankylosaurus"> <img src="svg/dinozaury/dimetrodon.svg" width="64" alt="Dimetrodon"> <img src="svg/dinozaury/dinozaur-z-dluga-szyja.svg" width="64" alt="Long-neck dinosaur"> <img src="svg/dinozaury/dinozaurek-w-czapce.svg" width="64" alt="Little dinosaur in a hat"> <img src="svg/dinozaury/dinozaurek-w-skorupce.svg" width="64" alt="Baby dinosaur in an egg"> <img src="svg/dinozaury/dinozaurek-w-szaliku.svg" width="64" alt="Little dinosaur in a scarf"> <img src="svg/dinozaury/dinozaurek-z-balonikiem.svg" width="64" alt="Little dinosaur with a balloon">
 
