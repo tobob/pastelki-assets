@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 1044,
+  "count": 1054,
   "categories": [
     {
       "id": "zwierzeta",
@@ -51,7 +51,7 @@
         "ja": "どうぶつ",
         "zh": "动物"
       },
-      "count": 123
+      "count": 124
     },
     {
       "id": "maluchy",
@@ -97,7 +97,7 @@
         "ja": "どうぶつのかお",
         "zh": "动物脸蛋"
       },
-      "count": 56
+      "count": 57
     },
     {
       "id": "jedzenie",
@@ -166,7 +166,7 @@
         "ja": "おうち・まち",
         "zh": "房屋与场所"
       },
-      "count": 56
+      "count": 57
     },
     {
       "id": "pojazdy",
@@ -212,7 +212,7 @@
         "ja": "ようふく",
         "zh": "衣服"
       },
-      "count": 55
+      "count": 56
     },
     {
       "id": "dom",
@@ -258,7 +258,7 @@
         "ja": "おもちゃ",
         "zh": "玩具"
       },
-      "count": 52
+      "count": 53
     },
     {
       "id": "morze",
@@ -281,7 +281,7 @@
         "ja": "うみのいきもの",
         "zh": "海洋动物"
       },
-      "count": 51
+      "count": 52
     },
     {
       "id": "owady",
@@ -304,7 +304,7 @@
         "ja": "むし",
         "zh": "昆虫与小虫"
       },
-      "count": 47
+      "count": 48
     },
     {
       "id": "dinozaury",
@@ -373,7 +373,7 @@
         "ja": "おんがく",
         "zh": "音乐"
       },
-      "count": 49
+      "count": 50
     },
     {
       "id": "emocje",
@@ -419,7 +419,7 @@
         "ja": "おいわい",
         "zh": "节日与庆祝"
       },
-      "count": 55
+      "count": 56
     },
     {
       "id": "sport",
@@ -442,7 +442,7 @@
         "ja": "スポーツとあそび",
         "zh": "运动与游戏"
       },
-      "count": 55
+      "count": 56
     },
     {
       "id": "przedmioty",
@@ -515,6 +515,48 @@
     }
   ],
   "items": [
+    {
+      "slug": "buzka-bobra",
+      "title": {
+        "pl": "buźka bobra",
+        "en": "Beaver face",
+        "de": "Bibergesicht",
+        "fr": "Tête de castor",
+        "es": "Carita de castor",
+        "it": "Musetto di castoro",
+        "pt": "Carinha de castor",
+        "nl": "Bevergezichtje",
+        "uk": "Мордочка бобра",
+        "cs": "Obličej bobra",
+        "sk": "Tvárička bobra",
+        "sv": "Bäveransikte",
+        "ro": "Fețișoară de castor",
+        "hu": "Hódpofi",
+        "tr": "Kunduz yüzü",
+        "ja": "ビーバーのかお",
+        "zh": "海狸脸"
+      },
+      "category": "buzki",
+      "tags_pl": [
+        "bóbr",
+        "buźka",
+        "zwierzęta",
+        "ząbki",
+        "las"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-28T07:01:37.567074",
+      "license": "MIT",
+      "file": "svg/buzki/buzka-bobra.svg",
+      "bytes": 1638,
+      "sha256": "ae6b7f45a3b477d2fe6823a2b4c9bc98f44d9fb88c5f5e1f88d46cab085d7994",
+      "page_url": "https://pastelki.club/en/image/buzka-bobra",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-bobra.svg",
+      "site_svg_url": "https://pastelki.club/files/buzka-bobra/buzka-bobra-v1.svg",
+      "site_png_url": "https://pastelki.club/files/buzka-bobra/buzka-bobra-v1.png"
+    },
     {
       "slug": "buzka-borsuka",
       "title": {
@@ -8272,6 +8314,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/domek-z-soplami.svg",
       "site_svg_url": "https://pastelki.club/files/domek-z-soplami/domek-z-soplami-v1.svg",
       "site_png_url": "https://pastelki.club/files/domek-z-soplami/domek-z-soplami-v1.png"
+    },
+    {
+      "slug": "dziupla",
+      "title": {
+        "pl": "dziupla",
+        "en": "tree hollow",
+        "de": "Baumhöhle",
+        "fr": "creux dans l'arbre",
+        "es": "hueco del árbol",
+        "it": "cavo dell'albero",
+        "pt": "toca na árvore",
+        "nl": "boomholte",
+        "uk": "дупло",
+        "cs": "dutina ve stromě",
+        "sk": "dutina v strome",
+        "sv": "trädhål",
+        "ro": "scorbură",
+        "hu": "faodú",
+        "tr": "ağaç kovuğu",
+        "ja": "きのほら",
+        "zh": "树洞"
+      },
+      "category": "domki",
+      "tags_pl": [
+        "dziupla",
+        "drzewo",
+        "pień",
+        "las",
+        "domek"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-28T07:01:28.494857",
+      "license": "MIT",
+      "file": "svg/domki/dziupla.svg",
+      "bytes": 1092,
+      "sha256": "8663393c05573e7269398b5241c08c1c7cfcb0cd891a951748ee9d8020af2952",
+      "page_url": "https://pastelki.club/en/image/dziupla",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/dziupla.svg",
+      "site_svg_url": "https://pastelki.club/files/dziupla/dziupla-v1.svg",
+      "site_png_url": "https://pastelki.club/files/dziupla/dziupla-v1.png"
     },
     {
       "slug": "fontanna",
@@ -19711,6 +19795,48 @@
       "site_png_url": "https://pastelki.club/files/wydra-morska/wydra-morska-v2.png"
     },
     {
+      "slug": "wysepka-z-palma",
+      "title": {
+        "pl": "wysepka z palmą",
+        "en": "palm island",
+        "de": "Palmeninsel",
+        "fr": "île au palmier",
+        "es": "isla con palmera",
+        "it": "isoletta con la palma",
+        "pt": "ilha com palmeira",
+        "nl": "palmeiland",
+        "uk": "острівець із пальмою",
+        "cs": "ostrůvek s palmou",
+        "sk": "ostrovček s palmou",
+        "sv": "palmö",
+        "ro": "insulă cu palmier",
+        "hu": "pálmás szigetecske",
+        "tr": "palmiyeli ada",
+        "ja": "やしの木の島",
+        "zh": "棕榈小岛"
+      },
+      "category": "morze",
+      "tags_pl": [
+        "wyspa",
+        "palma",
+        "morze",
+        "piasek",
+        "wakacje"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-28T07:01:39.136821",
+      "license": "MIT",
+      "file": "svg/morze/wysepka-z-palma.svg",
+      "bytes": 1059,
+      "sha256": "3d529ad2de78687a027b214f9226c4b6388422866f48cd651f09496bfc2bc09b",
+      "page_url": "https://pastelki.club/en/image/wysepka-z-palma",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/morze/wysepka-z-palma.svg",
+      "site_svg_url": "https://pastelki.club/files/wysepka-z-palma/wysepka-z-palma-v1.svg",
+      "site_png_url": "https://pastelki.club/files/wysepka-z-palma/wysepka-z-palma-v1.png"
+    },
+    {
       "slug": "zlota-rybka-w-misce",
       "title": {
         "pl": "złota rybka w misce",
@@ -19837,6 +19963,47 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/akordeon.svg",
       "site_svg_url": "https://pastelki.club/files/akordeon/akordeon-v1.svg",
       "site_png_url": "https://pastelki.club/files/akordeon/akordeon-v1.png"
+    },
+    {
+      "slug": "balalajka",
+      "title": {
+        "pl": "bałałajka",
+        "en": "balalaika",
+        "de": "Balalaika",
+        "fr": "balalaïka",
+        "es": "balalaica",
+        "it": "balalaica",
+        "pt": "balalaica",
+        "nl": "balalaika",
+        "uk": "балалайка",
+        "cs": "balalajka",
+        "sk": "balalajka",
+        "sv": "balalajka",
+        "ro": "balalaică",
+        "hu": "balalajka",
+        "tr": "balalayka",
+        "ja": "バラライカ",
+        "zh": "巴拉莱卡琴"
+      },
+      "category": "muzyka",
+      "tags_pl": [
+        "bałałajka",
+        "instrument",
+        "muzyka",
+        "struny"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-28T07:01:36.113329",
+      "license": "MIT",
+      "file": "svg/muzyka/balalajka.svg",
+      "bytes": 1201,
+      "sha256": "7f55275c4774efe745d980936cae1b793daa1aae0c6907d117eb22de90155ae5",
+      "page_url": "https://pastelki.club/en/image/balalajka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/balalajka.svg",
+      "site_svg_url": "https://pastelki.club/files/balalajka/balalajka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/balalajka/balalajka-v1.png"
     },
     {
       "slug": "banjo",
@@ -25607,6 +25774,49 @@
       "site_png_url": "https://pastelki.club/files/bielinek/bielinek-v2.png"
     },
     {
+      "slug": "chrabaszcz",
+      "title": {
+        "pl": "chrabąszcz",
+        "en": "cockchafer",
+        "de": "Maikäfer",
+        "fr": "hanneton",
+        "es": "escarabajo sanjuanero",
+        "it": "maggiolino",
+        "pt": "besouro-de-maio",
+        "nl": "meikever",
+        "uk": "хрущ",
+        "cs": "chroust",
+        "sk": "chrúst",
+        "sv": "ollonborre",
+        "ro": "cărăbuș",
+        "hu": "cserebogár",
+        "tr": "mayıs böceği",
+        "ja": "コフキコガネ",
+        "zh": "金龟子"
+      },
+      "category": "owady",
+      "tags_pl": [
+        "chrabąszcz",
+        "owad",
+        "robaczek",
+        "żuk",
+        "czułki",
+        "wiosna"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-28T07:01:27.432071",
+      "license": "MIT",
+      "file": "svg/owady/chrabaszcz.svg",
+      "bytes": 2479,
+      "sha256": "7a4b9a7af102dec9cf907728035ccf075fb0adf6c8f409771afc2dbdc846bcf8",
+      "page_url": "https://pastelki.club/en/image/chrabaszcz",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/owady/chrabaszcz.svg",
+      "site_svg_url": "https://pastelki.club/files/chrabaszcz/chrabaszcz-v1.svg",
+      "site_png_url": "https://pastelki.club/files/chrabaszcz/chrabaszcz-v1.png"
+    },
+    {
       "slug": "cykada-na-lisciu",
       "title": {
         "pl": "cykada na liściu",
@@ -31333,6 +31543,48 @@
       "site_png_url": "https://pastelki.club/files/pilka-do-siatkowki/pilka-do-siatkowki-v3.png"
     },
     {
+      "slug": "pilka-do-skakania",
+      "title": {
+        "pl": "piłka do skakania",
+        "en": "hopper ball",
+        "de": "Hüpfball",
+        "fr": "ballon sauteur",
+        "es": "pelota saltarina",
+        "it": "palla saltellante",
+        "pt": "bola saltitona",
+        "nl": "skippybal",
+        "uk": "м'яч-стрибунець",
+        "cs": "skákací míč",
+        "sk": "skákacia lopta",
+        "sv": "hoppboll",
+        "ro": "minge săltăreață",
+        "hu": "ugrálólabda",
+        "tr": "zıplama topu",
+        "ja": "ホッピングボール",
+        "zh": "跳跳球"
+      },
+      "category": "sport",
+      "tags_pl": [
+        "piłka",
+        "skakanie",
+        "zabawka",
+        "sport",
+        "ruch"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 2,
+      "updated_at": "2026-12-28T07:22:19.131754",
+      "license": "MIT",
+      "file": "svg/sport/pilka-do-skakania.svg",
+      "bytes": 994,
+      "sha256": "57ae7d683a2aa4ceb7c8beddc3ba75b023912f84d223b6d0d71044b70cf62e76",
+      "page_url": "https://pastelki.club/en/image/pilka-do-skakania",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/pilka-do-skakania.svg",
+      "site_svg_url": "https://pastelki.club/files/pilka-do-skakania/pilka-do-skakania-v2.svg",
+      "site_png_url": "https://pastelki.club/files/pilka-do-skakania/pilka-do-skakania-v2.png"
+    },
+    {
       "slug": "pilka-nozna",
       "title": {
         "pl": "piłka nożna",
@@ -33973,6 +34225,48 @@
       "site_png_url": "https://pastelki.club/files/sanie-mikolaja/sanie-mikolaja-v1.png"
     },
     {
+      "slug": "serpentyna",
+      "title": {
+        "pl": "serpentyna",
+        "en": "party streamer",
+        "de": "Luftschlange",
+        "fr": "serpentin",
+        "es": "serpentina",
+        "it": "stella filante",
+        "pt": "serpentina",
+        "nl": "serpentine",
+        "uk": "серпантин",
+        "cs": "serpentýna",
+        "sk": "serpentína",
+        "sv": "serpentin",
+        "ro": "serpentină",
+        "hu": "szerpentin",
+        "tr": "serpantin",
+        "ja": "かみテープ",
+        "zh": "彩带"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "serpentyna",
+        "przyjęcie",
+        "urodziny",
+        "karnawał",
+        "wstążka"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 2,
+      "updated_at": "2026-12-28T07:22:17.551637",
+      "license": "MIT",
+      "file": "svg/swieta/serpentyna.svg",
+      "bytes": 1299,
+      "sha256": "dcf7d61b0823328248f2e808e4a794666725115341edd6ecbbbe724c8439e808",
+      "page_url": "https://pastelki.club/en/image/serpentyna",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/serpentyna.svg",
+      "site_svg_url": "https://pastelki.club/files/serpentyna/serpentyna-v2.svg",
+      "site_png_url": "https://pastelki.club/files/serpentyna/serpentyna-v2.png"
+    },
+    {
       "slug": "skarpeta-swiateczna",
       "title": {
         "pl": "skarpeta świąteczna",
@@ -35404,6 +35698,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/kapelusz-z-piorkiem.svg",
       "site_svg_url": "https://pastelki.club/files/kapelusz-z-piorkiem/kapelusz-z-piorkiem-v1.svg",
       "site_png_url": "https://pastelki.club/files/kapelusz-z-piorkiem/kapelusz-z-piorkiem-v1.png"
+    },
+    {
+      "slug": "kapielowki",
+      "title": {
+        "pl": "kąpielówki",
+        "en": "swim trunks",
+        "de": "Badehose",
+        "fr": "maillot de bain",
+        "es": "bañador",
+        "it": "costumino da bagno",
+        "pt": "calção de banho",
+        "nl": "zwembroek",
+        "uk": "плавки",
+        "cs": "plavky",
+        "sk": "plavky",
+        "sv": "badbyxor",
+        "ro": "slip de baie",
+        "hu": "úszónadrág",
+        "tr": "deniz şortu",
+        "ja": "かいすいパンツ",
+        "zh": "游泳裤"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "kąpielówki",
+        "ubranka",
+        "lato",
+        "pływanie",
+        "plaża"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-28T07:01:50.611644",
+      "license": "MIT",
+      "file": "svg/ubrania/kapielowki.svg",
+      "bytes": 1349,
+      "sha256": "4eba1e6a6be395a5f6862994a7586e6d9cda8caf87f76b3ceb6c757708f4fe37",
+      "page_url": "https://pastelki.club/en/image/kapielowki",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/kapielowki.svg",
+      "site_svg_url": "https://pastelki.club/files/kapielowki/kapielowki-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kapielowki/kapielowki-v1.png"
     },
     {
       "slug": "kolorowy-kostium-klauna",
@@ -38659,6 +38995,48 @@
       "site_png_url": "https://pastelki.club/files/wiaderko-z-babeczka-z-piasku/wiaderko-z-babeczka-z-piasku-v1.png"
     },
     {
+      "slug": "wiatraczek",
+      "title": {
+        "pl": "wiatraczek",
+        "en": "pinwheel",
+        "de": "Windrad",
+        "fr": "moulin à vent",
+        "es": "molinillo de viento",
+        "it": "girandola",
+        "pt": "cata-vento",
+        "nl": "windmolentje",
+        "uk": "вітрячок",
+        "cs": "větrník",
+        "sk": "veterník",
+        "sv": "vindsnurra",
+        "ro": "morișcă",
+        "hu": "szélforgó",
+        "tr": "rüzgar gülü",
+        "ja": "かざぐるま",
+        "zh": "风车"
+      },
+      "category": "zabawki",
+      "tags_pl": [
+        "wiatraczek",
+        "zabawka",
+        "wiatr",
+        "patyk",
+        "zabawa"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-12-28T07:01:49.445930",
+      "license": "MIT",
+      "file": "svg/zabawki/wiatraczek.svg",
+      "bytes": 1902,
+      "sha256": "f8e60674c1eb5f37339bb2f9df33ebcaac86186a824eaef8698370030b7f00b4",
+      "page_url": "https://pastelki.club/en/image/wiatraczek",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/wiatraczek.svg",
+      "site_svg_url": "https://pastelki.club/files/wiatraczek/wiatraczek-v1.svg",
+      "site_png_url": "https://pastelki.club/files/wiatraczek/wiatraczek-v1.png"
+    },
+    {
       "slug": "wozek-z-zabawkami",
       "title": {
         "pl": "wózek z zabawkami",
@@ -41910,6 +42288,46 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/myszka-polna.svg",
       "site_svg_url": "https://pastelki.club/files/myszka-polna/myszka-polna-v1.svg",
       "site_png_url": "https://pastelki.club/files/myszka-polna/myszka-polna-v1.png"
+    },
+    {
+      "slug": "niedzwiedz-brunatny-z-boku",
+      "title": {
+        "pl": "niedźwiedź brunatny z boku",
+        "en": "a brown bear from the side",
+        "de": "a brown bear from the side",
+        "fr": "a brown bear from the side",
+        "es": "a brown bear from the side",
+        "it": "a brown bear from the side",
+        "pt": "a brown bear from the side",
+        "nl": "a brown bear from the side",
+        "uk": "a brown bear from the side",
+        "cs": "a brown bear from the side",
+        "sk": "a brown bear from the side",
+        "sv": "a brown bear from the side",
+        "ro": "a brown bear from the side",
+        "hu": "a brown bear from the side",
+        "tr": "a brown bear from the side",
+        "ja": "a brown bear from the side",
+        "zh": "a brown bear from the side"
+      },
+      "category": "zwierzeta",
+      "tags_pl": [
+        "niedźwiedź brunatny",
+        "las",
+        "niedźwiedź"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-28T07:01:25.100638",
+      "license": "MIT",
+      "file": "svg/zwierzeta/niedzwiedz-brunatny-z-boku.svg",
+      "bytes": 3162,
+      "sha256": "95df737f7730101fd4f144c4683aedf3dd9d6521aa3248991d26869d4d3a60c5",
+      "page_url": "https://pastelki.club/en/image/niedzwiedz-brunatny-z-boku",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zwierzeta/niedzwiedz-brunatny-z-boku.svg",
+      "site_svg_url": "https://pastelki.club/files/niedzwiedz-brunatny-z-boku/niedzwiedz-brunatny-z-boku-v1.svg",
+      "site_png_url": "https://pastelki.club/files/niedzwiedz-brunatny-z-boku/niedzwiedz-brunatny-z-boku-v1.png"
     },
     {
       "slug": "niedzwiedz-polarny-z-boku",
