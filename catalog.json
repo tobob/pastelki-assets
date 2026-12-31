@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 1076,
+  "count": 1086,
   "categories": [
     {
       "id": "zwierzeta",
@@ -97,7 +97,7 @@
         "ja": "どうぶつのかお",
         "zh": "动物脸蛋"
       },
-      "count": 58
+      "count": 60
     },
     {
       "id": "jedzenie",
@@ -189,7 +189,7 @@
         "ja": "のりもの",
         "zh": "交通工具"
       },
-      "count": 54
+      "count": 55
     },
     {
       "id": "ubrania",
@@ -212,7 +212,7 @@
         "ja": "ようふく",
         "zh": "衣服"
       },
-      "count": 56
+      "count": 58
     },
     {
       "id": "dom",
@@ -258,7 +258,7 @@
         "ja": "おもちゃ",
         "zh": "玩具"
       },
-      "count": 53
+      "count": 55
     },
     {
       "id": "morze",
@@ -281,7 +281,7 @@
         "ja": "うみのいきもの",
         "zh": "海洋动物"
       },
-      "count": 52
+      "count": 53
     },
     {
       "id": "owady",
@@ -304,7 +304,7 @@
         "ja": "むし",
         "zh": "昆虫与小虫"
       },
-      "count": 51
+      "count": 52
     },
     {
       "id": "dinozaury",
@@ -442,7 +442,7 @@
         "ja": "スポーツとあそび",
         "zh": "运动与游戏"
       },
-      "count": 58
+      "count": 59
     },
     {
       "id": "przedmioty",
@@ -2007,6 +2007,48 @@
       "site_png_url": "https://pastelki.club/files/buzka-szopa/buzka-szopa-v1.png"
     },
     {
+      "slug": "buzka-tukana",
+      "title": {
+        "pl": "buźka tukana",
+        "en": "toucan face",
+        "de": "Tukangesicht",
+        "fr": "tête de toucan",
+        "es": "carita de tucán",
+        "it": "musetto di tucano",
+        "pt": "carinha de tucano",
+        "nl": "toekansnoetje",
+        "uk": "мордочка тукана",
+        "cs": "hlava tukana",
+        "sk": "hlava tukana",
+        "sv": "tukanansikte",
+        "ro": "fața tucanului",
+        "hu": "tukánfej",
+        "tr": "tukan yüzü",
+        "ja": "おおはしの かお",
+        "zh": "巨嘴鸟的脸"
+      },
+      "category": "buzki",
+      "tags_pl": [
+        "tukan",
+        "buźka",
+        "ptak",
+        "dziób",
+        "zwierzęta egzotyczne"
+      ],
+      "color": "black",
+      "color_hex": "#3A3A44",
+      "version": 1,
+      "updated_at": "2026-12-30T08:24:17.171352",
+      "license": "MIT",
+      "file": "svg/buzki/buzka-tukana.svg",
+      "bytes": 1570,
+      "sha256": "fca5987bb2dd916c0aa7eb28cb3761db7dacf6ebe0f5306753cbc3f0e523f6f7",
+      "page_url": "https://pastelki.club/en/image/buzka-tukana",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-tukana.svg",
+      "site_svg_url": "https://pastelki.club/files/buzka-tukana/buzka-tukana-v1.svg",
+      "site_png_url": "https://pastelki.club/files/buzka-tukana/buzka-tukana-v1.png"
+    },
+    {
       "slug": "buzka-tygrysiatka",
       "title": {
         "pl": "buźka tygrysiątka",
@@ -2303,6 +2345,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-zajaca.svg",
       "site_svg_url": "https://pastelki.club/files/buzka-zajaca/buzka-zajaca-v1.svg",
       "site_png_url": "https://pastelki.club/files/buzka-zajaca/buzka-zajaca-v1.png"
+    },
+    {
+      "slug": "buzka-zolwia",
+      "title": {
+        "pl": "buźka żółwia",
+        "en": "turtle face",
+        "de": "Schildkrötengesicht",
+        "fr": "tête de tortue",
+        "es": "carita de tortuga",
+        "it": "musetto di tartaruga",
+        "pt": "carinha de tartaruga",
+        "nl": "schildpaddengezicht",
+        "uk": "мордочка черепахи",
+        "cs": "obličej želvy",
+        "sk": "tvár korytnačky",
+        "sv": "sköldpaddsansikte",
+        "ro": "fața țestoasei",
+        "hu": "teknős arca",
+        "tr": "kaplumbağa yüzü",
+        "ja": "かめさんのかお",
+        "zh": "小乌龟的脸"
+      },
+      "category": "buzki",
+      "tags_pl": [
+        "żółw",
+        "buźka",
+        "zwierzęta",
+        "uśmiech",
+        "zielony"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-30T08:24:18.665946",
+      "license": "MIT",
+      "file": "svg/buzki/buzka-zolwia.svg",
+      "bytes": 1362,
+      "sha256": "40a0e6f5f0ae75d2a4fec88d91fe7f77b97a253a3bee4644b933db089c664a2a",
+      "page_url": "https://pastelki.club/en/image/buzka-zolwia",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/buzki/buzka-zolwia.svg",
+      "site_svg_url": "https://pastelki.club/files/buzka-zolwia/buzka-zolwia-v1.svg",
+      "site_png_url": "https://pastelki.club/files/buzka-zolwia/buzka-zolwia-v1.png"
     },
     {
       "slug": "calf",
@@ -19068,6 +19152,49 @@
       "site_png_url": "https://pastelki.club/files/narwal/narwal-v3.png"
     },
     {
+      "slug": "nurek",
+      "title": {
+        "pl": "nurek",
+        "en": "diver",
+        "de": "Taucher",
+        "fr": "plongeur",
+        "es": "buzo",
+        "it": "sub",
+        "pt": "mergulhador",
+        "nl": "duiker",
+        "uk": "водолаз",
+        "cs": "potápěč",
+        "sk": "potápač",
+        "sv": "dykare",
+        "ro": "scafandru",
+        "hu": "búvár",
+        "tr": "dalgıç",
+        "ja": "ダイバー",
+        "zh": "潜水员"
+      },
+      "category": "morze",
+      "tags_pl": [
+        "nurek",
+        "morze",
+        "płetwy",
+        "maska",
+        "butla",
+        "pływanie"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-30T08:24:32.164105",
+      "license": "MIT",
+      "file": "svg/morze/nurek.svg",
+      "bytes": 2909,
+      "sha256": "766d752bba7a60a4e4cdd41ef667abd818196c9cceda50630d6f6b7d54811c1e",
+      "page_url": "https://pastelki.club/en/image/nurek",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/morze/nurek.svg",
+      "site_svg_url": "https://pastelki.club/files/nurek/nurek-v1.svg",
+      "site_png_url": "https://pastelki.club/files/nurek/nurek-v1.png"
+    },
+    {
       "slug": "orka",
       "title": {
         "pl": "orka",
@@ -26559,6 +26686,47 @@
       "site_png_url": "https://pastelki.club/files/cytrynek/cytrynek-v1.png"
     },
     {
+      "slug": "czysta-komorka-plastra",
+      "title": {
+        "pl": "czysta komórka plastra",
+        "en": "clean honeycomb cell",
+        "de": "clean honeycomb cell",
+        "fr": "clean honeycomb cell",
+        "es": "clean honeycomb cell",
+        "it": "clean honeycomb cell",
+        "pt": "clean honeycomb cell",
+        "nl": "clean honeycomb cell",
+        "uk": "clean honeycomb cell",
+        "cs": "clean honeycomb cell",
+        "sk": "clean honeycomb cell",
+        "sv": "clean honeycomb cell",
+        "ro": "clean honeycomb cell",
+        "hu": "clean honeycomb cell",
+        "tr": "clean honeycomb cell",
+        "ja": "clean honeycomb cell",
+        "zh": "clean honeycomb cell"
+      },
+      "category": "owady",
+      "tags_pl": [
+        "plaster",
+        "komórka",
+        "wosk",
+        "pszczoły"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-30T08:24:13.964122",
+      "license": "MIT",
+      "file": "svg/owady/czysta-komorka-plastra.svg",
+      "bytes": 512,
+      "sha256": "6c23de8954bb30a64cb8f19aa84ab828b50e97508fdd708d19fd4e4a1cb94d37",
+      "page_url": "https://pastelki.club/en/image/czysta-komorka-plastra",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/owady/czysta-komorka-plastra.svg",
+      "site_svg_url": "https://pastelki.club/files/czysta-komorka-plastra/czysta-komorka-plastra-v1.svg",
+      "site_png_url": "https://pastelki.club/files/czysta-komorka-plastra/czysta-komorka-plastra-v1.png"
+    },
+    {
       "slug": "gasienica",
       "title": {
         "pl": "gąsienica",
@@ -28735,6 +28903,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/car.svg",
       "site_svg_url": "https://pastelki.club/files/car/car-v1.svg",
       "site_png_url": "https://pastelki.club/files/car/car-v1.png"
+    },
+    {
+      "slug": "cysterna",
+      "title": {
+        "pl": "cysterna",
+        "en": "tanker truck",
+        "de": "Tankwagen",
+        "fr": "camion-citerne",
+        "es": "camión cisterna",
+        "it": "autocisterna",
+        "pt": "camião-cisterna",
+        "nl": "tankwagen",
+        "uk": "цистерна",
+        "cs": "cisterna",
+        "sk": "cisterna",
+        "sv": "tankbil",
+        "ro": "autocisternă",
+        "hu": "tartálykocsi",
+        "tr": "tanker",
+        "ja": "タンクローリー",
+        "zh": "油罐车"
+      },
+      "category": "pojazdy",
+      "tags_pl": [
+        "cysterna",
+        "ciężarówka",
+        "pojazd",
+        "zbiornik",
+        "koła"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2026-12-30T08:24:20.317582",
+      "license": "MIT",
+      "file": "svg/pojazdy/cysterna.svg",
+      "bytes": 1143,
+      "sha256": "1b574fd6e1e3fe89dcd917ac2a3ab6b80177da7e7ab57d62c255e149b9af1f98",
+      "page_url": "https://pastelki.club/en/image/cysterna",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/cysterna.svg",
+      "site_svg_url": "https://pastelki.club/files/cysterna/cysterna-v1.svg",
+      "site_png_url": "https://pastelki.club/files/cysterna/cysterna-v1.png"
     },
     {
       "slug": "czerwony-autobus-pietrowy",
@@ -31095,6 +31305,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/dmuchane-kolko-do-plywania.svg",
       "site_svg_url": "https://pastelki.club/files/dmuchane-kolko-do-plywania/dmuchane-kolko-do-plywania-v2.svg",
       "site_png_url": "https://pastelki.club/files/dmuchane-kolko-do-plywania/dmuchane-kolko-do-plywania-v2.png"
+    },
+    {
+      "slug": "dmuchany-materac",
+      "title": {
+        "pl": "dmuchany materac",
+        "en": "pool float",
+        "de": "Luftmatratze",
+        "fr": "matelas gonflable",
+        "es": "colchoneta",
+        "it": "materassino",
+        "pt": "colchão insuflável",
+        "nl": "luchtbed",
+        "uk": "надувний матрац",
+        "cs": "nafukovací lehátko",
+        "sk": "nafukovačka",
+        "sv": "luftmadrass",
+        "ro": "saltea gonflabilă",
+        "hu": "gumimatrac",
+        "tr": "şişme yatak",
+        "ja": "エアーマット",
+        "zh": "充气垫"
+      },
+      "category": "sport",
+      "tags_pl": [
+        "materac",
+        "pływanie",
+        "lato",
+        "woda",
+        "plaża"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-30T08:24:30.042769",
+      "license": "MIT",
+      "file": "svg/sport/dmuchany-materac.svg",
+      "bytes": 935,
+      "sha256": "e9b9d42c92fb022b1d849aa54c188b3cbf7da82dfcb4b7856ba48be6a01618a2",
+      "page_url": "https://pastelki.club/en/image/dmuchany-materac",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/dmuchany-materac.svg",
+      "site_svg_url": "https://pastelki.club/files/dmuchany-materac/dmuchany-materac-v1.svg",
+      "site_png_url": "https://pastelki.club/files/dmuchany-materac/dmuchany-materac-v1.png"
     },
     {
       "slug": "drabinka-do-wspinania",
@@ -35856,6 +36108,48 @@
       "site_png_url": "https://pastelki.club/files/bluzka-w-kwiatki/bluzka-w-kwiatki-v1.png"
     },
     {
+      "slug": "body-niemowlece",
+      "title": {
+        "pl": "body niemowlęce",
+        "en": "baby bodysuit",
+        "de": "Babybody",
+        "fr": "body de bébé",
+        "es": "body de bebé",
+        "it": "body da neonato",
+        "pt": "body de bebé",
+        "nl": "rompertje",
+        "uk": "боді для малюка",
+        "cs": "dětské body",
+        "sk": "detské body",
+        "sv": "babybody",
+        "ro": "body de bebeluș",
+        "hu": "baba body",
+        "tr": "bebek zıbını",
+        "ja": "ロンパース",
+        "zh": "宝宝连体衣"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "body",
+        "ubranka",
+        "niemowlę",
+        "dzidziuś",
+        "zatrzaski"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2026-12-30T08:24:23.447619",
+      "license": "MIT",
+      "file": "svg/ubrania/body-niemowlece.svg",
+      "bytes": 949,
+      "sha256": "ed67ce95ce116f656755c138e12134e625ea01ad3857b7d688b603796c4356ff",
+      "page_url": "https://pastelki.club/en/image/body-niemowlece",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/body-niemowlece.svg",
+      "site_svg_url": "https://pastelki.club/files/body-niemowlece/body-niemowlece-v1.svg",
+      "site_png_url": "https://pastelki.club/files/body-niemowlece/body-niemowlece-v1.png"
+    },
+    {
       "slug": "boot",
       "title": {
         "pl": "kalosz",
@@ -36144,6 +36438,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/czapka-z-uszami.svg",
       "site_svg_url": "https://pastelki.club/files/czapka-z-uszami/czapka-z-uszami-v1.svg",
       "site_png_url": "https://pastelki.club/files/czapka-z-uszami/czapka-z-uszami-v1.png"
+    },
+    {
+      "slug": "fartuszek",
+      "title": {
+        "pl": "fartuszek",
+        "en": "apron",
+        "de": "Schürze",
+        "fr": "tablier",
+        "es": "delantal",
+        "it": "grembiulino",
+        "pt": "avental",
+        "nl": "schort",
+        "uk": "фартушок",
+        "cs": "zástěrka",
+        "sk": "zásterka",
+        "sv": "förkläde",
+        "ro": "șorțuleț",
+        "hu": "kötény",
+        "tr": "önlük",
+        "ja": "エプロン",
+        "zh": "小围裙"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "fartuszek",
+        "ubranka",
+        "kuchnia",
+        "gotowanie",
+        "kieszonka"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-30T08:24:21.454827",
+      "license": "MIT",
+      "file": "svg/ubrania/fartuszek.svg",
+      "bytes": 1249,
+      "sha256": "b9bdbe6fbcf07a2174398e6369c7be1582e075a6aefae358048d1868a76c5c71",
+      "page_url": "https://pastelki.club/en/image/fartuszek",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/fartuszek.svg",
+      "site_svg_url": "https://pastelki.club/files/fartuszek/fartuszek-v1.svg",
+      "site_png_url": "https://pastelki.club/files/fartuszek/fartuszek-v1.png"
     },
     {
       "slug": "hat",
@@ -39068,6 +39404,48 @@
       "site_png_url": "https://pastelki.club/files/latawiec-w-ksztalcie-rombu/latawiec-w-ksztalcie-rombu-v1.png"
     },
     {
+      "slug": "liczydlo",
+      "title": {
+        "pl": "liczydło",
+        "en": "abacus",
+        "de": "Rechenrahmen",
+        "fr": "boulier",
+        "es": "ábaco",
+        "it": "pallottoliere",
+        "pt": "ábaco",
+        "nl": "telraam",
+        "uk": "рахівниця",
+        "cs": "počítadlo",
+        "sk": "počítadlo",
+        "sv": "kulram",
+        "ro": "abac",
+        "hu": "számológolyó",
+        "tr": "abaküs",
+        "ja": "そろばん",
+        "zh": "算盘"
+      },
+      "category": "zabawki",
+      "tags_pl": [
+        "liczydło",
+        "zabawka",
+        "koraliki",
+        "liczenie",
+        "drewniane"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-30T08:24:24.433376",
+      "license": "MIT",
+      "file": "svg/zabawki/liczydlo.svg",
+      "bytes": 1511,
+      "sha256": "6fcb7880940989f858ae92328405a6dce7be19f6a886e41dfd509ff33d512140",
+      "page_url": "https://pastelki.club/en/image/liczydlo",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/liczydlo.svg",
+      "site_svg_url": "https://pastelki.club/files/liczydlo/liczydlo-v1.svg",
+      "site_png_url": "https://pastelki.club/files/liczydlo/liczydlo-v1.png"
+    },
+    {
       "slug": "maly-helikopterek-zabawka",
       "title": {
         "pl": "mały helikopterek zabawka",
@@ -39815,6 +40193,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/teddy.svg",
       "site_svg_url": "https://pastelki.club/files/teddy/teddy-v3.svg",
       "site_png_url": "https://pastelki.club/files/teddy/teddy-v3.png"
+    },
+    {
+      "slug": "wanka-wstanka",
+      "title": {
+        "pl": "wańka-wstańka",
+        "en": "roly-poly toy",
+        "de": "Stehaufmännchen",
+        "fr": "culbuto",
+        "es": "tentetieso",
+        "it": "misirizzi",
+        "pt": "joão-bobo",
+        "nl": "tuimelaar",
+        "uk": "іванець-киванець",
+        "cs": "panáček vstaváček",
+        "sk": "panáčik vstávačik",
+        "sv": "tumlare",
+        "ro": "hopa-mitică",
+        "hu": "keljfeljancsi",
+        "tr": "hacıyatmaz",
+        "ja": "おきあがりこぼし",
+        "zh": "不倒翁"
+      },
+      "category": "zabawki",
+      "tags_pl": [
+        "wańka-wstańka",
+        "zabawka",
+        "lalka",
+        "kiwanie",
+        "dla malucha"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-30T08:24:28.232306",
+      "license": "MIT",
+      "file": "svg/zabawki/wanka-wstanka.svg",
+      "bytes": 1774,
+      "sha256": "c45be4999e4192cb0c3aa4d7b932011e4396e8775ee89b8aa99dba281dea4ca8",
+      "page_url": "https://pastelki.club/en/image/wanka-wstanka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/wanka-wstanka.svg",
+      "site_svg_url": "https://pastelki.club/files/wanka-wstanka/wanka-wstanka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/wanka-wstanka/wanka-wstanka-v1.png"
     },
     {
       "slug": "wesoly-wagonik",
