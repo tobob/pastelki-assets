@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 1086,
+  "count": 1105,
   "categories": [
     {
       "id": "zwierzeta",
@@ -74,7 +74,7 @@
         "ja": "どうぶつの赤ちゃん",
         "zh": "动物宝宝"
       },
-      "count": 56
+      "count": 57
     },
     {
       "id": "buzki",
@@ -166,7 +166,7 @@
         "ja": "おうち・まち",
         "zh": "房屋与场所"
       },
-      "count": 59
+      "count": 61
     },
     {
       "id": "pojazdy",
@@ -189,7 +189,7 @@
         "ja": "のりもの",
         "zh": "交通工具"
       },
-      "count": 55
+      "count": 56
     },
     {
       "id": "ubrania",
@@ -212,7 +212,7 @@
         "ja": "ようふく",
         "zh": "衣服"
       },
-      "count": 58
+      "count": 61
     },
     {
       "id": "dom",
@@ -235,7 +235,7 @@
         "ja": "おうちのなか",
         "zh": "家里"
       },
-      "count": 89
+      "count": 97
     },
     {
       "id": "zabawki",
@@ -258,7 +258,7 @@
         "ja": "おもちゃ",
         "zh": "玩具"
       },
-      "count": 55
+      "count": 56
     },
     {
       "id": "morze",
@@ -373,7 +373,7 @@
         "ja": "おんがく",
         "zh": "音乐"
       },
-      "count": 51
+      "count": 52
     },
     {
       "id": "emocje",
@@ -419,7 +419,7 @@
         "ja": "おいわい",
         "zh": "节日与庆祝"
       },
-      "count": 58
+      "count": 59
     },
     {
       "id": "sport",
@@ -442,7 +442,7 @@
         "ja": "スポーツとあそび",
         "zh": "运动与游戏"
       },
-      "count": 59
+      "count": 60
     },
     {
       "id": "przedmioty",
@@ -4857,6 +4857,48 @@
       "site_png_url": "https://pastelki.club/files/druty-z-szalikiem/druty-z-szalikiem-v1.png"
     },
     {
+      "slug": "dzbanek-na-mleko",
+      "title": {
+        "pl": "Dzbanek na mleko",
+        "en": "Milk jug",
+        "de": "Milchkrug",
+        "fr": "Pot à lait",
+        "es": "Jarra de leche",
+        "it": "Brocca del latte",
+        "pt": "Jarro de leite",
+        "nl": "Melkkan",
+        "uk": "Глечик для молока",
+        "cs": "Džbánek na mléko",
+        "sk": "Džbánik na mlieko",
+        "sv": "Mjölkkanna",
+        "ro": "Cană de lapte",
+        "hu": "Tejeskancsó",
+        "tr": "Süt sürahisi",
+        "ja": "ミルクピッチャー",
+        "zh": "牛奶壶"
+      },
+      "category": "dom",
+      "tags_pl": [
+        "dzbanek",
+        "mleko",
+        "kuchnia",
+        "naczynia",
+        "dom"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2026-12-31T20:14:08.770233",
+      "license": "MIT",
+      "file": "svg/dom/dzbanek-na-mleko.svg",
+      "bytes": 1365,
+      "sha256": "c158c7f39a381758bbd304e8a63f556863eba0663e1ec67760b6806ef0be2cdc",
+      "page_url": "https://pastelki.club/en/image/dzbanek-na-mleko",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/dzbanek-na-mleko.svg",
+      "site_svg_url": "https://pastelki.club/files/dzbanek-na-mleko/dzbanek-na-mleko-v1.svg",
+      "site_png_url": "https://pastelki.club/files/dzbanek-na-mleko/dzbanek-na-mleko-v1.png"
+    },
+    {
       "slug": "garnek",
       "title": {
         "pl": "Garnek",
@@ -4900,6 +4942,48 @@
       "site_png_url": "https://pastelki.club/files/garnek/garnek-v1.png"
     },
     {
+      "slug": "garnuszek",
+      "title": {
+        "pl": "Garnuszek",
+        "en": "Little pot",
+        "de": "Töpfchen",
+        "fr": "Petite casserole",
+        "es": "Ollita",
+        "it": "Pentolino",
+        "pt": "Panelinha",
+        "nl": "Pannetje",
+        "uk": "Каструлька",
+        "cs": "Kastrůlek",
+        "sk": "Hrniec",
+        "sv": "Liten gryta",
+        "ro": "Oliță",
+        "hu": "Lábaska",
+        "tr": "Küçük tencere",
+        "ja": "おなべ",
+        "zh": "小锅"
+      },
+      "category": "dom",
+      "tags_pl": [
+        "garnuszek",
+        "garnek",
+        "kuchnia",
+        "zabawka",
+        "dom"
+      ],
+      "color": "orange",
+      "color_hex": "#F28C38",
+      "version": 1,
+      "updated_at": "2026-12-31T20:14:07.591173",
+      "license": "MIT",
+      "file": "svg/dom/garnuszek.svg",
+      "bytes": 1067,
+      "sha256": "dadbd0f0583823c921b38410bb8553dbbcd95dc9a8376ed535c698559604f7ee",
+      "page_url": "https://pastelki.club/en/image/garnuszek",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/garnuszek.svg",
+      "site_svg_url": "https://pastelki.club/files/garnuszek/garnuszek-v1.svg",
+      "site_png_url": "https://pastelki.club/files/garnuszek/garnuszek-v1.png"
+    },
+    {
       "slug": "grabie",
       "title": {
         "pl": "grabie",
@@ -4940,6 +5024,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/grabie.svg",
       "site_svg_url": "https://pastelki.club/files/grabie/grabie-v1.svg",
       "site_png_url": "https://pastelki.club/files/grabie/grabie-v1.png"
+    },
+    {
+      "slug": "grzebien",
+      "title": {
+        "pl": "Grzebień",
+        "en": "Comb",
+        "de": "Kamm",
+        "fr": "Peigne",
+        "es": "Peine",
+        "it": "Pettine",
+        "pt": "Pente",
+        "nl": "Kam",
+        "uk": "Гребінець",
+        "cs": "Hřeben",
+        "sk": "Hrebeň",
+        "sv": "Kam",
+        "ro": "Pieptene",
+        "hu": "Fésű",
+        "tr": "Tarak",
+        "ja": "くし",
+        "zh": "梳子"
+      },
+      "category": "dom",
+      "tags_pl": [
+        "grzebień",
+        "włosy",
+        "czesanie",
+        "łazienka",
+        "dom"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-12-31T20:13:58.623208",
+      "license": "MIT",
+      "file": "svg/dom/grzebien.svg",
+      "bytes": 819,
+      "sha256": "729cb9d33e1ebdfddca2082efceed102894ca595481639ade527ad7df19bb889",
+      "page_url": "https://pastelki.club/en/image/grzebien",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/grzebien.svg",
+      "site_svg_url": "https://pastelki.club/files/grzebien/grzebien-v1.svg",
+      "site_png_url": "https://pastelki.club/files/grzebien/grzebien-v1.png"
     },
     {
       "slug": "grzebien-do-wlosow",
@@ -5274,6 +5400,48 @@
       "site_png_url": "https://pastelki.club/files/koc-piknikowy/koc-piknikowy-v1.png"
     },
     {
+      "slug": "kocyk",
+      "title": {
+        "pl": "Kocyk",
+        "en": "Blanket",
+        "de": "Kuscheldecke",
+        "fr": "Couverture",
+        "es": "Mantita",
+        "it": "Copertina",
+        "pt": "Mantinha",
+        "nl": "Dekentje",
+        "uk": "Ковдрочка",
+        "cs": "Dečka",
+        "sk": "Dečka",
+        "sv": "Filt",
+        "ro": "Păturică",
+        "hu": "Takaró",
+        "tr": "Battaniye",
+        "ja": "もうふ",
+        "zh": "小毯子"
+      },
+      "category": "dom",
+      "tags_pl": [
+        "kocyk",
+        "koc",
+        "w kratkę",
+        "dom",
+        "spanie"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-12-31T20:13:57.610136",
+      "license": "MIT",
+      "file": "svg/dom/kocyk.svg",
+      "bytes": 1538,
+      "sha256": "169b52dbf002e73fb9e2cabbc396ee74421b0dcd77e6b8740f97f6bdea2b7e6c",
+      "page_url": "https://pastelki.club/en/image/kocyk",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/kocyk.svg",
+      "site_svg_url": "https://pastelki.club/files/kocyk/kocyk-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kocyk/kocyk-v1.png"
+    },
+    {
       "slug": "kolderka-w-kratke",
       "title": {
         "pl": "Kołderka w kratkę",
@@ -5527,6 +5695,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/kropla-miodu-na-lyzeczce.svg",
       "site_svg_url": "https://pastelki.club/files/kropla-miodu-na-lyzeczce/kropla-miodu-na-lyzeczce-v1.svg",
       "site_png_url": "https://pastelki.club/files/kropla-miodu-na-lyzeczce/kropla-miodu-na-lyzeczce-v1.png"
+    },
+    {
+      "slug": "krzeselko",
+      "title": {
+        "pl": "Krzesełko",
+        "en": "Little chair",
+        "de": "Stühlchen",
+        "fr": "Petite chaise",
+        "es": "Sillita",
+        "it": "Seggiolina",
+        "pt": "Cadeirinha",
+        "nl": "Stoeltje",
+        "uk": "Стільчик",
+        "cs": "Židlička",
+        "sk": "Stolička",
+        "sv": "Liten stol",
+        "ro": "Scăunel",
+        "hu": "Kisszék",
+        "tr": "Küçük sandalye",
+        "ja": "ちいさないす",
+        "zh": "小椅子"
+      },
+      "category": "dom",
+      "tags_pl": [
+        "krzesełko",
+        "krzesło",
+        "meble",
+        "drewno",
+        "serduszko"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-31T20:14:09.881538",
+      "license": "MIT",
+      "file": "svg/dom/krzeselko.svg",
+      "bytes": 1162,
+      "sha256": "4b08e1809b46540caa90dc5b3823a1fe1701f2d8476ca38635f32e7b7284b302",
+      "page_url": "https://pastelki.club/en/image/krzeselko",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/krzeselko.svg",
+      "site_svg_url": "https://pastelki.club/files/krzeselko/krzeselko-v1.svg",
+      "site_png_url": "https://pastelki.club/files/krzeselko/krzeselko-v1.png"
     },
     {
       "slug": "krzeselko-dla-dziecka",
@@ -6071,6 +6281,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/maly-kot-z-klebkiem-welny.svg",
       "site_svg_url": "https://pastelki.club/files/maly-kot-z-klebkiem-welny/maly-kot-z-klebkiem-welny-v1.svg",
       "site_png_url": "https://pastelki.club/files/maly-kot-z-klebkiem-welny/maly-kot-z-klebkiem-welny-v1.png"
+    },
+    {
+      "slug": "miseczka",
+      "title": {
+        "pl": "Miseczka",
+        "en": "Little bowl",
+        "de": "Schüsselchen",
+        "fr": "Petit bol",
+        "es": "Cuenco",
+        "it": "Ciotolina",
+        "pt": "Tigelinha",
+        "nl": "Kommetje",
+        "uk": "Мисочка",
+        "cs": "Mistička",
+        "sk": "Mistička",
+        "sv": "Liten skål",
+        "ro": "Bolișor",
+        "hu": "Tálka",
+        "tr": "Küçük kase",
+        "ja": "おわん",
+        "zh": "小碗"
+      },
+      "category": "dom",
+      "tags_pl": [
+        "miseczka",
+        "naczynia",
+        "kuchnia",
+        "jedzenie",
+        "serduszko"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-12-31T20:14:03.811386",
+      "license": "MIT",
+      "file": "svg/dom/miseczka.svg",
+      "bytes": 948,
+      "sha256": "2f19f0dc252b72e538b99c5b0b34d3959cbe32e09b5f660d080c525142986224",
+      "page_url": "https://pastelki.club/en/image/miseczka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/miseczka.svg",
+      "site_svg_url": "https://pastelki.club/files/miseczka/miseczka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/miseczka/miseczka-v1.png"
     },
     {
       "slug": "miseczka-z-woda",
@@ -6652,6 +6904,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/pranie-na-sznurku.svg",
       "site_svg_url": "https://pastelki.club/files/pranie-na-sznurku/pranie-na-sznurku-v1.svg",
       "site_png_url": "https://pastelki.club/files/pranie-na-sznurku/pranie-na-sznurku-v1.png"
+    },
+    {
+      "slug": "pudelko",
+      "title": {
+        "pl": "Pudełko",
+        "en": "box",
+        "de": "Schachtel",
+        "fr": "boîte",
+        "es": "caja",
+        "it": "scatola",
+        "pt": "caixa",
+        "nl": "doos",
+        "uk": "коробка",
+        "cs": "krabice",
+        "sk": "škatuľa",
+        "sv": "låda",
+        "ro": "cutie",
+        "hu": "doboz",
+        "tr": "kutu",
+        "ja": "はこ",
+        "zh": "盒子"
+      },
+      "category": "dom",
+      "tags_pl": [
+        "pudełko",
+        "karton",
+        "wieczko",
+        "dom",
+        "opakowanie"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-31T20:14:02.622049",
+      "license": "MIT",
+      "file": "svg/dom/pudelko.svg",
+      "bytes": 993,
+      "sha256": "009e5769fa503c8cdf8dbf668504245ff6c143aadbf9ff69d7afb268f5bcacad",
+      "page_url": "https://pastelki.club/en/image/pudelko",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/pudelko.svg",
+      "site_svg_url": "https://pastelki.club/files/pudelko/pudelko-v1.svg",
+      "site_png_url": "https://pastelki.club/files/pudelko/pudelko-v1.png"
     },
     {
       "slug": "pulpit-z-nutami",
@@ -7486,6 +7780,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/talerz.svg",
       "site_svg_url": "https://pastelki.club/files/talerz/talerz-v1.svg",
       "site_png_url": "https://pastelki.club/files/talerz/talerz-v1.png"
+    },
+    {
+      "slug": "talerzyk",
+      "title": {
+        "pl": "Talerzyk",
+        "en": "little plate",
+        "de": "Tellerchen",
+        "fr": "petite assiette",
+        "es": "platito",
+        "it": "piattino",
+        "pt": "pratinho",
+        "nl": "bordje",
+        "uk": "тарілочка",
+        "cs": "talířek",
+        "sk": "tanierik",
+        "sv": "liten tallrik",
+        "ro": "farfurioară",
+        "hu": "kistányér",
+        "tr": "küçük tabak",
+        "ja": "おさら",
+        "zh": "小盘子"
+      },
+      "category": "dom",
+      "tags_pl": [
+        "talerzyk",
+        "naczynia",
+        "jedzenie",
+        "w domu",
+        "gwiazdka"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-12-31T20:14:05.191569",
+      "license": "MIT",
+      "file": "svg/dom/talerzyk.svg",
+      "bytes": 952,
+      "sha256": "8d0d838a3b83d7be2402763d4c4673ff8022cadd775382d077e2a65754b03f76",
+      "page_url": "https://pastelki.club/en/image/talerzyk",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/dom/talerzyk.svg",
+      "site_svg_url": "https://pastelki.club/files/talerzyk/talerzyk-v1.svg",
+      "site_png_url": "https://pastelki.club/files/talerzyk/talerzyk-v1.png"
     },
     {
       "slug": "telefon-komorkowy",
@@ -9105,6 +9441,48 @@
       "site_png_url": "https://pastelki.club/files/kominek/kominek-v1.png"
     },
     {
+      "slug": "kosciolek",
+      "title": {
+        "pl": "kościółek",
+        "en": "little church",
+        "de": "Kirchlein",
+        "fr": "petite église",
+        "es": "iglesia pequeña",
+        "it": "chiesetta",
+        "pt": "igrejinha",
+        "nl": "kerkje",
+        "uk": "церковка",
+        "cs": "kostelík",
+        "sk": "kostolík",
+        "sv": "liten kyrka",
+        "ro": "bisericuță",
+        "hu": "kis templom",
+        "tr": "küçük kilise",
+        "ja": "ちいさな きょうかい",
+        "zh": "小教堂"
+      },
+      "category": "domki",
+      "tags_pl": [
+        "kościółek",
+        "kościół",
+        "wieżyczka",
+        "budynek",
+        "miejsca"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2026-12-31T07:04:26.266631",
+      "license": "MIT",
+      "file": "svg/domki/kosciolek.svg",
+      "bytes": 1112,
+      "sha256": "dd4ac57f1e223e166c1cfc89cb97e8b878b6791a5727c47515c24be67fa25633",
+      "page_url": "https://pastelki.club/en/image/kosciolek",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/kosciolek.svg",
+      "site_svg_url": "https://pastelki.club/files/kosciolek/kosciolek-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kosciolek/kosciolek-v1.png"
+    },
+    {
       "slug": "kurnik",
       "title": {
         "pl": "kurnik",
@@ -10278,6 +10656,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/wiatrak.svg",
       "site_svg_url": "https://pastelki.club/files/wiatrak/wiatrak-v1.svg",
       "site_png_url": "https://pastelki.club/files/wiatrak/wiatrak-v1.png"
+    },
+    {
+      "slug": "wieza",
+      "title": {
+        "pl": "wieża",
+        "en": "tower",
+        "de": "Turm",
+        "fr": "tour",
+        "es": "torre",
+        "it": "torre",
+        "pt": "torre",
+        "nl": "toren",
+        "uk": "вежа",
+        "cs": "věž",
+        "sk": "veža",
+        "sv": "torn",
+        "ro": "turn",
+        "hu": "torony",
+        "tr": "kule",
+        "ja": "とう",
+        "zh": "塔"
+      },
+      "category": "domki",
+      "tags_pl": [
+        "wieża",
+        "zamek",
+        "bajka",
+        "budynek",
+        "różowy dach"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-31T07:04:24.820769",
+      "license": "MIT",
+      "file": "svg/domki/wieza.svg",
+      "bytes": 1164,
+      "sha256": "605d0d875841df5f9b0a634d48de3e74d53782cb205b3085c6d66dc61da50162",
+      "page_url": "https://pastelki.club/en/image/wieza",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/domki/wieza.svg",
+      "site_svg_url": "https://pastelki.club/files/wieza/wieza-v1.svg",
+      "site_png_url": "https://pastelki.club/files/wieza/wieza-v1.png"
     },
     {
       "slug": "zamek",
@@ -16197,6 +16617,48 @@
       "site_png_url": "https://pastelki.club/files/golabek-w-gniezdzie/golabek-w-gniezdzie-v2.png"
     },
     {
+      "slug": "gorylek",
+      "title": {
+        "pl": "gorylek",
+        "en": "Baby gorilla",
+        "de": "Gorillababy",
+        "fr": "Bébé gorille",
+        "es": "Gorilita",
+        "it": "Cucciolo di gorilla",
+        "pt": "Gorila bebé",
+        "nl": "Babygorilla",
+        "uk": "Горилятко",
+        "cs": "Gorilí mládě",
+        "sk": "Gorilie mláďa",
+        "sv": "Gorillaunge",
+        "ro": "Pui de gorilă",
+        "hu": "Gorillakölyök",
+        "tr": "Yavru goril",
+        "ja": "ゴリラのあかちゃん",
+        "zh": "小猩猩"
+      },
+      "category": "maluchy",
+      "tags_pl": [
+        "goryl",
+        "małpka",
+        "maluch",
+        "dżungla",
+        "zwierzęta"
+      ],
+      "color": "grey",
+      "color_hex": "#A3A7AE",
+      "version": 1,
+      "updated_at": "2026-12-31T07:04:32.532623",
+      "license": "MIT",
+      "file": "svg/maluchy/gorylek.svg",
+      "bytes": 3008,
+      "sha256": "c19b77c2fafc7fec4c35599d05c669368aee110b1b1aec82fbdb72832f2780ff",
+      "page_url": "https://pastelki.club/en/image/gorylek",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/maluchy/gorylek.svg",
+      "site_svg_url": "https://pastelki.club/files/gorylek/gorylek-v1.svg",
+      "site_png_url": "https://pastelki.club/files/gorylek/gorylek-v1.png"
+    },
+    {
       "slug": "jezozwierz-maluch",
       "title": {
         "pl": "jeżozwierz maluch",
@@ -21137,6 +21599,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/gitara-basowa.svg",
       "site_svg_url": "https://pastelki.club/files/gitara-basowa/gitara-basowa-v1.svg",
       "site_png_url": "https://pastelki.club/files/gitara-basowa/gitara-basowa-v1.png"
+    },
+    {
+      "slug": "glosnik",
+      "title": {
+        "pl": "głośnik",
+        "en": "speaker",
+        "de": "Lautsprecher",
+        "fr": "enceinte",
+        "es": "altavoz",
+        "it": "cassa",
+        "pt": "coluna de som",
+        "nl": "luidspreker",
+        "uk": "колонка",
+        "cs": "reproduktor",
+        "sk": "reproduktor",
+        "sv": "högtalare",
+        "ro": "boxă",
+        "hu": "hangszóró",
+        "tr": "hoparlör",
+        "ja": "スピーカー",
+        "zh": "音箱"
+      },
+      "category": "muzyka",
+      "tags_pl": [
+        "głośnik",
+        "muzyka",
+        "dźwięk",
+        "sprzęt grający",
+        "miętowy"
+      ],
+      "color": "green",
+      "color_hex": "#5BB36A",
+      "version": 1,
+      "updated_at": "2026-12-31T07:04:30.799643",
+      "license": "MIT",
+      "file": "svg/muzyka/glosnik.svg",
+      "bytes": 709,
+      "sha256": "39dc2304da70e0d32c0b4ad49adca1d2c4e057cadc29cb4b68eeba6b164788e6",
+      "page_url": "https://pastelki.club/en/image/glosnik",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/glosnik.svg",
+      "site_svg_url": "https://pastelki.club/files/glosnik/glosnik-v1.svg",
+      "site_png_url": "https://pastelki.club/files/glosnik/glosnik-v1.png"
     },
     {
       "slug": "gong",
@@ -29118,6 +29622,48 @@
       "site_png_url": "https://pastelki.club/files/furgonetka/furgonetka-v1.png"
     },
     {
+      "slug": "gokart",
+      "title": {
+        "pl": "gokart",
+        "en": "go-kart",
+        "de": "Gokart",
+        "fr": "kart",
+        "es": "kart",
+        "it": "go-kart",
+        "pt": "kart",
+        "nl": "skelter",
+        "uk": "карт",
+        "cs": "motokára",
+        "sk": "motokára",
+        "sv": "gokart",
+        "ro": "cart",
+        "hu": "gokart",
+        "tr": "go-kart",
+        "ja": "ゴーカート",
+        "zh": "卡丁车"
+      },
+      "category": "pojazdy",
+      "tags_pl": [
+        "gokart",
+        "pojazd",
+        "wyścigi",
+        "koła",
+        "kierownica"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2026-12-31T07:04:27.279933",
+      "license": "MIT",
+      "file": "svg/pojazdy/gokart.svg",
+      "bytes": 895,
+      "sha256": "ec8b85045a0e986ae12a495abf6902c01c07df21f89ef4a5957ef779e93b80ad",
+      "page_url": "https://pastelki.club/en/image/gokart",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/pojazdy/gokart.svg",
+      "site_svg_url": "https://pastelki.club/files/gokart/gokart-v1.svg",
+      "site_png_url": "https://pastelki.club/files/gokart/gokart-v1.png"
+    },
+    {
       "slug": "helikopter",
       "title": {
         "pl": "helikopter",
@@ -33256,6 +33802,48 @@
       "site_png_url": "https://pastelki.club/files/tunel-do-zabawy/tunel-do-zabawy-v1.png"
     },
     {
+      "slug": "wedka",
+      "title": {
+        "pl": "wędka",
+        "en": "fishing rod",
+        "de": "Angel",
+        "fr": "canne à pêche",
+        "es": "caña de pescar",
+        "it": "canna da pesca",
+        "pt": "cana de pesca",
+        "nl": "hengel",
+        "uk": "вудка",
+        "cs": "udice",
+        "sk": "udica",
+        "sv": "metspö",
+        "ro": "undiță",
+        "hu": "horgászbot",
+        "tr": "olta",
+        "ja": "つりざお",
+        "zh": "鱼竿"
+      },
+      "category": "sport",
+      "tags_pl": [
+        "wędka",
+        "wędkowanie",
+        "spławik",
+        "kołowrotek",
+        "sport"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2026-12-31T07:04:33.754814",
+      "license": "MIT",
+      "file": "svg/sport/wedka.svg",
+      "bytes": 1743,
+      "sha256": "cdfcfa4b52884b64a30421fa7194b9624690ce33ac3b7ba939ca448316213f4b",
+      "page_url": "https://pastelki.club/en/image/wedka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/sport/wedka.svg",
+      "site_svg_url": "https://pastelki.club/files/wedka/wedka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/wedka/wedka-v1.png"
+    },
+    {
       "slug": "wioslo",
       "title": {
         "pl": "wiosło",
@@ -33763,6 +34351,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/baranek-wielkanocny.svg",
       "site_svg_url": "https://pastelki.club/files/baranek-wielkanocny/baranek-wielkanocny-v1.svg",
       "site_png_url": "https://pastelki.club/files/baranek-wielkanocny/baranek-wielkanocny-v1.png"
+    },
+    {
+      "slug": "bukiet-kwiatow",
+      "title": {
+        "pl": "bukiet kwiatów",
+        "en": "bouquet of flowers",
+        "de": "Blumenstrauß",
+        "fr": "bouquet de fleurs",
+        "es": "ramo de flores",
+        "it": "mazzo di fiori",
+        "pt": "ramo de flores",
+        "nl": "bos bloemen",
+        "uk": "букет квітів",
+        "cs": "kytice",
+        "sk": "kytica",
+        "sv": "blombukett",
+        "ro": "buchet de flori",
+        "hu": "virágcsokor",
+        "tr": "çiçek buketi",
+        "ja": "はなたば",
+        "zh": "花束"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "bukiet",
+        "kwiaty",
+        "kokarda",
+        "prezent",
+        "święto"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-12-31T07:04:23.715602",
+      "license": "MIT",
+      "file": "svg/swieta/bukiet-kwiatow.svg",
+      "bytes": 1762,
+      "sha256": "af35aacdf118af6c22db4106515f9ccf14ce9365e93d208abaadaa4cfa450670",
+      "page_url": "https://pastelki.club/en/image/bukiet-kwiatow",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/bukiet-kwiatow.svg",
+      "site_svg_url": "https://pastelki.club/files/bukiet-kwiatow/bukiet-kwiatow-v1.svg",
+      "site_png_url": "https://pastelki.club/files/bukiet-kwiatow/bukiet-kwiatow-v1.png"
     },
     {
       "slug": "choinka",
@@ -37657,6 +38287,48 @@
       "site_png_url": "https://pastelki.club/files/plaszczyk-przeciwdeszczowy/plaszczyk-przeciwdeszczowy-v1.png"
     },
     {
+      "slug": "plecak",
+      "title": {
+        "pl": "Plecak",
+        "en": "Backpack",
+        "de": "Rucksack",
+        "fr": "Sac à dos",
+        "es": "Mochila",
+        "it": "Zainetto",
+        "pt": "Mochila",
+        "nl": "Rugzak",
+        "uk": "Рюкзак",
+        "cs": "Batůžek",
+        "sk": "Batôžtek",
+        "sv": "Ryggsäck",
+        "ro": "Ghiozdan",
+        "hu": "Hátizsák",
+        "tr": "Sırt çantası",
+        "ja": "リュック",
+        "zh": "小书包"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "plecak",
+        "ubranka",
+        "przedszkole",
+        "kieszonka",
+        "szelki"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-12-31T20:14:01.547152",
+      "license": "MIT",
+      "file": "svg/ubrania/plecak.svg",
+      "bytes": 1288,
+      "sha256": "b5dae077bfe363d045645d6ee87b0748c41d70f4c20a811898ebb3e425864252",
+      "page_url": "https://pastelki.club/en/image/plecak",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/plecak.svg",
+      "site_svg_url": "https://pastelki.club/files/plecak/plecak-v1.svg",
+      "site_png_url": "https://pastelki.club/files/plecak/plecak-v1.png"
+    },
+    {
       "slug": "plecak-turystyczny",
       "title": {
         "pl": "Plecak turystyczny",
@@ -37974,6 +38646,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/sock.svg",
       "site_svg_url": "https://pastelki.club/files/sock/sock-v1.svg",
       "site_png_url": "https://pastelki.club/files/sock/sock-v1.png"
+    },
+    {
+      "slug": "spinka-do-wlosow",
+      "title": {
+        "pl": "spinka do włosów",
+        "en": "hair clip",
+        "de": "Haarspange",
+        "fr": "barrette",
+        "es": "pasador de pelo",
+        "it": "fermaglio per capelli",
+        "pt": "gancho de cabelo",
+        "nl": "haarspeldje",
+        "uk": "шпилька для волосся",
+        "cs": "sponka do vlasů",
+        "sk": "sponka do vlasov",
+        "sv": "hårspänne",
+        "ro": "agrafă de păr",
+        "hu": "hajcsat",
+        "tr": "saç tokası",
+        "ja": "ヘアピン",
+        "zh": "发夹"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "spinka",
+        "włosy",
+        "kwiatek",
+        "ubranka",
+        "dodatki"
+      ],
+      "color": "pink",
+      "color_hex": "#F29BB8",
+      "version": 1,
+      "updated_at": "2026-12-31T07:04:29.565539",
+      "license": "MIT",
+      "file": "svg/ubrania/spinka-do-wlosow.svg",
+      "bytes": 1062,
+      "sha256": "d2396246f3923767ce5f59ffc1412b8328fd85a13c41b8183c43b2b86735591a",
+      "page_url": "https://pastelki.club/en/image/spinka-do-wlosow",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/spinka-do-wlosow.svg",
+      "site_svg_url": "https://pastelki.club/files/spinka-do-wlosow/spinka-do-wlosow-v1.svg",
+      "site_png_url": "https://pastelki.club/files/spinka-do-wlosow/spinka-do-wlosow-v1.png"
     },
     {
       "slug": "spodenki",
@@ -38349,6 +39063,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/sztormiak-zolty-z-kapturem.svg",
       "site_svg_url": "https://pastelki.club/files/sztormiak-zolty-z-kapturem/sztormiak-zolty-z-kapturem-v1.svg",
       "site_png_url": "https://pastelki.club/files/sztormiak-zolty-z-kapturem/sztormiak-zolty-z-kapturem-v1.png"
+    },
+    {
+      "slug": "torba-z-materialu",
+      "title": {
+        "pl": "Torba z materiału",
+        "en": "Cloth bag",
+        "de": "Stofftasche",
+        "fr": "Sac en tissu",
+        "es": "Bolsa de tela",
+        "it": "Borsa di stoffa",
+        "pt": "Saco de pano",
+        "nl": "Stoffen tas",
+        "uk": "Тканинна сумка",
+        "cs": "Látková taška",
+        "sk": "Látková taška",
+        "sv": "Tygkasse",
+        "ro": "Sacoșă de pânză",
+        "hu": "Vászontáska",
+        "tr": "Bez çanta",
+        "ja": "ぬののバッグ",
+        "zh": "布袋子"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "torba",
+        "ubranka",
+        "zakupy",
+        "serduszko",
+        "uszy"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2026-12-31T20:14:06.524103",
+      "license": "MIT",
+      "file": "svg/ubrania/torba-z-materialu.svg",
+      "bytes": 894,
+      "sha256": "e72bd4f52598ca13b804e15797133b96c7b062328e1266ee56b233bfd5a2e90a",
+      "page_url": "https://pastelki.club/en/image/torba-z-materialu",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/torba-z-materialu.svg",
+      "site_svg_url": "https://pastelki.club/files/torba-z-materialu/torba-z-materialu-v1.svg",
+      "site_png_url": "https://pastelki.club/files/torba-z-materialu/torba-z-materialu-v1.png"
     },
     {
       "slug": "wieszak-z-koszulka",
@@ -39317,6 +40073,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/koparka-zabawka-z-wiaderkiem.svg",
       "site_svg_url": "https://pastelki.club/files/koparka-zabawka-z-wiaderkiem/koparka-zabawka-z-wiaderkiem-v1.svg",
       "site_png_url": "https://pastelki.club/files/koparka-zabawka-z-wiaderkiem/koparka-zabawka-z-wiaderkiem-v1.png"
+    },
+    {
+      "slug": "kostka-do-gry",
+      "title": {
+        "pl": "kostka do gry",
+        "en": "Die",
+        "de": "Würfel",
+        "fr": "Dé",
+        "es": "Dado",
+        "it": "Dado",
+        "pt": "Dado",
+        "nl": "Dobbelsteen",
+        "uk": "Гральний кубик",
+        "cs": "Hrací kostka",
+        "sk": "Hracia kocka",
+        "sv": "Tärning",
+        "ro": "Zar",
+        "hu": "Dobókocka",
+        "tr": "Zar",
+        "ja": "サイコロ",
+        "zh": "骰子"
+      },
+      "category": "zabawki",
+      "tags_pl": [
+        "kostka",
+        "gra",
+        "zabawka",
+        "kropki",
+        "liczenie"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2026-12-31T07:04:28.280970",
+      "license": "MIT",
+      "file": "svg/zabawki/kostka-do-gry.svg",
+      "bytes": 1533,
+      "sha256": "752491612f4fecee493537f634f21c7490753948bcc400c945e40222f3cba729",
+      "page_url": "https://pastelki.club/en/image/kostka-do-gry",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/kostka-do-gry.svg",
+      "site_svg_url": "https://pastelki.club/files/kostka-do-gry/kostka-do-gry-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kostka-do-gry/kostka-do-gry-v1.png"
     },
     {
       "slug": "lalka",
