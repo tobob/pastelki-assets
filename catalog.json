@@ -28,7 +28,7 @@
     "ja",
     "zh"
   ],
-  "count": 1105,
+  "count": 1114,
   "categories": [
     {
       "id": "zwierzeta",
@@ -120,7 +120,7 @@
         "ja": "たべもの",
         "zh": "食物"
       },
-      "count": 60
+      "count": 61
     },
     {
       "id": "natura",
@@ -212,7 +212,7 @@
         "ja": "ようふく",
         "zh": "衣服"
       },
-      "count": 61
+      "count": 62
     },
     {
       "id": "dom",
@@ -258,7 +258,7 @@
         "ja": "おもちゃ",
         "zh": "玩具"
       },
-      "count": 56
+      "count": 58
     },
     {
       "id": "morze",
@@ -281,7 +281,7 @@
         "ja": "うみのいきもの",
         "zh": "海洋动物"
       },
-      "count": 53
+      "count": 54
     },
     {
       "id": "owady",
@@ -350,7 +350,7 @@
         "ja": "うちゅう",
         "zh": "太空"
       },
-      "count": 52
+      "count": 53
     },
     {
       "id": "muzyka",
@@ -373,7 +373,7 @@
         "ja": "おんがく",
         "zh": "音乐"
       },
-      "count": 52
+      "count": 53
     },
     {
       "id": "emocje",
@@ -419,7 +419,7 @@
         "ja": "おいわい",
         "zh": "节日与庆祝"
       },
-      "count": 59
+      "count": 61
     },
     {
       "id": "sport",
@@ -13011,6 +13011,48 @@
       "site_png_url": "https://pastelki.club/files/mleko-w-butelce/mleko-w-butelce-v1.png"
     },
     {
+      "slug": "nalesniki",
+      "title": {
+        "pl": "naleśniki",
+        "en": "Pancakes",
+        "de": "Pfannkuchen",
+        "fr": "Crêpes",
+        "es": "Crepes",
+        "it": "Crêpes",
+        "pt": "Crepes",
+        "nl": "Pannenkoeken",
+        "uk": "Млинці",
+        "cs": "Palačinky",
+        "sk": "Palacinky",
+        "sv": "Pannkakor",
+        "ro": "Clătite",
+        "hu": "Palacsinta",
+        "tr": "Krep",
+        "ja": "クレープ",
+        "zh": "可丽饼"
+      },
+      "category": "jedzenie",
+      "tags_pl": [
+        "naleśniki",
+        "jedzenie",
+        "truskawki",
+        "talerzyk",
+        "śniadanie"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2027-01-01T17:27:12.199813",
+      "license": "MIT",
+      "file": "svg/jedzenie/nalesniki.svg",
+      "bytes": 1769,
+      "sha256": "0228097a0df6e5de5374aff19243f0c515f4782743e16d83eac7e4c2d0c32ced",
+      "page_url": "https://pastelki.club/en/image/nalesniki",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/jedzenie/nalesniki.svg",
+      "site_svg_url": "https://pastelki.club/files/nalesniki/nalesniki-v1.svg",
+      "site_png_url": "https://pastelki.club/files/nalesniki/nalesniki-v1.png"
+    },
+    {
       "slug": "obiad-na-talerzu",
       "title": {
         "pl": "obiad na talerzu",
@@ -15823,6 +15865,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/kosmos/saturn.svg",
       "site_svg_url": "https://pastelki.club/files/saturn/saturn-v1.svg",
       "site_png_url": "https://pastelki.club/files/saturn/saturn-v1.png"
+    },
+    {
+      "slug": "skafander-kosmiczny",
+      "title": {
+        "pl": "skafander kosmiczny",
+        "en": "spacesuit",
+        "de": "Raumanzug",
+        "fr": "combinaison spatiale",
+        "es": "traje espacial",
+        "it": "tuta spaziale",
+        "pt": "fato espacial",
+        "nl": "ruimtepak",
+        "uk": "скафандр",
+        "cs": "skafandr",
+        "sk": "skafander",
+        "sv": "rymddräkt",
+        "ro": "costum spațial",
+        "hu": "űrruha",
+        "tr": "uzay giysisi",
+        "ja": "うちゅうふく",
+        "zh": "宇航服"
+      },
+      "category": "kosmos",
+      "tags_pl": [
+        "skafander",
+        "kosmos",
+        "hełm",
+        "astronauta",
+        "ubranie"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2027-01-01T17:27:14.465047",
+      "license": "MIT",
+      "file": "svg/kosmos/skafander-kosmiczny.svg",
+      "bytes": 1835,
+      "sha256": "ed2b682ee93ff8a103135270109e69da7b119da7cab1148eb20c87e1bfe49083",
+      "page_url": "https://pastelki.club/en/image/skafander-kosmiczny",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/kosmos/skafander-kosmiczny.svg",
+      "site_svg_url": "https://pastelki.club/files/skafander-kosmiczny/skafander-kosmiczny-v1.svg",
+      "site_png_url": "https://pastelki.club/files/skafander-kosmiczny/skafander-kosmiczny-v1.png"
     },
     {
       "slug": "sloneczko-kosmiczne-z-promykami",
@@ -18980,6 +19064,48 @@
       "site_png_url": "https://pastelki.club/files/kalamarnica-w-okularach/kalamarnica-w-okularach-v1.png"
     },
     {
+      "slug": "kolo-ratunkowe",
+      "title": {
+        "pl": "koło ratunkowe",
+        "en": "lifebuoy",
+        "de": "Rettungsring",
+        "fr": "bouée de sauvetage",
+        "es": "salvavidas",
+        "it": "salvagente",
+        "pt": "boia salva-vidas",
+        "nl": "reddingsboei",
+        "uk": "рятувальний круг",
+        "cs": "záchranný kruh",
+        "sk": "záchranné koleso",
+        "sv": "livboj",
+        "ro": "colac de salvare",
+        "hu": "mentőöv",
+        "tr": "can simidi",
+        "ja": "きゅうめいうきわ",
+        "zh": "救生圈"
+      },
+      "category": "morze",
+      "tags_pl": [
+        "koło ratunkowe",
+        "lina",
+        "morze",
+        "statek",
+        "ratunek"
+      ],
+      "color": "red",
+      "color_hex": "#E5534B",
+      "version": 1,
+      "updated_at": "2027-01-01T17:27:07.653732",
+      "license": "MIT",
+      "file": "svg/morze/kolo-ratunkowe.svg",
+      "bytes": 1470,
+      "sha256": "9dfd3c7e140dcd0f7214b7d63eb7cbde5de5c059453491dec6431b11b5421e9f",
+      "page_url": "https://pastelki.club/en/image/kolo-ratunkowe",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/morze/kolo-ratunkowe.svg",
+      "site_svg_url": "https://pastelki.club/files/kolo-ratunkowe/kolo-ratunkowe-v1.svg",
+      "site_png_url": "https://pastelki.club/files/kolo-ratunkowe/kolo-ratunkowe-v1.png"
+    },
+    {
       "slug": "konik-morski",
       "title": {
         "pl": "konik morski",
@@ -22018,6 +22144,47 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/kontrabas.svg",
       "site_svg_url": "https://pastelki.club/files/kontrabas/kontrabas-v1.svg",
       "site_png_url": "https://pastelki.club/files/kontrabas/kontrabas-v1.png"
+    },
+    {
+      "slug": "lira",
+      "title": {
+        "pl": "lira",
+        "en": "lyre",
+        "de": "Leier",
+        "fr": "lyre",
+        "es": "lira",
+        "it": "lira",
+        "pt": "lira",
+        "nl": "lier",
+        "uk": "ліра",
+        "cs": "lyra",
+        "sk": "lýra",
+        "sv": "lyra",
+        "ro": "liră",
+        "hu": "líra",
+        "tr": "lir",
+        "ja": "たてごと",
+        "zh": "里拉琴"
+      },
+      "category": "muzyka",
+      "tags_pl": [
+        "lira",
+        "instrument",
+        "muzyka",
+        "struny"
+      ],
+      "color": "yellow",
+      "color_hex": "#F6C945",
+      "version": 1,
+      "updated_at": "2027-01-01T17:27:06.564493",
+      "license": "MIT",
+      "file": "svg/muzyka/lira.svg",
+      "bytes": 1220,
+      "sha256": "21c15b62143ab1afc0a77bee51d10096aee740d5ad8bb1179471c608ac969467",
+      "page_url": "https://pastelki.club/en/image/lira",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/muzyka/lira.svg",
+      "site_svg_url": "https://pastelki.club/files/lira/lira-v1.svg",
+      "site_png_url": "https://pastelki.club/files/lira/lira-v1.png"
     },
     {
       "slug": "marakasy",
@@ -34353,6 +34520,48 @@
       "site_png_url": "https://pastelki.club/files/baranek-wielkanocny/baranek-wielkanocny-v1.png"
     },
     {
+      "slug": "bazie",
+      "title": {
+        "pl": "bazie",
+        "en": "pussy willow",
+        "de": "Weidenkätzchen",
+        "fr": "chatons de saule",
+        "es": "ramitas de sauce",
+        "it": "gattici di salice",
+        "pt": "ramos de salgueiro",
+        "nl": "wilgenkatjes",
+        "uk": "вербові котики",
+        "cs": "kočičky",
+        "sk": "bahniatka",
+        "sv": "videkissar",
+        "ro": "mâțișori",
+        "hu": "barka",
+        "tr": "söğüt dalı",
+        "ja": "ねこやなぎ",
+        "zh": "银柳"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "bazie",
+        "gałązki",
+        "Wielkanoc",
+        "wiosna",
+        "kokardka"
+      ],
+      "color": "grey",
+      "color_hex": "#A3A7AE",
+      "version": 1,
+      "updated_at": "2027-01-01T17:27:09.656545",
+      "license": "MIT",
+      "file": "svg/swieta/bazie.svg",
+      "bytes": 3658,
+      "sha256": "6ad33d61a425b912166d9b5ebfcb5705bf7235c7d6c41c8b603580dfc8e70cfd",
+      "page_url": "https://pastelki.club/en/image/bazie",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/bazie.svg",
+      "site_svg_url": "https://pastelki.club/files/bazie/bazie-v1.svg",
+      "site_png_url": "https://pastelki.club/files/bazie/bazie-v1.png"
+    },
+    {
       "slug": "bukiet-kwiatow",
       "title": {
         "pl": "bukiet kwiatów",
@@ -35494,6 +35703,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/lancuch-choinkowy.svg",
       "site_svg_url": "https://pastelki.club/files/lancuch-choinkowy/lancuch-choinkowy-v1.svg",
       "site_png_url": "https://pastelki.club/files/lancuch-choinkowy/lancuch-choinkowy-v1.png"
+    },
+    {
+      "slug": "laurka",
+      "title": {
+        "pl": "laurka",
+        "en": "greeting card",
+        "de": "Glückwunschkarte",
+        "fr": "carte de vœux",
+        "es": "tarjeta de felicitación",
+        "it": "biglietto d'auguri",
+        "pt": "cartão de parabéns",
+        "nl": "wenskaart",
+        "uk": "листівка",
+        "cs": "přáníčko",
+        "sk": "pozdrav",
+        "sv": "gratulationskort",
+        "ro": "felicitare",
+        "hu": "üdvözlőlap",
+        "tr": "tebrik kartı",
+        "ja": "メッセージカード",
+        "zh": "贺卡"
+      },
+      "category": "swieta",
+      "tags_pl": [
+        "laurka",
+        "kartka",
+        "kwiatek",
+        "życzenia",
+        "święto"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2027-01-01T17:27:08.525443",
+      "license": "MIT",
+      "file": "svg/swieta/laurka.svg",
+      "bytes": 685,
+      "sha256": "bb3480128bff98b7d23336f709682fadad061342fd6b9a07d37d436a18cb4959",
+      "page_url": "https://pastelki.club/en/image/laurka",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/swieta/laurka.svg",
+      "site_svg_url": "https://pastelki.club/files/laurka/laurka-v1.svg",
+      "site_png_url": "https://pastelki.club/files/laurka/laurka-v1.png"
     },
     {
       "slug": "maska-karnawalowa",
@@ -36900,6 +37151,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/cieply-szalik-w-paski.svg",
       "site_svg_url": "https://pastelki.club/files/cieply-szalik-w-paski/cieply-szalik-w-paski-v1.svg",
       "site_png_url": "https://pastelki.club/files/cieply-szalik-w-paski/cieply-szalik-w-paski-v1.png"
+    },
+    {
+      "slug": "czapka-marynarska",
+      "title": {
+        "pl": "czapka marynarska",
+        "en": "sailor hat",
+        "de": "Matrosenmütze",
+        "fr": "bonnet de marin",
+        "es": "gorra de marinero",
+        "it": "berretto da marinaio",
+        "pt": "chapéu de marinheiro",
+        "nl": "matrozenpet",
+        "uk": "матроська шапочка",
+        "cs": "námořnická čepice",
+        "sk": "námornícka čiapka",
+        "sv": "sjömansmössa",
+        "ro": "șapcă de marinar",
+        "hu": "matrózsapka",
+        "tr": "denizci şapkası",
+        "ja": "セーラーぼうし",
+        "zh": "水手帽"
+      },
+      "category": "ubrania",
+      "tags_pl": [
+        "czapka",
+        "marynarz",
+        "kotwica",
+        "ubranie",
+        "morze"
+      ],
+      "color": "white",
+      "color_hex": "#FAF7F0",
+      "version": 1,
+      "updated_at": "2027-01-01T17:27:11.381241",
+      "license": "MIT",
+      "file": "svg/ubrania/czapka-marynarska.svg",
+      "bytes": 974,
+      "sha256": "2dc4b548a94447b81d0da86a807b85ad68ca0a2eb18142288c0d71817c5aefb5",
+      "page_url": "https://pastelki.club/en/image/czapka-marynarska",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/ubrania/czapka-marynarska.svg",
+      "site_svg_url": "https://pastelki.club/files/czapka-marynarska/czapka-marynarska-v1.svg",
+      "site_png_url": "https://pastelki.club/files/czapka-marynarska/czapka-marynarska-v1.png"
     },
     {
       "slug": "czapka-z-daszkiem",
@@ -39464,6 +39757,48 @@
       "site_png_url": "https://pastelki.club/files/ciuchcia-z-klockami/ciuchcia-z-klockami-v1.png"
     },
     {
+      "slug": "domino",
+      "title": {
+        "pl": "domino",
+        "en": "domino",
+        "de": "Dominostein",
+        "fr": "domino",
+        "es": "ficha de dominó",
+        "it": "tessera del domino",
+        "pt": "peça de dominó",
+        "nl": "dominosteen",
+        "uk": "доміно",
+        "cs": "domino",
+        "sk": "domino",
+        "sv": "dominobricka",
+        "ro": "piesă de domino",
+        "hu": "dominó",
+        "tr": "domino taşı",
+        "ja": "ドミノ",
+        "zh": "多米诺骨牌"
+      },
+      "category": "zabawki",
+      "tags_pl": [
+        "domino",
+        "klocek",
+        "zabawka",
+        "gra",
+        "kropki"
+      ],
+      "color": "blue",
+      "color_hex": "#4A90D9",
+      "version": 1,
+      "updated_at": "2027-01-01T17:27:15.426955",
+      "license": "MIT",
+      "file": "svg/zabawki/domino.svg",
+      "bytes": 776,
+      "sha256": "f2dfa8186404d353674f2c531d175254220b3a0a7ef3de578a0a22567384f1f4",
+      "page_url": "https://pastelki.club/en/image/domino",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/domino.svg",
+      "site_svg_url": "https://pastelki.club/files/domino/domino-v1.svg",
+      "site_png_url": "https://pastelki.club/files/domino/domino-v1.png"
+    },
+    {
       "slug": "drum",
       "title": {
         "pl": "bębenek",
@@ -39946,6 +40281,48 @@
       "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/kon-na-biegunach.svg",
       "site_svg_url": "https://pastelki.club/files/kon-na-biegunach/kon-na-biegunach-v1.svg",
       "site_png_url": "https://pastelki.club/files/kon-na-biegunach/kon-na-biegunach-v1.png"
+    },
+    {
+      "slug": "konik-na-kiju",
+      "title": {
+        "pl": "konik na kiju",
+        "en": "hobby horse",
+        "de": "Steckenpferd",
+        "fr": "cheval bâton",
+        "es": "caballito de palo",
+        "it": "cavalluccio di legno",
+        "pt": "cavalinho de pau",
+        "nl": "stokpaardje",
+        "uk": "конячка на паличці",
+        "cs": "koník na tyči",
+        "sk": "koník na paličke",
+        "sv": "käpphäst",
+        "ro": "căluț pe băț",
+        "hu": "vesszőparipa",
+        "tr": "sopalı oyuncak at",
+        "ja": "ぼううま",
+        "zh": "竹马"
+      },
+      "category": "zabawki",
+      "tags_pl": [
+        "konik",
+        "zabawka",
+        "koń",
+        "kij",
+        "grzywa"
+      ],
+      "color": "brown",
+      "color_hex": "#9A6B4A",
+      "version": 1,
+      "updated_at": "2027-01-01T17:27:13.198540",
+      "license": "MIT",
+      "file": "svg/zabawki/konik-na-kiju.svg",
+      "bytes": 2079,
+      "sha256": "2126ed8dc095b1a31892be9419ae1e5934c5c35e0f690f5c607d1fdb09123e2f",
+      "page_url": "https://pastelki.club/en/image/konik-na-kiju",
+      "raw_url": "https://raw.githubusercontent.com/tobob/pastelki-assets/main/svg/zabawki/konik-na-kiju.svg",
+      "site_svg_url": "https://pastelki.club/files/konik-na-kiju/konik-na-kiju-v1.svg",
+      "site_png_url": "https://pastelki.club/files/konik-na-kiju/konik-na-kiju-v1.png"
     },
     {
       "slug": "koparka-z-wiaderkiem",
